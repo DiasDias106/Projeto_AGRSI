@@ -60,7 +60,7 @@ Ranking rule: score first, then ALE as a tiebreaker. D1 and D2 tie at 12; D1 ran
 ## Sources (to add to the report references)
 
 - OWASP Foundation. *OWASP Top 10:2021*, A01 Broken Access Control. https://owasp.org/Top10/A01_2021-Broken_Access_Control/
-- Verizon. *2025 Data Breach Investigations Report*. https://www.verizon.com/business/resources/reports/dbir/ (third-party involvement 30%; check the exact wording in the full report)
-- ENISA. *Telecom Security Incidents 2024* (July 2025). https://www.enisa.europa.eu/publications/telecom-security-incidents-2024
+- Verizon. *2025 Data Breach Investigations Report*, press release, 23 Apr 2025. https://www.verizon.com/about/news/2025-data-breach-investigations-report ("third-party involvement in breaches has doubled to 30%")
+- ENISA. *Telecom Security Incidents 2024* (July 2025), p. 5. https://www.enisa.europa.eu/publications/telecom-security-incidents-2024 ("41 incidents were marked as cable cuts (23%)")
 - Anadolu Agency. "Spanish truck driver strike triggers supply chain chaos", March 2022. https://aa.com.tr/en/europe/spanish-truck-driver-strike-triggers-supply-chain-chaos/2542126
 - ISO/IEC 27005:2022 and the course materials.
