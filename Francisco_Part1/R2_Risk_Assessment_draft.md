@@ -4,13 +4,18 @@
 
 ## 2.1 Method
 
-We follow the risk assessment steps of ISO/IEC 27005:2022: identify the risk (asset, event, vulnerability, consequence), analyse it (frequency and loss), and evaluate it against the brief's criteria. Loss per event is SLE. Expected annual loss is ALE = SLE × ARO. ARO is the expected number of events per year, not a probability.
+We follow the three steps of the ISO/IEC 27005:2022 risk assessment process (clause 7.1): identification, analysis and evaluation.
 
-For production losses we use the brief's model for profile G06: 85 pieces/day × €17.50 (contribution €15 + €2.50 average compensation) = **€1,487.50 per lost day**. The six supplied risks use the brief's data unchanged. Likelihood and impact levels come from the brief's five-level scales. Score = likelihood × impact. Non-financial consequences are flagged separately, as the brief requires.
+- **Identification (7.2.1).** We use an event-based approach: each risk is a scenario (event and consequences). For each scenario we also name the affected assets and the vulnerability, as in the asset-based approach. The standard says the two approaches can describe the same scenario and differ only in where identification starts.
+- **Risk owners (7.2.2).** Each owner is a role with the authority and knowledge to decide the treatment. Risks that need budget or escalation belong to the general manager. The IT lead or a process lead runs the treatment.
+- **Analysis (7.3).** We use a semi-quantitative technique (7.3.1 c). Consequence is a loss per event in euros (SLE). Likelihood is a frequency per year (ARO). Both are then placed on the brief's five-level scales. ARO is the expected number of events per year, not a probability. Expected annual loss is ALE = SLE × ARO.
+- **Evaluation (7.4).** Score = likelihood level × impact level, compared with the brief's acceptance criteria. Non-financial consequences are flagged separately, because a single threshold is not always enough (7.4.1).
+
+For production losses we use the brief's model for profile G06: 85 pieces/day × €17.50 (contribution €15 + €2.50 average compensation) = **€1,487.50 per lost day**. The six supplied risks use the brief's data unchanged.
 
 ## 2.2 The three new risks
 
-Each new risk targets a different weakness from the case and has a different consequence mechanism from the six supplied risks.
+Each new risk targets a different weakness from the case and has a different consequence mechanism from the six supplied risks. Each one also needs different controls. ISO/IEC 27005 (7.2.1) asks for risks that need different controls to be identified separately, even when they look related.
 
 **D3. Unauthorised change to an approved print file (integrity).**
 D1 is about availability (encryption) and D2 about confidentiality (copying). D3 is about integrity. The modelling partner has VPN accounts that can edit SMB folders, there is no MFA, project-level authorisation was never tested, and nothing locks or checks the approved version before printing. A compromised or misused partner account, or a write to the wrong folder, can change an approved file. The wrong pieces are printed and sent.
@@ -26,9 +31,9 @@ The site has one Internet connection, and the portal (WEB01) is hosted on site. 
 **O3. Carrier disruption for 7 days (operational).**
 O1 is about inbound supply and stops production. O3 is about outbound dispatch. Production continues, but finished pieces wait and dispatch commitments (5, 7 and 10–15 days) are missed.
 - Loss mechanism: no lost contribution. Late pieces get the brief's average compensation of €2.50 (A-O3.2). We add €1,500 for an emergency courier for priority customers (A-O3.3).
-- SLE = €1,500 + 7 × 85 × €2.50 = **€2,987.50**. ARO = **0.15** (A-O3.4). Evidence for the mechanism: the road-transport strike in Spain in March 2022 disrupted supply chains for about three weeks.
+- SLE = €1,500 + 7 × 85 × €2.50 = **€2,987.50**. ARO = **0.15** (A-O3.4). Evidence for the mechanism: an indefinite nationwide road-transport strike in Spain, which began on 14 March 2022, caused major disruptions across the supply chain.
 
-**Uncertainty.** The frequencies of D3, F3 and O3 are group assumptions. The sources show that the mechanisms are real, not how often they happen at IberoPrint3D. Within a plausible range (for example D3 ARO between 0.10 and 0.50) the impact level stays at 2. The likelihood level could move by one, so the score would be between 4 and 8. No new risk would become High.
+**Uncertainty.** The frequencies of D3, F3 and O3 are group assumptions. The sources show that the mechanisms are real, not how often they happen at IberoPrint3D. ISO/IEC 27005 (7.3.3) says likelihood estimates are always uncertain. To make them more reliable, it suggests team rather than individual assessments and external sources such as breach reports. We did both: each mechanism is backed by an external report, and [CONFIRM AFTER GROUP REVIEW] the whole group reviewed the estimates. We tested a plausible frequency range for each new risk (workbook, sheet Uncertainty): D3 and F3 from 0.10 to 0.50, O3 from 0.05 to 0.30. The impact level stays at 2, so the score stays between 4 and 8. No new risk would become High.
 
 ## 2.3 Register summary
 
@@ -53,8 +58,8 @@ Ranking rule: score first, then ALE as a tiebreaker. D1 and D2 tie at 12; D1 ran
 1. **Two High risks need treatment or escalation: D1 and D2.** D1 has the highest ALE (€6,375), so it is the risk for recommendation A. D2 must be escalated whatever its score, because management has low tolerance for confidential-project disclosure.
 2. **The score hides F1.** F1 has the lowest score (5) but by far the highest SLE (€257,875, more than ten times the €25,000 budget). It is the risk for recommendation B. Accepting F1 needs an explicit management decision, not only the score.
 3. **O1 is second by ALE (€5,852.50) but only Moderate.** Its ARO of exactly 0.10 sits at the top of level 2. A small change in frequency would make it High.
-4. **The digital risks share the same weaknesses.** D1, D2 and D3 all depend on no MFA, untested project-level authorisation and partner access to SMB. One control can affect more than one risk. This matters for X1/X2 and for the capability analysis.
-5. **Backups on the same site make D1 and F1 worse.** Ransomware can reach connected backups, and fire destroys them with the servers.
+4. **The digital risks share the same weaknesses.** No MFA enables D1, D2 and D3. Untested project-level authorisation enables D2 and D3. Partner VPN/SMB access is one route for D1 and the main route for D3. One control can affect more than one risk. For example, X2 (annual security review of the modelling partner, including its SMB accounts and permissions) targets part of the D1 path, but the same review of partner write access is also relevant to D3. Its applicability to D3 must be justified, not copied (R3, R4).
+5. **Backups on the same site make D1 and F1 worse.** Ransomware can reach connected backups, and fire destroys them with the servers. X1 (encrypted, immutable off-site backup with restore tests) answers this weakness for D1. It would also keep a copy of the data after F1, although the brief's F1 loss does not price data loss.
 6. **Recommendation C: D3 is the strongest candidate.** It has the highest ALE of the new risks (€1,543.75), it is the only new risk with a material non-financial flag, and it shares the enabling weakness with D2. F3 and O3 stay in the register as Moderate risks with justified acceptance.
 
 ## Sources (to add to the report references)
@@ -63,4 +68,5 @@ Ranking rule: score first, then ALE as a tiebreaker. D1 and D2 tie at 12; D1 ran
 - Verizon. *2025 Data Breach Investigations Report*, press release, 23 Apr 2025. https://www.verizon.com/about/news/2025-data-breach-investigations-report ("third-party involvement in breaches has doubled to 30%")
 - ENISA. *Telecom Security Incidents 2024* (July 2025), p. 5. https://www.enisa.europa.eu/publications/telecom-security-incidents-2024 ("41 incidents were marked as cable cuts (23%)")
 - Anadolu Agency. "Spanish truck driver strike triggers supply chain chaos", March 2022. https://aa.com.tr/en/europe/spanish-truck-driver-strike-triggers-supply-chain-chaos/2542126
-- ISO/IEC 27005:2022 and the course materials.
+- ISO/IEC 27005:2022, *Information security, cybersecurity and privacy protection – Guidance on managing information security risks*, clauses 7.1–7.4.
+- Course materials.

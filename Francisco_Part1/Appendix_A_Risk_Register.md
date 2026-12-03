@@ -1,6 +1,6 @@
 # Appendix A. Full risk register (profile G06)
 
-All values come from `Part1_Risk_Register.xlsx`, sheet *Register* (formulas). Daily production loss = 85 pieces × €17.50 = €1,487.50 (sheet *Inputs*, cell B12). Labels A-xx refer to sheet *New-risk assumptions* and to Table A.10. Levels follow the brief's scales (§7). Score = likelihood × impact.
+All values come from `Part1_Risk_Register.xlsx`, sheet *Register* (formulas). Daily production loss = 85 pieces × €17.50 = €1,487.50 (sheet *Inputs*, cell B12). Labels A-xx refer to sheet *New-risk assumptions* and to Table A.10. Levels follow the brief's scales (brief, Section 7; workbook, sheet *Scales*). Score = likelihood × impact. The frequency range of the new risks is in sheet *Uncertainty*, and sheet *Checks* confirms the calculations.
 
 ## A.1 D1. Ransomware (supplied)
 
@@ -163,8 +163,8 @@ The sources support each **mechanism**. They are not evidence of the exact frequ
 | A-F3.2 | Production deficit during the outage | 50% | Group assumption: the approved queue keeps printers busy about half the time | Depends on queue length at the time |
 | A-F3.3 | Mobile data, overtime to call customers and partner | €600 | Group assumption | No company cost data |
 | A-F3.4 | Frequency of a multi-day link loss | 0.20/yr | ENISA, *Telecom Security Incidents 2024*: "41 incidents were marked as cable cuts (23%)", the most frequent technical cause | Single-site frequency unknown |
-| A-O3.1 | Duration of the carrier stop | 7 days | Group assumption | The 2022 Spanish strike lasted about three weeks; carriers may recover faster |
-| A-O3.2 | Late pieces get the brief's average compensation (€5 on 50%); no lost contribution because production continues | €2.50/piece | Brief §5 loss model | Some customers might cancel (not modelled) |
+| A-O3.1 | Duration of the carrier stop | 7 days | Group assumption | A real stop can be shorter or longer; the 2022 Spanish strike was indefinite |
+| A-O3.2 | Late pieces get the brief's average compensation (€5 on 50%); no lost contribution because production continues | €2.50/piece | Brief, Section 5 loss model | Some customers might cancel (not modelled) |
 | A-O3.3 | Emergency courier and administration for priority orders | €1,500 | Group assumption | No company cost data |
 | A-O3.4 | Frequency of a carrier stop | 0.15/yr | Anadolu Agency (22 Mar 2022): an indefinite nationwide strike from 14 March 2022 "is causing major disruptions across the supply chain" in Spain | Strikes are rare and irregular |
 
