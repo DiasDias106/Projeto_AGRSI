@@ -1,15 +1,15 @@
-# R5. Capability analysis (draft v2, Tiago, 4 Dec 2026)
+# R5. Capability analysis (draft v3, Tiago, 4 Dec 2026)
 
-Target: about 2.25 pages in the report. Detailed tables go to the CiberCheckUp appendix.
-Open item marked **[TODO]**: the framework's level names and criteria (the QNRCS document linked by the tool is not in the project folder yet). X1 and X2 come from `Controls(0.1)_en.md` (André) and still carry his `[ANDRÉ TO CONFIRM]` marks on costs, not on scope.
+Target: about 2.25 pages in the report. Detailed tables go to the CiberCheckUp appendix. British spelling, as in the brief and R2.
+Open items: **[TODO]** the QNRCS level names and criteria (the framework document is not in the repository yet); **[APPENDIX]** the letter of the CiberCheckUp appendix (R2 already uses Appendix A). X1 and X2 come from `Controls(0.1)_en.md` (André); his open `[ANDRÉ TO CONFIRM]` marks are about costs, not scope, so they do not change this section.
 
 ---
 
 ## 5.1 Purpose and method
 
-A control can have an effect on risk without giving the company a capability. A capability needs people, a process and evidence that it works. We use the CNCS CiberCheckUp to keep these two ideas apart.
+A control can lower a risk without giving the company a capability. A capability needs people, a process and evidence that it works. We use the CNCS CiberCheckUp and its framework, the QNRCS, to keep these two ideas apart.
 
-We completed the tool once, for the initial company context, on 4 Dec 2026 (questionnaire "Capacidades Mínimas", 79 questions in five objectives: Identificar, Proteger, Detetar, Responder, Recuperar). The export shows no version number. **[TODO: framework document and version linked by the tool.]** The full answers, the export and the evidence for each answer are in Appendix X.
+We completed the tool once, for the initial company context, on 4 Dec 2026 (questionnaire "Capacidades Mínimas", 79 questions in five objectives: Identificar, Proteger, Detetar, Responder and Recuperar, i.e. Identify, Protect, Detect, Respond and Recover). The export shows no version number. **[TODO: framework version.]** The answers, the export and the evidence for each answer are in Appendix **[APPENDIX]**.
 
 We answered only from the facts in the brief, mainly the "Initial practice and evidence" text (p. 2). We used three rules:
 
@@ -17,7 +17,7 @@ We answered only from the facts in the brief, mainly the "Initial practice and e
 - **Inferred (I):** the brief gives partial facts, so we chose the lowest option those facts allow (21 answers).
 - **Blank (B):** the brief says nothing, or no option fits the facts (20 answers). The tool reads a blank as "not applicable". For us it means "no evidence". We did not credit a capability we could not show.
 
-Why the lowest option: choosing a higher option would invent a practice. A blank is more honest than a guess, and it did not raise any level (see 5.2).
+A higher option would invent a practice. A blank is more honest than a guess, and it did not raise any level (5.2).
 
 ## 5.2 Initial result and main weaknesses
 
@@ -25,24 +25,23 @@ The tool placed the company at **level 1 in all five objectives**. Only four of 
 
 The main weaknesses are:
 
-1. **Governance is informal.** Risk management is ad hoc, and the security policy has no scheduled review. Inventories lack owners, criticality and dependencies. This is why most Identificar answers stay at 1.
-2. **Access is weak.** There is no MFA, and access reviews and offboarding depend on manual requests.
-3. **Patching has no deadlines.** A CVSS 9.8 flaw on the portal shows the result (p. 6).
-4. **Detection is basic.** There are only basic alerts, with no central monitoring.
-5. **Response and recovery are untested.** The response procedure was never tested. Backups are online and on the same site, and the last restore test was 18 months ago. There is no continuity plan.
+1. **Governance is informal.** Risk management is ad hoc, the policy has no scheduled review, and inventories lack owners, criticality and dependencies.
+2. **Access and patching are weak.** There is no MFA, access reviews depend on manual requests, and updates have no deadlines by criticality.
+3. **Detection is basic.** Alerts exist, but there is no central monitoring.
+4. **Response and recovery are untested.** The response procedure was never tested, backups are online on the same site, the last restore test was 18 months ago, and there is no continuity plan.
 
-Uncertainty: the export does not explain how the tool turns answers into a level. The 20 blanks could hide gaps or strengths, but with 59 answers mostly at 1, a different choice is unlikely to change any level.
+Uncertainty: the export does not say how answers become a level. The 20 blanks could hide gaps or strengths, but with 55 of the 59 answers at 1, another choice is unlikely to change a level.
 
 ## 5.3 Control-to-capability matrix
 
-Table 5.1 shows what each control can change. "Q" is the question number in the tool. A control often moves one question, but it rarely moves a whole objective on its own. The full version, with mechanism and prerequisites, is in Appendix X.
+Table 5.1 shows what each control can change (Q = question number in the tool). A control often moves one question, but rarely a whole objective. The full version, with each mechanism, is in Appendix **[APPENDIX]**.
 
 **Table 5.1. Control-to-capability matrix (short version)**
 
 | Control | Objective and questions it can move | Prerequisites | Evidence | Main limitation |
 |---|---|---|---|---|
 | C1 EDR | Detetar Q4, Q7; Responder Q11 | Agents on all devices; staff who triage alerts | Coverage report; handled alerts; a tested containment | Without triage it is a tool, not monitoring. No 24/7 coverage |
-| C2 Project authorization and access reviews | Proteger Q1, Q4 | Owner per project; review schedule | Review records; separation tests | Project data only. No MFA, no classification |
+| C2 Project authorisation and access reviews | Proteger Q1, Q4 | Owner per project; review schedule | Review records; separation tests | Project data only. No MFA, no classification |
 | C3 Fire detection and suppression | Proteger Q30 | Maintenance contract; alarm procedure | Inspection and test records | No off-site copy, no continuity plan |
 | C4 Intrusion detection and CCTV | Detetar Q5; Proteger Q2 | Someone who answers alarms; footage retention | Alarm logs; response times | Does not lower intrusion frequency |
 | C5 Second supplier and safety stock | Identificar Q18 (partly); Proteger Q30 | Contract; stock monitoring | Signed contract; stock records | Consumables only. Not a supplier security assessment |
@@ -54,18 +53,15 @@ Table 5.1 shows what each control can change. "Q" is the question number in the 
 
 **Overlaps, dependencies and conflicts**
 
-- C7 and C8 both reduce D1, but through different entry routes (stolen credentials and patchable flaws). Their capability effects do not overlap.
-- C2 and C7 complement each other. C7 checks who the user is, and C2 checks what the user may open.
-- C1 depends on people. Its detection value needs staff who read and act on alerts. The brief does not show those staff.
-- C3, C4 and C6 protect the site and the power supply, but not the data. X1 fills this gap: after a fire or ransomware, a clean copy exists off site.
-- C1 and X1 act on D1 at different times. C1 stops encryption early, and X1 shortens recovery when encryption still happens.
-- X2 completes C2 and C7 for the partner. C7 adds MFA to its VPN, C2 limits what it opens, and X2 checks once a year that this still holds.
-- X1 and X2 depend on people most of all. X1 without restore tests and X2 without a checklist and follow-up are purchases, not capabilities.
+- **D1 routes.** C7, C8 and X2 act on separate D1 entry routes (stolen credentials, patchable flaws, partner routes), so they do not overlap. C1 and X1 act later: C1 stops encryption, and X1 shortens recovery when encryption still happens.
+- **Access.** C7 checks who the user is, C2 checks what the user may open, and X2 checks once a year that the partner's access still fits.
+- **Site and data.** C3, C4 and C6 protect the site and the power supply, but not the data. X1 fills this gap with a clean off-site copy.
+- **People.** C1, X1 and X2 depend on staff: someone must triage alerts, run restore tests and follow up review findings. Without them, each one is a purchase, not a capability.
 - We found no conflict between the ten controls.
 
 ## 5.4 Joint projection and gaps
 
-Table 5.2 assumes that all ten controls are implemented **and operated with their prerequisites**. We projected per question: in the tool, option n of a question describes level n. We credited a question only when a control gives the practice and the evidence it asks for.
+Table 5.2 assumes that all ten controls are implemented **and operated with their prerequisites**. We projected per question, because in the tool option n of a question describes level n. We credited a question only when a control gives both the practice and its evidence.
 
 **Table 5.2. Projected level per objective with all ten controls**
 
@@ -73,22 +69,20 @@ Table 5.2 assumes that all ten controls are implemented **and operated with thei
 |---|---|---|---|---|
 | Identificar | 1 | 1 | Vulnerabilities handled by a process (C8); supplier risk assessed and reviewed (X2, C5); better inventory for patching (C8, partly) | Risk method and criteria; classification and critical-asset list; continuity requirements; policy awareness |
 | Proteger | 1 | 1 | Access procedures and reviews (C2); MFA (C7); physical monitoring (C4); patch process (C8); site resilience (C3, C6); off-site copy with restore tests (X1) | Recurring training; change management; data classification; policy review; tested response plans |
-| Detetar | 1 | 1 (close to 2) | Endpoint and malware detection (C1); physical monitoring (C4); automatic vulnerability scans (C8) | Central collection and correlation of events; an event process with impact criteria; staff who triage alerts; detection tests |
+| Detetar | 1 | 1 (close to 2) | Endpoint and malware detection (C1); physical monitoring (C4); automatic vulnerability scans (C8); partner checks (X2, partly) | Central collection and correlation of events; an event process with impact criteria; staff who triage alerts; detection tests |
 | Responder | 1 | 1 | Automatic isolation of an endpoint (C1, partly) | A response plan with roles and escalation; playbooks; reporting criteria; a communication plan; a forensic procedure |
-| Recuperar | 1 | 1 (close to 2) | Recovery from a tested off-site copy (X1); smaller losses from fire, power cuts and supply stops (C3, C5, C6) | A written recovery plan; a communication plan for staff, customers and management (Q2, Q3) |
+| Recuperar | 1 | 1 | Recovery from a tested off-site copy (X1); smaller losses from fire, power cuts and supply stops (C3, C5, C6) | A written recovery plan; a communication plan for staff, customers and management (Q2, Q3) |
 
 **[TODO: replace "level 1/2" with the framework's level names.]**
 
-**Why no objective rises.** Most of the ten controls are technical purchases. They raise single questions in each objective. X1 and X2 bring the only process elements (restore tests and a supplier review), and they raise questions in Proteger, Recuperar and Identificar. But level 2 in every objective needs documented processes, plans, training and tests. No control in the catalogue gives those. As the brief says, a purchase does not by itself establish governance, coverage, training or tested operation.
+**Why no objective rises.** Most of the ten controls are technical purchases, and each raises single questions. Only C2, X1 and X2 bring a routine (access reviews, restore tests, a supplier review). But level 2 in every objective also needs documented processes, plans, training and tests, and no control gives those. A purchase does not by itself establish governance, coverage, training or tested operation (brief, Section 4).
 
-**Why Recuperar is close to 2.** X1 can move Q1 (recovery using backups), but Q2 and Q3 ask for a communication plan, and no control gives one.
-
-**Why Detetar is close to 2.** Four of its ten answered questions could move to option 2 (Q4, Q5, Q7, Q10). We kept it at 1 because the central-collection gap (Q2) and the lack of detection tests remain, and because C1 only gives monitoring if staff handle its alerts.
+**Why Detetar is close to 2.** Four of its ten answered questions could move (Q4, Q5, Q7, Q10). We kept it at 1 because central collection (Q2) and detection tests are still missing, and C1 only monitors if staff handle its alerts. Recuperar stays at 1 for a similar reason: X1 can move Q1, but Q2 and Q3 need a communication plan.
 
 **Limits of the projection.**
 
-- The tool does not publish how it turns answers into a level. We assumed that a level needs most questions of the objective at that option.
-- The projection credits controls that are operated well. If C1 has no one to triage alerts, or C8 has no deadlines, the projected gains in Detetar and Proteger disappear.
-- We did not run the tool a second time, as the brief allows.
+- The tool does not publish how answers become a level. We assumed that a level needs most questions of the objective at that option.
+- The projection assumes the controls are operated well. If C1 has no one to triage alerts, or C8 has no deadlines, the gains in Detetar and Proteger disappear.
+- The projection is our reading, not a second run of the tool (the brief does not require one).
 
-**What would move the levels.** The cheapest path to level 2 is not more technology. It is the practices the controls assume: a reviewed policy, a simple risk method, recurring training, an offline backup with tested restores, and a tested response plan. X1 gives the offline backup with tested restores, so the other four practices remain as the gaps.
+**What would move the levels.** The next step is not more technology. It is the practices the controls assume: a reviewed policy, a simple risk method, recurring training and a tested response plan.

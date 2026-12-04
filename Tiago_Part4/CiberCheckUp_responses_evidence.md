@@ -50,7 +50,7 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
 | 1 | Identity lifecycle defined | 1 | I | "Access reviews and offboarding depend on manual requests." There is no access policy or procedure (option 2). We assume new access is granted by copying past patterns, as option 1 says. |
 | 2 | Physical access controls | 1 | S | "Cards restrict physical access and visitors are escorted." The brief describes no integration with identity management and no regular review. |
 | 3 | Remote access managed | 2 | I | The partner uses "individual VPN accounts", so remote access is controlled and option 1 does not fit. ID01 provides identities; we assume the VPN uses them (central and integrated). Option 3 is excluded: "no MFA". |
-| 4 | Least privilege and segregation of duties | 1 | S | "Individual accounts." This matches option 1. Project-level authorization "has not been systematically tested". |
+| 4 | Least privilege and segregation of duties | 1 | S | "Individual accounts." This matches option 1. Project-level authorisation "has not been systematically tested". |
 | 5 | Network integrity protected | 1 | S | "Segmentation limits communication between servers, production, staff and guests." The diagram shows a DMZ and an isolated guest network. The brief does not say whether changes are approved (2) or reviewed (3). |
 | 6 | Staff security training | 1 | S | "Staff receive onboarding guidance but no recurring security training." The onboarding guidance counts as an awareness action. There is no mandatory training plan. |
 | 7 | Privileged users understand their roles | blank | B-ND | The brief names two IT staff and an IT lead, but says nothing about how privileged users learn their duties. |
@@ -62,7 +62,7 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
 | 13 | Exfiltration protection | blank | B-NF | No protection against data exfiltration is described, and risk D2 (copying of confidential projects) shows the gap. All three options claim an existing protection. |
 | 14 | Integrity verification | 1 | I | "Approved versions should be protected, but project-level authorisation has not been systematically tested." We read this as non-systematic integrity checking. |
 | 15 | Secure baseline configuration | 1 | I | No baseline is described, and updates have no deadlines. We assume security settings are informal. |
-| 16 | Secure software development | blank | B-NF | WEB01/APP01 run "a custom Linux application". The portal has a CVSS 9.8 remote code execution flaw (§6, p. 6), and authorization was not tested. Who develops the application and with what requirements is not described. Option 1 already claims minimum security requirements. |
+| 16 | Secure software development | blank | B-NF | WEB01/APP01 run "a custom Linux application". The portal has a CVSS 9.8 remote code execution flaw (§6, p. 6), and authorisation was not tested. Who develops the application and with what requirements is not described. Option 1 already claims minimum security requirements. |
 | 17 | Change management | blank | B-ND | The brief does not describe change management. |
 | 18 | Backups made, kept and tested | 1 | S | "Daily online backups at the same site." Option 3 is excluded: "No external, offline or immutable copy. Last restore test: 18 months ago." No formal backup rules (option 2) are described. |
 | 19 | Data destroyed per policy | 1 | S | "Deletion requests are reviewed individually." Retention periods are fixed (90 or 30 days), but no destruction procedure is documented. |
@@ -89,7 +89,7 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
 | 5 | Physical environment monitored | 1 | I | Cards restrict access and visitors are escorted. There is no intrusion detection or CCTV (these are control C4). We assume physical incidents are recorded ad hoc. |
 | 6 | Staff activity monitored | blank | B-ND | The brief does not describe staff monitoring. |
 | 7 | Malicious code detected | 1 | I | No antivirus or EDR is described; EDR is a candidate (C1) and ransomware is risk D1. We assume detection is reactive. |
-| 8 | Unauthorized mobile apps detected | blank | B-ND | The brief does not describe company mobile devices. |
+| 8 | Unauthorised mobile apps detected | blank | B-ND | The brief does not describe company mobile devices. |
 | 9 | Service-provider activity monitored | 1 | I | The partner has individual VPN accounts, so its activity can be attributed. With basic alerts and no central monitoring, any detection is manual. **Weakest answered item:** the brief does not say the partner is monitored. |
 | 10 | Vulnerabilities detected automatically | 1 | I | The CVSS 9.8 flaw is known (§6, p. 6), so some one-off search happens. Updates have no deadlines. |
 | 11 | Detection roles defined | 2 | S | "The IT lead coordinates security"; staff "report incidents to IT". The people who handle events are identified. No established detection process (option 3). |
