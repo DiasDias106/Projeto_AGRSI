@@ -70,7 +70,7 @@ Initial result (CiberCheckUp export, 4 Dec 2026): level 1 in all five objectives
 | Responder | 1 | 1 | Q11 partly by C1 (automatic isolation of an endpoint) | A response plan with containment, eradication, roles and escalation (Q1); playbooks and staff duties (Q2); reporting criteria (Q3); communication plan (Q4–Q6); forensic procedure (Q9) |
 | Recuperar | 1 | 1 | None directly. C3, C5 and C6 lower the size of losses, but they create no recovery plan | Formal recovery rules using backups and a backup-management process (Q1); communication plan (Q2–Q3) |
 
-Main message for R5: the eight catalogue controls are mostly technical. They raise single questions in Proteger and Detetar, but no objective reaches level 2, because each level 2 needs documented processes, plans, training and tests that no control provides ("a purchase does not necessarily establish governance, coverage, training or tested operation", brief §4). X1 and X2 should be checked against these gaps (for example, offline backups with tested restores, or a tested response plan).
+Main message for R5: the eight catalogue controls are mostly technical. They raise single questions in Proteger and Detetar, but no objective reaches level 2, because each level 2 needs documented processes, plans, training and tests that no control provides ("a purchase does not necessarily establish governance, coverage, training or tested operation", brief Section 4). X1 and X2 should be checked against these gaps (for example, offline backups with tested restores, or a tested response plan).
 
 Caveats: the projected levels assume the tool's level follows most of the objective's questions; this rule is not published in the export. Detetar is "borderline" because four of its ten answered questions could move, but the central-collection and testing gaps remain.
 
@@ -199,4 +199,4 @@ All questions rated Low or Medium-low were left **blank** in the tool (20 in tot
 - Responder: 4, 6, 10
 - Recuperar: none
 
-For the report: the tool reads blank as "not applicable". Here it means "the brief gives no evidence", so state it as missing information with its assumption and uncertainty (brief §4). Check in the result whether blanks change how a level is calculated.
+For the report: the tool reads blank as "not applicable". Here it means "the brief gives no evidence", so state it as missing information with its assumption and uncertainty (brief Section 4). Check in the result whether blanks change how a level is calculated.

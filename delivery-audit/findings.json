@@ -1,0 +1,430 @@
+{
+ "projeto": "AGRSI IberoPrint3D Grupo 6 G06",
+ "data": "2026-12-05",
+ "veredicto": "NÃO PRONTO",
+ "enunciado": [
+  "AGRSI_IberoPrint3D_assignment.pdf",
+  "IberoPrint3D-brief-context.md"
+ ],
+ "requisitos": [
+  {
+   "id": "R1",
+   "descricao": "Avaliação dos 9 riscos",
+   "fonte": "brief §3 Parte 1",
+   "estado": "cumprido",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R2",
+   "descricao": "X1/X2",
+   "fonte": "brief §3 Parte 2",
+   "estado": "cumprido",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R3",
+   "descricao": "Recomendações A/B/C",
+   "fonte": "brief §3 Parte 3",
+   "estado": "cumprido",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R4",
+   "descricao": "CiberCheckUp e evidência",
+   "fonte": "brief §4",
+   "estado": "cumprido",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R5",
+   "descricao": "Matriz e projeção",
+   "fonte": "brief §4",
+   "estado": "cumprido",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R6",
+   "descricao": "Report.pdf ≤10 páginas",
+   "fonte": "brief §1",
+   "estado": "em falta",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R7",
+   "descricao": "Calculations.xlsx único",
+   "fonte": "brief §1",
+   "estado": "parcial",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R8",
+   "descricao": "Referências, apêndices, autores",
+   "fonte": "brief §1",
+   "estado": "parcial",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R9",
+   "descricao": "Declaração de ferramentas",
+   "fonte": "brief §1",
+   "estado": "parcial",
+   "evidencia": "ver RELATORIO.md secção 2"
+  },
+  {
+   "id": "R10",
+   "descricao": "Um ZIP",
+   "fonte": "brief §1",
+   "estado": "parcial",
+   "evidencia": "ver RELATORIO.md secção 2"
+  }
+ ],
+ "achados": [
+  {
+   "id": "F01",
+   "severidade": "crítico",
+   "categoria": "D",
+   "requisito": "R6",
+   "ficheiro": "(novo) Report.pdf",
+   "local": "-",
+   "problema": "Relatório final não existe; secções em 6 ficheiros",
+   "evidencia": "R1, R2, Controls, R4, R5, R6 separados",
+   "correcao": "Montar documento único com capa, R1-R6, referências, apêndices; exportar PDF",
+   "esforco": "alto",
+   "auto_corrigivel": false,
+   "contexto_necessario": [
+    "IberoPrint3D-brief-context.md §2",
+    "todos os rascunhos R*"
+   ],
+   "estado": "pendente",
+   "nota": "Precisa de decisão ou dados do grupo."
+  },
+  {
+   "id": "F02",
+   "severidade": "alto",
+   "categoria": "D",
+   "requisito": "R6",
+   "ficheiro": "rascunhos R1-R6",
+   "local": "todo",
+   "problema": "Texto excede 10 páginas",
+   "evidencia": "≈8640 palavras (R4 2630, R5 1752, R2 1570, R3 1536, R1 610, R6 539)",
+   "correcao": "Cortar para ≈5000 palavras; tabelas longas para apêndices, decisões no corpo",
+   "esforco": "alto",
+   "auto_corrigivel": false,
+   "contexto_necessario": [
+    "brief §4 sobre apêndices"
+   ],
+   "estado": "pendente",
+   "nota": "Precisa de decisão ou dados do grupo."
+  },
+  {
+   "id": "F03",
+   "severidade": "alto",
+   "categoria": "G",
+   "requisito": "R7",
+   "ficheiro": "Part1_Risk_Register.xlsx; Part3_Recommendations.xlsx",
+   "local": "-",
+   "problema": "Dois workbooks; brief pede um Calculations.xlsx",
+   "evidencia": "Inputs e Controls duplicados",
+   "correcao": "Fundir num único ficheiro com uma folha Inputs; recalcular e verificar Checks",
+   "esforco": "médio",
+   "auto_corrigivel": true,
+   "contexto_necessario": [
+    "build_register_v2.py",
+    "Appendix_Calculations_Part3.md"
+   ],
+   "estado": "aberto"
+  },
+  {
+   "id": "F04",
+   "severidade": "alto",
+   "categoria": "A",
+   "requisito": "R2",
+   "ficheiro": "Controls(0.1)_en.md/.docx",
+   "local": "linhas 21, 37",
+   "problema": "Pressupostos €250/dia, €600, 40% por decidir; €130 inverte X1 vs C7",
+   "evidencia": "R6:11 'C7 has the best NPV'; X1 NPV ≈2433 com €130",
+   "correcao": "André decide; propagar a docx, md, ambos workbooks, R4, R6, Apêndice B; tirar marcas",
+   "esforco": "médio",
+   "auto_corrigivel": false,
+   "contexto_necessario": [
+    "VALIDACAO_PENDENTE.md",
+    "R4",
+    "R6"
+   ],
+   "estado": "pendente",
+   "nota": "Precisa de decisão ou dados do grupo."
+  },
+  {
+   "id": "F05",
+   "severidade": "alto",
+   "categoria": "D",
+   "requisito": "R9",
+   "ficheiro": "Andre_Part2/Tools_Declaration_draft.md",
+   "local": "linhas 3, 11, 13",
+   "problema": "Linhas do André e Tiago por preencher; nota de rascunho",
+   "evidencia": "[tool] | [what for] | [how checked]",
+   "correcao": "André e Tiago preenchem; apagar nota",
+   "esforco": "baixo",
+   "auto_corrigivel": false,
+   "contexto_necessario": [],
+   "estado": "pendente",
+   "nota": "Precisa de decisão ou dados do grupo."
+  },
+  {
+   "id": "F06",
+   "severidade": "alto",
+   "categoria": "D",
+   "requisito": "R9",
+   "ficheiro": "Tools_Declaration_draft.md",
+   "local": "-",
+   "problema": "Trabalho de colega passou por ferramenta externa, contra o brief",
+   "evidencia": "Brief: 'Do not submit ... classmates' work to external tools'",
+   "correcao": "Decisão do grupo sobre declaração; confirmar com docente se houver dúvida",
+   "esforco": "baixo",
+   "auto_corrigivel": false,
+   "contexto_necessario": [
+    "VALIDACAO_PENDENTE.md"
+   ],
+   "estado": "pendente",
+   "nota": "Precisa de decisão ou dados do grupo."
+  },
+  {
+   "id": "F07",
+   "severidade": "alto",
+   "categoria": "D",
+   "requisito": "R8",
+   "ficheiro": "R1, Controls, R2, R4, R5",
+   "local": "-",
+   "problema": "Sem lista de referências única",
+   "evidencia": "R1:39 'to merge into the report references'",
+   "correcao": "Lista única e estilo único, incl. versão/data CiberCheckUp",
+   "esforco": "médio",
+   "auto_corrigivel": true,
+   "contexto_necessario": [],
+   "estado": "corrigido",
+   "nota": "Criado References.md na raiz: junta R1, R2, Controls, Apêndice A e as fontes citadas no R4 (Gordon-Loeb, CVSS v3.1) e no R5 (QNRCS, CiberCheckUp)."
+  },
+  {
+   "id": "F08",
+   "severidade": "médio",
+   "categoria": "D",
+   "requisito": "R8",
+   "ficheiro": "(capa)",
+   "local": "-",
+   "problema": "Sem identificação do grupo e autores",
+   "evidencia": "brief: 'Identify the group profile and all authors'",
+   "correcao": "Capa com Grupo 6, G06, nomes e números",
+   "esforco": "baixo",
+   "auto_corrigivel": false,
+   "contexto_necessario": [],
+   "estado": "pendente",
+   "nota": "Precisa de decisão ou dados do grupo."
+  },
+  {
+   "id": "F09",
+   "severidade": "médio",
+   "categoria": "D",
+   "requisito": "R8",
+   "ficheiro": "Tiago_Part4/R5_capability_analysis_draft.md",
+   "local": "linhas 4, 16, 41",
+   "problema": "Letra do apêndice por definir",
+   "evidencia": "[APPENDIX]",
+   "correcao": "A registo, B cálculos, C CiberCheckUp, D matriz completa",
+   "esforco": "baixo",
+   "auto_corrigivel": true,
+   "contexto_necessario": [],
+   "estado": "corrigido",
+   "nota": "R5: as 3 marcas [APPENDIX] substituídas (C = CiberCheckUp, D = matriz). Evidence passa a 'Appendix C'. Criado Tiago_Part4/Appendix_D_Capability_Matrix.md a partir da tabela B do Tiago, sem alterar o conteúdo."
+  },
+  {
+   "id": "F10",
+   "severidade": "médio",
+   "categoria": "A",
+   "requisito": "R1",
+   "ficheiro": "Francisco_Part1/R2_Risk_Assessment_draft.md",
+   "local": "linha 36",
+   "problema": "Marca por resolver",
+   "evidencia": "[CONFIRM AFTER GROUP REVIEW]",
+   "correcao": "Revisão em grupo de D3/F3/O3; tirar marca",
+   "esforco": "baixo",
+   "auto_corrigivel": false,
+   "contexto_necessario": [],
+   "estado": "pendente",
+   "nota": "Precisa de decisão ou dados do grupo."
+  },
+  {
+   "id": "F11",
+   "severidade": "médio",
+   "categoria": "D",
+   "requisito": "R3",
+   "ficheiro": "Controls(0.1)_en.md",
+   "local": "linhas 19, 35, 59",
+   "problema": "'annual net benefit' €685 vs CBA €309.32 no Apêndice B",
+   "evidencia": "Termos diferentes para métricas diferentes",
+   "correcao": "Usar 'net cash flow' no R3",
+   "esforco": "baixo",
+   "auto_corrigivel": true,
+   "contexto_necessario": [
+    "Appendix_Calculations_Part3.md"
+   ],
+   "estado": "corrigido",
+   "nota": "'annual net benefit' passa a 'annual net cash flow' no Controls md e docx (3 sítios + tabela); nota do R4:17 ajustada ao novo termo."
+  },
+  {
+   "id": "F12",
+   "severidade": "médio",
+   "categoria": "D",
+   "requisito": null,
+   "ficheiro": "Appendix_Calculations_Part3.md; Part3_Recommendations.xlsx; CiberCheckUp_responses_evidence.md",
+   "local": "apx 18,20; ~30 células; ~10 linhas",
+   "problema": "Notação § ainda presente",
+   "evidencia": "'brief §7'",
+   "correcao": "Substituir por 'Section n'",
+   "esforco": "baixo",
+   "auto_corrigivel": true,
+   "contexto_necessario": [],
+   "estado": "corrigido",
+   "nota": "§n passa a 'Section n' no Apêndice B, no evidence.md, no Part4 draft e em todas as células do Part3_Recommendations.xlsx (via Excel). Verificado: 0 § e 0 erros; VAL X1 1 235,01 e C3 -19 702,39 inalterados."
+  },
+  {
+   "id": "F13",
+   "severidade": "médio",
+   "categoria": "D",
+   "requisito": null,
+   "ficheiro": "R6_Conclusion_draft.md; Appendix_Calculations_Part3.md",
+   "local": "R6:7; apêndice secções 3,5",
+   "problema": "'>' usado como seta",
+   "evidencia": "'(12 > 9)', '5,250 > 1,050'",
+   "correcao": "Usar →",
+   "esforco": "baixo",
+   "auto_corrigivel": true,
+   "contexto_necessario": [],
+   "estado": "corrigido",
+   "nota": "29 setas '>' passam a '→' no R4, R6 e Apêndice B; 'CBA > 0' (comparação) mantido."
+  },
+  {
+   "id": "F14",
+   "severidade": "médio",
+   "categoria": "G",
+   "requisito": "R10",
+   "ficheiro": "Tiago_Part4/Part4_capability_draft.md e ficheiros de suporte",
+   "local": "-",
+   "problema": "Ficheiros de trabalho/desatualizados não devem ir no ZIP",
+   "evidencia": "Tabela C 'Projected with C1–C8'",
+   "correcao": "Excluir do ZIP",
+   "esforco": "baixo",
+   "auto_corrigivel": true,
+   "contexto_necessario": [],
+   "estado": "pendente",
+   "nota": "Sem apagar nada: os ficheiros a excluir estão listados no inventário; tratar ao montar o ZIP."
+  },
+  {
+   "id": "F15",
+   "severidade": "médio",
+   "categoria": "G",
+   "requisito": null,
+   "ficheiro": "git",
+   "local": "main ahead 5",
+   "problema": "5 commits locais não enviados",
+   "evidencia": "git status: [ahead 5]",
+   "correcao": "Decidir push ou merge pelo Tiago",
+   "esforco": "baixo",
+   "auto_corrigivel": false,
+   "contexto_necessario": [],
+   "estado": "corrigido",
+   "nota": "Push feito para origin/main a pedido do utilizador."
+  },
+  {
+   "id": "F16",
+   "severidade": "médio",
+   "categoria": "E",
+   "requisito": null,
+   "ficheiro": "repositório GitHub",
+   "local": "-",
+   "problema": "Repo público com enunciado e rascunhos antes da entrega",
+   "evidencia": "github.com/DiasDias106/Projeto_AGRSI público",
+   "correcao": "Considerar tornar privado",
+   "esforco": "baixo",
+   "auto_corrigivel": false,
+   "contexto_necessario": [],
+   "estado": "pendente",
+   "nota": "Precisa de decisão ou dados do grupo."
+  },
+  {
+   "id": "F17",
+   "severidade": "baixo",
+   "categoria": "D",
+   "requisito": null,
+   "ficheiro": "Controls(0.1)_en.md/.docx",
+   "local": "linhas 31, 35",
+   "problema": "Ortografia US",
+   "evidencia": "'catalog', 'authoriz-'",
+   "correcao": "catalogue, authoris-",
+   "esforco": "baixo",
+   "auto_corrigivel": true,
+   "contexto_necessario": [],
+   "estado": "corrigido",
+   "nota": "catalog → catalogue, authorization → authorisation no md e docx."
+  },
+  {
+   "id": "F18",
+   "severidade": "baixo",
+   "categoria": "G",
+   "requisito": "R4",
+   "ficheiro": "Tiago_Part4/ChiberCheckUp_Resultados.pdf",
+   "local": "nome; evidence.md:16",
+   "problema": "Gralha no nome",
+   "evidencia": "'Chiber'",
+   "correcao": "Renomear e atualizar referência",
+   "esforco": "baixo",
+   "auto_corrigivel": true,
+   "contexto_necessario": [],
+   "estado": "corrigido",
+   "nota": "git mv para CiberCheckUp_Resultados.pdf; referência no evidence.md atualizada."
+  },
+  {
+   "id": "F19",
+   "severidade": "baixo",
+   "categoria": "D",
+   "requisito": "R6",
+   "ficheiro": "títulos dos rascunhos",
+   "local": "linha 1-4",
+   "problema": "Restos de rascunho",
+   "evidencia": "'(draft v4, Tiago...)', 'Delete this note'",
+   "correcao": "Remover na montagem",
+   "esforco": "baixo",
+   "auto_corrigivel": true,
+   "contexto_necessario": [],
+   "estado": "pendente",
+   "nota": "Os títulos de rascunho saem ao montar o Report (F01)."
+  }
+ ],
+ "comandos": [
+  {
+   "cmd": "git status -sb; git log",
+   "resultado": "ok",
+   "resumo": "ahead 5; sem menções proibidas"
+  },
+  {
+   "cmd": "grep marcas e §",
+   "resultado": "ok",
+   "resumo": "ver F05,F09,F10,F12"
+  },
+  {
+   "cmd": "wc -w rascunhos",
+   "resultado": "ok",
+   "resumo": "≈8640 palavras"
+  },
+  {
+   "cmd": "openpyxl Part3_Recommendations.xlsx",
+   "resultado": "ok",
+   "resumo": "301 fórmulas, 0 erros"
+  }
+ ],
+ "nao_verificado": [
+  "n.º real de páginas (Report.pdf não existe)",
+  "números de aluno",
+  "aceitação de dois workbooks pelo docente",
+  "conteúdo do PNG/PDF CiberCheckUp além da transcrição"
+ ]
+}

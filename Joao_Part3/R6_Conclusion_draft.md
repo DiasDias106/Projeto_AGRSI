@@ -4,7 +4,7 @@ IberoPrint3D faces two High risks: ransomware (D1) and disclosure of confidentia
 
 We compared the three recommendations as alternatives, each with the full €25,000 budget:
 
-- **A (D1, X1 off-site immutable backup)** is the only option with a positive NPV (€1,235) that also takes its risk out of the High band (12 > 9). Its result depends on a fast restore, so restore tests are a condition, not an extra.
+- **A (D1, X1 off-site immutable backup)** is the only option with a positive NPV (€1,235) that also takes its risk out of the High band (12 → 9). Its result depends on a fast restore, so restore tests are a condition, not an extra.
 - **B (F1, C3 fire detection and suppression)** has a negative NPV (-€19,702) and does not change the score (5). It is a safety and survival decision. Management should approve it if it has low tolerance for a business-ending event, or if insurance or the landlord adds about €4,935 per year of benefit.
 - **C (D3, C2 project authorisation and access reviews)** has a negative NPV on D3 alone (-€6,819) but treats the root cause that D3 shares with D2. Counted as a side effect, it lowers the D2 ALE from €5,250 to €1,050.
 

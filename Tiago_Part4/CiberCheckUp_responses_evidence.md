@@ -1,19 +1,19 @@
-# Appendix: Initial CiberCheckUp responses, evidence and assumptions
+# Appendix C. Initial CiberCheckUp responses, evidence and assumptions
 
-Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses and actual results, plus the evidence/assumptions used"). Checked against the full brief on 3 Dec 2026.
+Draft for the "CiberCheckUp evidence" appendix (brief Section 4: "Initial responses and actual results, plus the evidence/assumptions used"). Checked against the full brief on 3 Dec 2026.
 
 ## How the tool was answered
 
 - The tool was answered **once**, for the company's **initial** state. None of the controls C1–C8, X1 or X2 is assumed. The group's own risk register is not counted as a company practice.
-- **Source.** Unless noted, every answer uses brief §2, p. 2: the architecture text, the architecture diagram, and the table "Initial practice and evidence". Other pages are cited when used.
+- **Source.** Unless noted, every answer uses brief Section 2, p. 2: the architecture text, the architecture diagram, and the table "Initial practice and evidence". Other pages are cited when used.
 - **Options.** The tool offers three options for each question (1, 2, 3), plus blank, which the tool defines as "not applicable".
 - **Basis codes** used in the tables:
   - **S (stated):** the brief states the practice directly.
   - **I (inferred):** the brief does not describe the practice. We chose the lowest option because it is the only one consistent with the stated facts. The assumption is written in the row.
-  - **B-ND (blank, not described):** the brief gives no evidence for any option. Choosing an option would invent a capability (brief §4).
+  - **B-ND (blank, not described):** the brief gives no evidence for any option. Choosing an option would invent a capability (brief Section 4).
   - **B-NF (blank, no option fits):** the brief describes the practice, but even the lowest option claims more than the company has.
 - **Meaning of blank.** In this assessment, blank means "no evidence in the case", not "not applicable". This matters when reading the tool's result. If the tool calculates a level only from the answered questions, the blanks may make some levels look higher than the evidence supports.
-- **Tool and date:** CNCS CiberCheckUp, questionnaire "Capacidades Mínimas", completed and exported on 4 Dec 2026, 09:31 (export file: ChiberCheckUp_Resultados.pdf). The export shows no version number. Framework: QNRCS (National Cybersecurity Framework), CNCS, version 1.0 (English edition, April 2020).
+- **Tool and date:** CNCS CiberCheckUp, questionnaire "Capacidades Mínimas", completed and exported on 4 Dec 2026, 09:31 (export file: CiberCheckUp_Resultados.pdf). The export shows no version number. Framework: QNRCS (National Cybersecurity Framework), CNCS, version 1.0 (English edition, April 2020).
 - **Result:** level 1 in all five objectives (Identificar 1, Proteger 1, Detetar 1, Responder 1, Recuperar 1). The export lists only the answered questions, numbered again from 1 inside each objective.
 
 ---
@@ -33,12 +33,12 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
 | 9 | Resilience requirements defined | 1 | I | "There is no formal continuity plan", which excludes options 2 and 3. UPS for servers and network and a cooled technical room show some minimum infrastructure requirements. We assume they are documented informally. |
 | 10 | Security policy defined and communicated | 1 | S | "A basic security policy is approved, with no scheduled review." Staff get onboarding guidance (communication), but there is no recurring training (option 2) and no review (option 3). |
 | 11 | Legal and regulatory requirements | blank | B-ND | The brief does not mention laws or regulations. The retention periods and the review of deletion requests are business rules, not evidence of legal knowledge. |
-| 12 | Vulnerabilities identified | 1 | S | "Updates have no deadlines by criticality." The portal has a known CVSS 9.8 flaw (§6, p. 6). Detection exists, but there is no formal treatment process. |
+| 12 | Vulnerabilities identified | 1 | S | "Updates have no deadlines by criticality." The portal has a known CVSS 9.8 flaw (Section 6, p. 6). Detection exists, but there is no formal treatment process. |
 | 13 | Threat information shared with interest groups | blank | B-ND | The brief says nothing about contacts or information sharing with external groups. |
 | 14 | Threats identified and classified | 1 | I | "Risk management is ad hoc." We assume at most a generic list of threats exists. The six supplied risks are inputs to our assessment, not a company practice. |
 | 15 | Risk management based on threats, vulnerabilities, probability and impact | blank | B-NF | "Risk management is ad hoc." The lowest option already needs a documented risk method, which the company does not have. |
 | 16 | Risk management process defined | 1 | S | "Risk management is ad hoc." This matches option 1: strategies "not defined or not consistent". |
-| 17 | Risk treatment strategy defined | 1 | S | Risk management is ad hoc, so treatment is decided case by case. The acceptance scales in §7 (p. 7) are rules for this exercise, not company practice. |
+| 17 | Risk treatment strategy defined | 1 | S | Risk management is ad hoc, so treatment is decided case by case. The acceptance scales in Section 7 (p. 7) are rules for this exercise, not company practice. |
 | 18 | Supply-chain risk managed | 1 | S | Suppliers are known (Q6), but there is no supplier security assessment, so no risk management is applied to them. |
 | 19 | Supplier contracts follow supply-chain risk plan | 2 | S | "Supplier confidentiality clauses exist": security is in the contracts (option 2). Option 3 is excluded ("without periodic security assessment"). A formal contracting process (option 1) is not described. |
 | 20 | Disaster plan exercised with suppliers | 1 | S | The critical suppliers are known (consumables, payment provider, modelling partner). There is no continuity plan and the response procedure is untested, which excludes options 2 and 3. |
@@ -62,14 +62,14 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
 | 13 | Exfiltration protection | blank | B-NF | No protection against data exfiltration is described, and risk D2 (copying of confidential projects) shows the gap. All three options claim an existing protection. |
 | 14 | Integrity verification | 1 | I | "Approved versions should be protected, but project-level authorisation has not been systematically tested." We read this as non-systematic integrity checking. |
 | 15 | Secure baseline configuration | 1 | I | No baseline is described, and updates have no deadlines. We assume security settings are informal. |
-| 16 | Secure software development | blank | B-NF | WEB01/APP01 run "a custom Linux application". The portal has a CVSS 9.8 remote code execution flaw (§6, p. 6), and authorisation was not tested. Who develops the application and with what requirements is not described. Option 1 already claims minimum security requirements. |
+| 16 | Secure software development | blank | B-NF | WEB01/APP01 run "a custom Linux application". The portal has a CVSS 9.8 remote code execution flaw (Section 6, p. 6), and authorisation was not tested. Who develops the application and with what requirements is not described. Option 1 already claims minimum security requirements. |
 | 17 | Change management | blank | B-ND | The brief does not describe change management. |
 | 18 | Backups made, kept and tested | 1 | S | "Daily online backups at the same site." Option 3 is excluded: "No external, offline or immutable copy. Last restore test: 18 months ago." No formal backup rules (option 2) are described. |
 | 19 | Data destroyed per policy | 1 | S | "Deletion requests are reviewed individually." Retention periods are fixed (90 or 30 days), but no destruction procedure is documented. |
 | 20 | Protection processes improved | 1 | S | The policy has "no scheduled review" and risk management is ad hoc. |
 | 21 | Response and recovery plans tested | 1 | S | The response procedure is "untested" and there is no continuity plan. The only exercise is the restore test 18 months ago, which is non-systematic. |
-| 22 | Security in HR processes | 1 | I | The company has 12 employees with individual accounts and onboarding guidance (§2), so staff are recorded. No hiring rules are described. |
-| 23 | Vulnerabilities managed | blank | B-NF | "Updates have no deadlines by criticality" and the CVSS 9.8 flaw is open (§6, p. 6). The lowest option already needs a vulnerability assessment plan. |
+| 22 | Security in HR processes | 1 | I | The company has 12 employees with individual accounts and onboarding guidance (Section 2), so staff are recorded. No hiring rules are described. |
+| 23 | Vulnerabilities managed | blank | B-NF | "Updates have no deadlines by criticality" and the CVSS 9.8 flaw is open (Section 6, p. 6). The lowest option already needs a vulnerability assessment plan. |
 | 24 | Maintenance planned and recorded | blank | B-ND | The brief does not describe maintenance of assets. |
 | 25 | Remote maintenance controlled | blank | B-ND | The brief does not describe remote maintenance. The partner VPN is for editing files, not for maintenance. |
 | 26 | Audit logs | 1 | S | The response procedure asks staff to "preserve logs". "Alerts are basic, without central monitoring." Logs exist with no formal management. |
@@ -91,7 +91,7 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
 | 7 | Malicious code detected | 1 | I | No antivirus or EDR is described; EDR is a candidate (C1) and ransomware is risk D1. We assume detection is reactive. |
 | 8 | Unauthorised mobile apps detected | blank | B-ND | The brief does not describe company mobile devices. |
 | 9 | Service-provider activity monitored | 1 | I | The partner has individual VPN accounts, so its activity can be attributed. With basic alerts and no central monitoring, any detection is manual. **Weakest answered item:** the brief does not say the partner is monitored. |
-| 10 | Vulnerabilities detected automatically | 1 | I | The CVSS 9.8 flaw is known (§6, p. 6), so some one-off search happens. Updates have no deadlines. |
+| 10 | Vulnerabilities detected automatically | 1 | I | The CVSS 9.8 flaw is known (Section 6, p. 6), so some one-off search happens. Updates have no deadlines. |
 | 11 | Detection roles defined | 2 | S | "The IT lead coordinates security"; staff "report incidents to IT". The people who handle events are identified. No established detection process (option 3). |
 | 12 | Detection processes tested | 1 | I | The response procedure is "untested" and no test of detection is described. We read the basic alerts as detection that is, at most, checked ad hoc. **Weak item:** the brief describes no measurement. |
 | 13 | Detections communicated | 1 | S | Staff report to IT and management is informed "when material". Reporting is informal. |

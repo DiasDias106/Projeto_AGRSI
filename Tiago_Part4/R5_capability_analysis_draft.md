@@ -1,7 +1,7 @@
 # R5. Capability analysis (draft v4, Tiago, 5 Dec 2026)
 
 Target: about 2.25 pages in the report. Detailed tables go to the CiberCheckUp appendix. British spelling, as in the brief and R2.
-Framework: QNRCS version 1.0 (CNCS; English edition April 2020), files `QNRCS.pdf` and `QNRCS-eng.pdf` in this folder. Open item: **[APPENDIX]** the letter of the CiberCheckUp appendix (R2 already uses Appendix A). X1 and X2 come from `Controls(0.1)_en.md` (André); his open `[ANDRÉ TO CONFIRM]` marks are about costs, not scope, so they do not change this section.
+Framework: QNRCS version 1.0 (CNCS; English edition April 2020), files `QNRCS.pdf` and `QNRCS-eng.pdf` in this folder. Appendices: A = risk register (R2), B = calculations (R4), C = CiberCheckUp responses and evidence, D = full control-to-capability matrix. X1 and X2 come from `Controls(0.1)_en.md` (André); his open `[ANDRÉ TO CONFIRM]` marks are about costs, not scope, so they do not change this section.
 
 ---
 
@@ -13,7 +13,7 @@ We completed the tool once, for the initial company context, on 4 Dec 2026 (ques
 
 **How the framework defines a level.** The QNRCS groups security measures into five objectives, then categories and subcategories. For each subcategory it gives a description, technical and process measures, and a list of **evidence**. The tool's questions follow these subcategories (for example, Proteger Q18 is PR.PI-4, "Backups of information are conducted, maintained and tested"). The QNRCS does not name maturity levels: it compares a current profile with a target profile. The tool reports a level from 1 to 3 per objective, and each question has three options that describe levels 1, 2 and 3. We therefore use these option texts as the level criteria, and the QNRCS evidence lists to decide what a control can prove.
 
-The answers, the export and the evidence for each answer are in Appendix **[APPENDIX]**.
+The answers, the export and the evidence for each answer are in Appendix C.
 
 We answered only from the facts in the brief, mainly the "Initial practice and evidence" text (p. 2). We used three rules:
 
@@ -38,7 +38,7 @@ Uncertainty: the export does not say how answers become a level. The 20 blanks c
 
 ## 5.3 Control-to-capability matrix
 
-Table 5.1 shows what each control can change (Q = question number in the tool). A control often moves one question, but rarely a whole objective. The full version, with each mechanism, is in Appendix **[APPENDIX]**.
+Table 5.1 shows what each control can change (Q = question number in the tool). A control often moves one question, but rarely a whole objective. The full version, with each mechanism, is in Appendix D.
 
 **Table 5.1. Control-to-capability matrix (short version)**
 

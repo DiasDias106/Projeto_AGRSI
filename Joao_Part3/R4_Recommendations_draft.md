@@ -14,7 +14,7 @@ We use a small set of indicators from the brief's formula table. Each one answer
 - **IRR**: the discount rate at which the NPV is zero. We compare it with our 8% rate (the hurdle rate). It is only defined when the yearly net cash flow is positive.
 - **Residual risk**: frequency, SLE, ALE and score after the control, with the brief's scales.
 
-The workbook uses the exact annuity factor (3.99271). The difference from the rounded 3.9927 is below €0.10. Note on terms: the "annual net benefit" in Section 3 (for X1, €1,785 - €1,100 = €685) is the yearly net cash flow used in the NPV. Our CBA also spreads the initial cost (ACS), as in the course (T04), so for X1 it is €309.32. Both lead to the same NPV.
+The workbook uses the exact annuity factor (3.99271). The difference from the rounded 3.9927 is below €0.10. Note on terms: the "annual net cash flow" in Section 3 (for X1, €1,785 - €1,100 = €685) is the yearly cash flow used in the NPV. Our CBA also spreads the initial cost (ACS), as in the course (T04), so for X1 it is €309.32. Both lead to the same NPV.
 
 **Decision rule** (the same for A, B and C):
 
@@ -32,11 +32,11 @@ D1 has the highest ALE of the supplied risks (€6,375/yr; SLE €31,875; ARO 0.
 
 | Control | Effect on D1 | Year-1 cost | ALE after | CBA/yr | NPV 5 yr | ROSI | IRR | Residual score |
 |---|---|---|---|---|---|---|---|---|
-| C1 EDR | ARO × 0.40 > 0.08 | €10,000 | €2,550.00 | -€3,176.83 | -€12,684.14 | -45.4% | n/a | 2 × 4 = 8 Moderate |
-| C7 MFA | ARO × 0.60 > 0.12 | €4,200 | €3,825.00 | €598.63 | €2,390.16 | 30.7% | 34.9% | 3 × 4 = 12 High |
-| C8 Patch management | ARO × 0.80 > 0.16 | €2,900 | €5,100.00 | -€125.91 | -€502.73 | -9.0% | -2.1% | 3 × 4 = 12 High |
-| **X1 Off-site immutable backup** | **Recovery 10 > 4 days, SLE €22,950** | **€2,600** | **€4,590.00** | **€309.32** | **€1,235.01** | **21.0%** | **35.8%** | **3 × 3 = 9 Moderate** |
-| X2 Supplier review | ARO × 0.90 > 0.18 | €1,000 | €5,737.50 | €12.27 | €49.00 | 2.0% | 11.7% | 3 × 4 = 12 High |
+| C1 EDR | ARO × 0.40 → 0.08 | €10,000 | €2,550.00 | -€3,176.83 | -€12,684.14 | -45.4% | n/a | 2 × 4 = 8 Moderate |
+| C7 MFA | ARO × 0.60 → 0.12 | €4,200 | €3,825.00 | €598.63 | €2,390.16 | 30.7% | 34.9% | 3 × 4 = 12 High |
+| C8 Patch management | ARO × 0.80 → 0.16 | €2,900 | €5,100.00 | -€125.91 | -€502.73 | -9.0% | -2.1% | 3 × 4 = 12 High |
+| **X1 Off-site immutable backup** | **Recovery 10 → 4 days, SLE €22,950** | **€2,600** | **€4,590.00** | **€309.32** | **€1,235.01** | **21.0%** | **35.8%** | **3 × 3 = 9 Moderate** |
+| X2 Supplier review | ARO × 0.90 → 0.18 | €1,000 | €5,737.50 | €12.27 | €49.00 | 2.0% | 11.7% | 3 × 4 = 12 High |
 
 **Choice: X1.** Only two controls take D1 out of High: C1 and X1. C1 loses €12,684 in NPV terms because its annual cost (€6,000) is larger than the loss it removes (€3,825/yr). X1 has a positive NPV (€1,235), a ROSI of 21% and an IRR of 35.8% (well above the 8% hurdle rate), and uses only 10% of the budget. Its annualised cost (€1,476) is also below the Gordon-Loeb benchmark of 37% of the D1 ALE (€2,359), used here only as a reference. X1 also treats the weakness that Part 1 found makes D1 worse: backups are online, on the same site and not tested for 18 months. It works whatever the entry route (stolen credentials, patchable flaw or partner route), because it acts after the attack.
 
@@ -58,7 +58,7 @@ F1 has the highest SLE (€257,875, more than ten times the budget), but a very 
 
 | Control | Effect on F1 | Year-1 cost | ALE after | CBA/yr | NPV 5 yr | ROSI | Residual score |
 |---|---|---|---|---|---|---|---|
-| **C3 Fire detection and suppression** | **ARO × 0.40 > 0.002; SLE unchanged** | **€19,200** | **€515.75** | **-€4,934.59** | **-€19,702.39** | **-86.5%** | **1 × 5 = 5 Moderate** |
+| **C3 Fire detection and suppression** | **ARO × 0.40 → 0.002; SLE unchanged** | **€19,200** | **€515.75** | **-€4,934.59** | **-€19,702.39** | **-86.5%** | **1 × 5 = 5 Moderate** |
 
 The yearly net cash flow is negative (-€426.38), so the IRR is not defined.
 
@@ -82,8 +82,8 @@ The yearly net cash flow is negative (-€426.38), so the IRR is not defined.
 
 | Control | Effect on D3 | Year-1 cost | ALE after | CBA/yr | NPV 5 yr | ROSI | Residual score |
 |---|---|---|---|---|---|---|---|
-| **C2 Project authorisation and access reviews** | **ARO × 0.68 > 0.17** | **€5,200** | **€1,049.75** | **-€1,707.83** | **-€6,818.85** | **-77.6%** | **3 × 2 = 6 Moderate** |
-| C7 MFA | ARO × 0.76 > 0.19 | €4,200 | €1,173.25 | -€1,580.87 | -€6,311.95 | -81.0% | 3 × 2 = 6 Moderate |
+| **C2 Project authorisation and access reviews** | **ARO × 0.68 → 0.17** | **€5,200** | **€1,049.75** | **-€1,707.83** | **-€6,818.85** | **-77.6%** | **3 × 2 = 6 Moderate** |
+| C7 MFA | ARO × 0.76 → 0.19 | €4,200 | €1,173.25 | -€1,580.87 | -€6,311.95 | -81.0% | 3 × 2 = 6 Moderate |
 
 Both have a negative yearly net cash flow on D3 alone, so the IRR is not defined.
 
@@ -97,10 +97,10 @@ Both have a negative yearly net cash flow on D3 alone, so the IRR is not defined
 
 ## 4.5 Summary and ties
 
-| Rec | Risk | Control | Year-1 cost | ALE before > after | NPV 5 yr | ROSI | Score before > after | Decision |
+| Rec | Risk | Control | Year-1 cost | ALE before → after | NPV 5 yr | ROSI | Score before → after | Decision |
 |---|---|---|---|---|---|---|---|---|
-| A | D1 | X1 | €2,600 | €6,375.00 > €4,590.00 | €1,235.01 | 21.0% | 12 High > 9 Moderate | Justified acceptance |
-| B | F1 | C3 | €19,200 | €1,289.38 > €515.75 | -€19,702.39 | -86.5% | 5 > 5 Moderate | Conditional; explicit management decision |
-| C | D3 | C2 | €5,200 | €1,543.75 > €1,049.75 | -€6,818.85 | -77.6% | 6 > 6 Moderate | Justified acceptance; D2 side effect |
+| A | D1 | X1 | €2,600 | €6,375.00 → €4,590.00 | €1,235.01 | 21.0% | 12 High → 9 Moderate | Justified acceptance |
+| B | F1 | C3 | €19,200 | €1,289.38 → €515.75 | -€19,702.39 | -86.5% | 5 → 5 Moderate | Conditional; explicit management decision |
+| C | D3 | C2 | €5,200 | €1,543.75 → €1,049.75 | -€6,818.85 | -77.6% | 6 → 6 Moderate | Justified acceptance; D2 side effect |
 
 A and B do not share a risk or a control. C7 appears as an alternative in A and in C, but on different risks, so the calculations are different. **Ties found:** (1) residual score 12 for C7, C8 and X2 in A, broken by NPV; (2) initial score 6 for D3, F3 and O3, broken by ALE, non-financial flag and control availability; (3) residual score 6 for C2 and C7 in C, broken by D3 risk reduction and the shared root cause with D2.
