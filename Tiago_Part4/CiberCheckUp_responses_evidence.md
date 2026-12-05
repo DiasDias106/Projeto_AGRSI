@@ -13,7 +13,8 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
   - **B-ND (blank, not described):** the brief gives no evidence for any option. Choosing an option would invent a capability (brief §4).
   - **B-NF (blank, no option fits):** the brief describes the practice, but even the lowest option claims more than the company has.
 - **Meaning of blank.** In this assessment, blank means "no evidence in the case", not "not applicable". This matters when reading the tool's result. If the tool calculates a level only from the answered questions, the blanks may make some levels look higher than the evidence supports.
-- **Tool version and date:** _to fill in from the result (Tiago)._
+- **Tool and date:** CNCS CiberCheckUp, questionnaire "Capacidades Mínimas", completed and exported on 4 Dec 2026, 09:31 (export file: ChiberCheckUp_Resultados.pdf). The export shows no version number. Framework: QNRCS (National Cybersecurity Framework), CNCS, version 1.0 (English edition, April 2020).
+- **Result:** level 1 in all five objectives (Identificar 1, Proteger 1, Detetar 1, Responder 1, Recuperar 1). The export lists only the answered questions, numbered again from 1 inside each objective.
 
 ---
 
@@ -44,38 +45,38 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
 
 ## 2. Proteger (30 questions)
 
-| Q   | Topic                                      | Answer | Basis | Evidence or justification                                                                                                                                                                                                                                                                                |
-| --- | ------------------------------------------ | ------ | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | Identity lifecycle defined                 | 1      | I     | "Access reviews and offboarding depend on manual requests." There is no access policy or procedure (option 2). We assume new access is granted by copying past patterns, as option 1 says.                                                                                                               |
-| 2   | Physical access controls                   | 1      | S     | "Cards restrict physical access and visitors are escorted." The brief describes no integration with identity management and no regular review.                                                                                                                                                           |
-| 3   | Remote access managed                      | 2      | I     | The partner uses "individual VPN accounts", so remote access is controlled and option 1 does not fit. ID01 provides identities; we assume the VPN uses them (central and integrated). Option 3 is excluded: "no MFA".                                                                                    |
-| 4   | Least privilege and segregation of duties  | 1      | S     | "Individual accounts." This matches option 1. Project-level authorization "has not been systematically tested".                                                                                                                                                                                          |
-| 5   | Network integrity protected                | 1      | S     | "Segmentation limits communication between servers, production, staff and guests." The diagram shows a DMZ and an isolated guest network. The brief does not say whether changes are approved (2) or reviewed (3).                                                                                       |
-| 6   | Staff security training                    | 1      | S     | "Staff receive onboarding guidance but no recurring security training." The onboarding guidance counts as an awareness action. There is no mandatory training plan.                                                                                                                                      |
-| 7   | Privileged users understand their roles    | blank  | B-ND  | The brief names two IT staff and an IT lead, but says nothing about how privileged users learn their duties.                                                                                                                                                                                             |
-| 8   | Top management roles                       | 1      | I     | "The IT lead coordinates security and reports to management", and management approved the policy. The roles of management are not recorded, so we assume they are informal.                                                                                                                              |
-| 9   | Stored data protected                      | 1      | I     | "Approved versions should be protected." Confidential projects can be flagged and retention periods are fixed. We read these as basic protection rules. There is no classification (option 2).                                                                                                           |
-| 10  | Data in transit protected                  | 1      | S     | "External portal access uses HTTPS"; the partner uses VPN. These are common encryption controls. No policy is described.                                                                                                                                                                                 |
-| 11  | Assets managed during removal and transfer | blank  | B-ND  | The brief does not describe removable media or physical data transfer.                                                                                                                                                                                                                                   |
-| 12  | Capacity for availability                  | 1      | S     | "Alerts are basic, without central monitoring"; "One Internet connection". This matches option 1: no formal process.                                                                                                                                                                                     |
-| 13  | Exfiltration protection                    | blank  | B-NF  | No protection against data exfiltration is described, and risk D2 (copying of confidential projects) shows the gap. All three options claim an existing protection.                                                                                                                                      |
-| 14  | Integrity verification                     | 1      | I     | "Approved versions should be protected, but project-level authorisation has not been systematically tested." We read this as non-systematic integrity checking.                                                                                                                                          |
-| 15  | Secure baseline configuration              | 1      | I     | No baseline is described, and updates have no deadlines. We assume security settings are informal.                                                                                                                                                                                                       |
-| 16  | Secure software development                | blank  | B-NF  | WEB01/APP01 run "a custom Linux application". The portal has a CVSS 9.8 remote code execution flaw (§6, p. 6), and authorization was not tested. Who develops the application and with what requirements is not described. Option 1 already claims minimum security requirements.                        |
-| 17  | Change management                          | blank  | B-ND  | The brief does not describe change management.                                                                                                                                                                                                                                                           |
-| 18  | Backups made, kept and tested              | 1      | S     | "Daily online backups at the same site." Option 3 is excluded: "No external, offline or immutable copy. Last restore test: 18 months ago." No formal backup rules (option 2) are described.                                                                                                              |
-| 19  | Data destroyed per policy                  | 1      | S     | "Deletion requests are reviewed individually." Retention periods are fixed (90 or 30 days), but no destruction procedure is documented.                                                                                                                                                                  |
-| 20  | Protection processes improved              | 1      | S     | The policy has "no scheduled review" and risk management is ad hoc.                                                                                                                                                                                                                                      |
-| 21  | Response and recovery plans tested         | 1      | S     | The response procedure is "untested" and there is no continuity plan. The only exercise is the restore test 18 months ago, which is non-systematic.                                                                                                                                                      |
-| 22  | Security in HR processes                   | 1      | I     | The company has 12 employees with individual accounts and onboarding guidance (§2), so staff are recorded. No hiring rules are described.                                                                                                                                                                |
-| 23  | Vulnerabilities managed                    | blank  | B-NF  | "Updates have no deadlines by criticality" and the CVSS 9.8 flaw is open (§6, p. 6). The lowest option already needs a vulnerability assessment plan.                                                                                                                                                    |
-| 24  | Maintenance planned and recorded           | blank  | B-ND  | The brief does not describe maintenance of assets.                                                                                                                                                                                                                                                       |
-| 25  | Remote maintenance controlled              | blank  | B-ND  | The brief does not describe remote maintenance. The partner VPN is for editing files, not for maintenance.                                                                                                                                                                                               |
-| 26  | Audit logs                                 | 1      | S     | The response procedure asks staff to "preserve logs". "Alerts are basic, without central monitoring." Logs exist with no formal management.                                                                                                                                                              |
-| 27  | Removable media protected                  | blank  | B-ND  | The brief does not describe removable media (same reason as Q11).                                                                                                                                                                                                                                        |
-| 28  | Systems run only needed services           | blank  | B-ND  | The brief does not describe system hardening.                                                                                                                                                                                                                                                            |
-| 29  | Communication networks protected           | 2      | S     | "Segmentation limits communication between servers, production, staff and guests. Guests have Internet access only." The diagram shows a DMZ. This matches option 2: zones segmented by purpose. No regular review (option 3). The same fact gives 1 in Q5 because Q5's option 2 needs approved changes. |
-| 30  | Resilience mechanisms                      | 1      | S     | UPS covers servers and network, not printers; "One Internet connection"; "No generator"; backups at the same site. Resilience is partial and not systematic.                                                                                                                                             |
+| Q | Topic | Answer | Basis | Evidence or justification |
+|---|---|---|---|---|
+| 1 | Identity lifecycle defined | 1 | I | "Access reviews and offboarding depend on manual requests." There is no access policy or procedure (option 2). We assume new access is granted by copying past patterns, as option 1 says. |
+| 2 | Physical access controls | 1 | S | "Cards restrict physical access and visitors are escorted." The brief describes no integration with identity management and no regular review. |
+| 3 | Remote access managed | 2 | I | The partner uses "individual VPN accounts", so remote access is controlled and option 1 does not fit. ID01 provides identities; we assume the VPN uses them (central and integrated). Option 3 is excluded: "no MFA". |
+| 4 | Least privilege and segregation of duties | 1 | S | "Individual accounts." This matches option 1. Project-level authorisation "has not been systematically tested". |
+| 5 | Network integrity protected | 1 | S | "Segmentation limits communication between servers, production, staff and guests." The diagram shows a DMZ and an isolated guest network. The brief does not say whether changes are approved (2) or reviewed (3). |
+| 6 | Staff security training | 1 | S | "Staff receive onboarding guidance but no recurring security training." The onboarding guidance counts as an awareness action. There is no mandatory training plan. |
+| 7 | Privileged users understand their roles | blank | B-ND | The brief names two IT staff and an IT lead, but says nothing about how privileged users learn their duties. |
+| 8 | Top management roles | 1 | I | "The IT lead coordinates security and reports to management", and management approved the policy. The roles of management are not recorded, so we assume they are informal. |
+| 9 | Stored data protected | 1 | I | "Approved versions should be protected." Confidential projects can be flagged and retention periods are fixed. We read these as basic protection rules. There is no classification (option 2). |
+| 10 | Data in transit protected | 1 | S | "External portal access uses HTTPS"; the partner uses VPN. These are common encryption controls. No policy is described. |
+| 11 | Assets managed during removal and transfer | blank | B-ND | The brief does not describe removable media or physical data transfer. |
+| 12 | Capacity for availability | 1 | S | "Alerts are basic, without central monitoring"; "One Internet connection". This matches option 1: no formal process. |
+| 13 | Exfiltration protection | blank | B-NF | No protection against data exfiltration is described, and risk D2 (copying of confidential projects) shows the gap. All three options claim an existing protection. |
+| 14 | Integrity verification | 1 | I | "Approved versions should be protected, but project-level authorisation has not been systematically tested." We read this as non-systematic integrity checking. |
+| 15 | Secure baseline configuration | 1 | I | No baseline is described, and updates have no deadlines. We assume security settings are informal. |
+| 16 | Secure software development | blank | B-NF | WEB01/APP01 run "a custom Linux application". The portal has a CVSS 9.8 remote code execution flaw (§6, p. 6), and authorisation was not tested. Who develops the application and with what requirements is not described. Option 1 already claims minimum security requirements. |
+| 17 | Change management | blank | B-ND | The brief does not describe change management. |
+| 18 | Backups made, kept and tested | 1 | S | "Daily online backups at the same site." Option 3 is excluded: "No external, offline or immutable copy. Last restore test: 18 months ago." No formal backup rules (option 2) are described. |
+| 19 | Data destroyed per policy | 1 | S | "Deletion requests are reviewed individually." Retention periods are fixed (90 or 30 days), but no destruction procedure is documented. |
+| 20 | Protection processes improved | 1 | S | The policy has "no scheduled review" and risk management is ad hoc. |
+| 21 | Response and recovery plans tested | 1 | S | The response procedure is "untested" and there is no continuity plan. The only exercise is the restore test 18 months ago, which is non-systematic. |
+| 22 | Security in HR processes | 1 | I | The company has 12 employees with individual accounts and onboarding guidance (§2), so staff are recorded. No hiring rules are described. |
+| 23 | Vulnerabilities managed | blank | B-NF | "Updates have no deadlines by criticality" and the CVSS 9.8 flaw is open (§6, p. 6). The lowest option already needs a vulnerability assessment plan. |
+| 24 | Maintenance planned and recorded | blank | B-ND | The brief does not describe maintenance of assets. |
+| 25 | Remote maintenance controlled | blank | B-ND | The brief does not describe remote maintenance. The partner VPN is for editing files, not for maintenance. |
+| 26 | Audit logs | 1 | S | The response procedure asks staff to "preserve logs". "Alerts are basic, without central monitoring." Logs exist with no formal management. |
+| 27 | Removable media protected | blank | B-ND | The brief does not describe removable media (same reason as Q11). |
+| 28 | Systems run only needed services | blank | B-ND | The brief does not describe system hardening. |
+| 29 | Communication networks protected | 2 | S | "Segmentation limits communication between servers, production, staff and guests. Guests have Internet access only." The diagram shows a DMZ. This matches option 2: zones segmented by purpose. No regular review (option 3). The same fact gives 1 in Q5 because Q5's option 2 needs approved changes. |
+| 30 | Resilience mechanisms | 1 | S | UPS covers servers and network, not printers; "One Internet connection"; "No generator"; backups at the same site. Resilience is partial and not systematic. |
 
 ## 3. Detetar (13 questions)
 
@@ -88,11 +89,11 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
 | 5 | Physical environment monitored | 1 | I | Cards restrict access and visitors are escorted. There is no intrusion detection or CCTV (these are control C4). We assume physical incidents are recorded ad hoc. |
 | 6 | Staff activity monitored | blank | B-ND | The brief does not describe staff monitoring. |
 | 7 | Malicious code detected | 1 | I | No antivirus or EDR is described; EDR is a candidate (C1) and ransomware is risk D1. We assume detection is reactive. |
-| 8 | Unauthorized mobile apps detected | blank | B-ND | The brief does not describe company mobile devices. |
+| 8 | Unauthorised mobile apps detected | blank | B-ND | The brief does not describe company mobile devices. |
 | 9 | Service-provider activity monitored | 1 | I | The partner has individual VPN accounts, so its activity can be attributed. With basic alerts and no central monitoring, any detection is manual. **Weakest answered item:** the brief does not say the partner is monitored. |
 | 10 | Vulnerabilities detected automatically | 1 | I | The CVSS 9.8 flaw is known (§6, p. 6), so some one-off search happens. Updates have no deadlines. |
 | 11 | Detection roles defined | 2 | S | "The IT lead coordinates security"; staff "report incidents to IT". The people who handle events are identified. No established detection process (option 3). |
-| 12 | Detection processes tested | 1 | I | The response procedure is "untested". Option 1 says detection is "measured ad hoc", but no measurement is described. **See the check notes below.** |
+| 12 | Detection processes tested | 1 | I | The response procedure is "untested" and no test of detection is described. We read the basic alerts as detection that is, at most, checked ad hoc. **Weak item:** the brief describes no measurement. |
 | 13 | Detections communicated | 1 | S | Staff report to IT and management is informed "when material". Reporting is informal. |
 
 ## 4. Responder (13 questions)
@@ -125,6 +126,17 @@ Main source: "A generic, untested procedure asks staff to report incidents to IT
 
 ---
 
+
+## Mapping of the tool's questions to QNRCS subcategories
+
+The tool's question texts follow the titles of the QNRCS v1.0 subcategories. This mapping is our reading, based on matching wording; the tool does not print the codes.
+
+- **Identificar:** ID.GA-1 to ID.GA-4 (Q1–Q4), ID.GA-5 (Q5), ID.AO-1 (Q6), ID.AO-3 (Q7), ID.AO-4 (Q8), ID.AO-5 (Q9), ID.GV-1 (Q10), ID.GV-2 (Q11), ID.AR-1 (Q12), ID.AR-2 (Q13), ID.AR-3 (Q14), ID.AR-4 (Q15), ID.GR-1 (Q16), ID.GR-3 (Q17), ID.GL-1/2 (Q18), ID.GL-3 (Q19), ID.GL-5 (Q20).
+- **Proteger:** PR.GA-1 to PR.GA-5 (Q1–Q5), PR.FC-1 (Q6), PR.FC-2 (Q7), PR.FC-4 (Q8), PR.SD-1 to PR.SD-6 (Q9–Q14), PR.PI-1 to PR.PI-3 (Q15–Q17), PR.PI-4 (Q18), PR.PI-6 (Q19), PR.PI-7 (Q20), PR.PI-10 (Q21), PR.PI-11 (Q22), PR.PI-12 (Q23), PR.MA-1/2 (Q24–Q25), PR.TP-1 to PR.TP-5 (Q26–Q30).
+- **Detetar:** DE.AE-2 to DE.AE-4 (Q1–Q3), DE.MC-1 to DE.MC-6 (Q4–Q9), DE.MC-8 (Q10), DE.PD-1 (Q11), DE.PD-3 (Q12), DE.PD-4 (Q13).
+- **Responder:** RS.PR-1 (Q1), RS.CO-1 to RS.CO-5 (Q2–Q6), RS.AN-1 (Q7), RS.AN-2 (Q8), RS.AN-3 (Q9), RS.AN-5 (Q10), RS.MI-1 to RS.MI-3 (Q11–Q13).
+- **Recuperar:** RC.PR-1 (Q1), RC.CO (Q2–Q3).
+
 ## Summary of blank answers (20)
 
 | Function | Questions | Reason |
@@ -145,5 +157,5 @@ Identificar 2, 6, 9, 14; Proteger 1, 3, 8, 9, 14, 15, 22; Detetar 3, 5, 7, 9, 10
 
 - All 79 answers were compared with the full brief, including the architecture diagram on p. 2. **No answer contradicts the brief.**
 - The diagram adds evidence that was not used before: a DMZ for WEB01, an isolated guest network and a BACK01 backup server. It supports Identificar 3 and Proteger 5, 18 and 29.
-- **Detetar 12 should be blank.** Option 1 says detection is "measured ad hoc", but the brief describes no measurement or test of detection. Choosing 1 credits a practice that is not in the case. This is the same reasoning as Proteger 24.
-- **Detetar 9 is the weakest of the answered items.** Keeping 1 can be defended (partner accounts are individual and alerts exist), but the brief does not say the partner is monitored.
+- **Detetar 12 kept at 1** (as submitted). It is a weak item: option 1 says detection is "measured ad hoc", and the brief describes no measurement. Be ready to defend it in the oral.
+- **Detetar 9 kept at 1.** It is the weakest of the answered items: the brief does not say the partner is monitored. It is defended by the individual VPN accounts (activity can be attributed) and the basic alerts.
