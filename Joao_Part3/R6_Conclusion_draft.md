@@ -1,0 +1,15 @@
+# R6. Conclusion
+
+IberoPrint3D faces two High risks: ransomware (D1) and disclosure of confidential projects (D2). Both depend on weaknesses that appear again in the new digital risk D3: no MFA, untested project-level authorisation and partner write access to SMB folders. Fire (F1) has a low score but a loss of €257,875 per event, more than ten times the budget. The CiberCheckUp places the company at level 1 in all five QNRCS objectives: governance is informal, access and patching are weak, detection is basic, and response and recovery are untested.
+
+We compared the three recommendations as alternatives, each with the full €25,000 budget:
+
+- **A (D1, X1 off-site immutable backup)** is the only option with a positive NPV (€1,235) that also takes its risk out of the High band (12 > 9). Its result depends on a fast restore, so restore tests are a condition, not an extra.
+- **B (F1, C3 fire detection and suppression)** has a negative NPV (-€19,702) and does not change the score (5). It is a safety and survival decision. Management should approve it if it has low tolerance for a business-ending event, or if insurance or the landlord adds about €4,935 per year of benefit.
+- **C (D3, C2 project authorisation and access reviews)** has a negative NPV on D3 alone (-€6,819) but treats the root cause that D3 shares with D2. Counted as a side effect, it lowers the D2 ALE from €5,250 to €1,050.
+
+The financial indicators alone would favour C7 (MFA) for D1, because it has the best NPV (€2,390) and an IRR of 34.9%. We did not choose it because it leaves D1 High, and the risk criteria require treatment or escalation for High risks. This is the main judgement in our recommendations: the score bands and non-financial consequences come first, and the NPV decides between options that treat the risk equally well.
+
+**Residual concerns.** (1) D2 stays High in A and B, and management has low tolerance for disclosure whatever the score: it must be escalated if C is not chosen. (2) No option lowers the frequency of D1, and the portal flaw (CVSS 9.8) remains a route until it is patched. (3) Approved files can still be changed inside an assigned project, because no candidate locks the approved version. (4) Insurance for F1 was not evaluated. (5) Even with all ten controls, no QNRCS objective is projected to rise above level 1 (Detect comes close). The controls are mostly purchases. Level 2 needs a reviewed policy, a simple risk method, recurring training and tested response and recovery plans, which no control provides.
+
+**Limits of the analysis.** The effects and costs of X1 and X2 (Part 2), the D3, F3 and O3 frequencies (Part 1) and the D3 path shares (J-08 to J-10) are group assumptions. The sources support the mechanisms, not the exact numbers. The simple break-even checks in the workbook show which of these assumptions could change a decision. For example, the X1 result holds while the recovery takes up to 5 days (NPV) or 8.7 days (score). The capability gains of X1 also depend on its restore tests being done: this is the evidence that both the risk reduction and the capability analysis rely on.

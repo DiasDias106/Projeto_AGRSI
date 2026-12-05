@@ -9,7 +9,7 @@
 | CNCS CiberCheckUp | Tiago Candeias | Initial capability assessment | Responses based only on the brief's initial practices; version and date recorded |
 | Claude (Anthropic), AI assistant | Francisco Dias | Drafting support for Part 1 (register structure, text drafts in English), building the register workbook, checking sources and calculations | Every number recalculated in Excel; every cited source opened and the quoted text confirmed; all assumptions reviewed and owned by the author |
 | [tool] | André Crispim | [what for] | [how checked] |
-| [tool] | João Azevedo | [what for] | [how checked] |
+| Claude (Anthropic), AI assistant | João Azevedo | Drafting support for Part 3 (R4, R6, calculation appendix and text drafts in English) and help with the building of the recommendation sheets | Every number is a formula; NPV recalculated year by year; inputs compared with the Part 1 and Part 2 workbooks; formulas and terms checked against the class slides; all decisions reviewed and owned by the author |
 | [tool] | Tiago Candeias | [what for] | [how checked] |
 
 All authors understand and can defend the calculations and decisions in their part.
