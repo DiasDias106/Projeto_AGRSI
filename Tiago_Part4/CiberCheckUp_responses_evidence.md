@@ -13,7 +13,7 @@ Draft for the "CiberCheckUp evidence" appendix (brief §4: "Initial responses an
   - **B-ND (blank, not described):** the brief gives no evidence for any option. Choosing an option would invent a capability (brief §4).
   - **B-NF (blank, no option fits):** the brief describes the practice, but even the lowest option claims more than the company has.
 - **Meaning of blank.** In this assessment, blank means "no evidence in the case", not "not applicable". This matters when reading the tool's result. If the tool calculates a level only from the answered questions, the blanks may make some levels look higher than the evidence supports.
-- **Tool and date:** CNCS CiberCheckUp, questionnaire "Capacidades Mínimas", completed and exported on 4 Dec 2026, 09:31 (export file: ChiberCheckUp_Resultados.pdf). The export shows no version number. _Add the framework document and version linked by the tool._
+- **Tool and date:** CNCS CiberCheckUp, questionnaire "Capacidades Mínimas", completed and exported on 4 Dec 2026, 09:31 (export file: ChiberCheckUp_Resultados.pdf). The export shows no version number. Framework: QNRCS (National Cybersecurity Framework), CNCS, version 1.0 (English edition, April 2020).
 - **Result:** level 1 in all five objectives (Identificar 1, Proteger 1, Detetar 1, Responder 1, Recuperar 1). The export lists only the answered questions, numbered again from 1 inside each objective.
 
 ---
@@ -125,6 +125,17 @@ Main source: "A generic, untested procedure asks staff to report incidents to IT
 | 3 | Recovery activities communicated | 1 | S | Same evidence as Q2. |
 
 ---
+
+
+## Mapping of the tool's questions to QNRCS subcategories
+
+The tool's question texts follow the titles of the QNRCS v1.0 subcategories. This mapping is our reading, based on matching wording; the tool does not print the codes.
+
+- **Identificar:** ID.GA-1 to ID.GA-4 (Q1–Q4), ID.GA-5 (Q5), ID.AO-1 (Q6), ID.AO-3 (Q7), ID.AO-4 (Q8), ID.AO-5 (Q9), ID.GV-1 (Q10), ID.GV-2 (Q11), ID.AR-1 (Q12), ID.AR-2 (Q13), ID.AR-3 (Q14), ID.AR-4 (Q15), ID.GR-1 (Q16), ID.GR-3 (Q17), ID.GL-1/2 (Q18), ID.GL-3 (Q19), ID.GL-5 (Q20).
+- **Proteger:** PR.GA-1 to PR.GA-5 (Q1–Q5), PR.FC-1 (Q6), PR.FC-2 (Q7), PR.FC-4 (Q8), PR.SD-1 to PR.SD-6 (Q9–Q14), PR.PI-1 to PR.PI-3 (Q15–Q17), PR.PI-4 (Q18), PR.PI-6 (Q19), PR.PI-7 (Q20), PR.PI-10 (Q21), PR.PI-11 (Q22), PR.PI-12 (Q23), PR.MA-1/2 (Q24–Q25), PR.TP-1 to PR.TP-5 (Q26–Q30).
+- **Detetar:** DE.AE-2 to DE.AE-4 (Q1–Q3), DE.MC-1 to DE.MC-6 (Q4–Q9), DE.MC-8 (Q10), DE.PD-1 (Q11), DE.PD-3 (Q12), DE.PD-4 (Q13).
+- **Responder:** RS.PR-1 (Q1), RS.CO-1 to RS.CO-5 (Q2–Q6), RS.AN-1 (Q7), RS.AN-2 (Q8), RS.AN-3 (Q9), RS.AN-5 (Q10), RS.MI-1 to RS.MI-3 (Q11–Q13).
+- **Recuperar:** RC.PR-1 (Q1), RC.CO (Q2–Q3).
 
 ## Summary of blank answers (20)
 

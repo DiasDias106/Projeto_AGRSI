@@ -1,6 +1,6 @@
 # Part 4: Capability analysis (draft, Tiago)
 
-Status, 4 Dec 2026: result received (level 1 in all objectives); table B mapped to tool questions; table C drafted. Earlier note (3 Dec): The CiberCheckUp site and the CNCS framework could not be read from here (the site blocks automated access). The framework objectives, level names and criteria are therefore **not filled in yet**. They must come from the tool's final report and the framework version it uses. The "CSF function" column is only a working hint (the QNRCS follows the NIST CSF functions). Replace it with the framework's own objective names.
+Status, 5 Dec 2026: result received (level 1 in all objectives); framework identified as QNRCS v1.0 (files QNRCS.pdf, QNRCS-eng.pdf). The QNRCS has no named maturity levels; the tool's option texts (1–3) are the level criteria. Table B covers all ten controls; the current projection is in R5_capability_analysis_draft.md (table 5.2).
 
 ---
 
