@@ -8,7 +8,7 @@
 | Microsoft Word | All | Report writing | Numbers in the text compared with the workbook (consistency check, 11 Dec) |
 | CNCS CiberCheckUp | Tiago Candeias | Initial capability assessment | Responses based only on the brief's initial practices; version and date recorded |
 | Claude (Anthropic), AI assistant | Francisco Dias | Drafting support for Part 1 (register structure, text drafts in English), building the register workbook, checking sources and calculations | Every number recalculated in Excel; every cited source opened and the quoted text confirmed; all assumptions reviewed and owned by the author |
-| [tool] | André Crispim | [what for] | [how checked] |
+| Claude (Anthropic), AI assistant | André Crispim | Drafting support for Part 2 (additional controls X1 and X2 in English) and initial proposal of quantitative estimates | All SLE, ALE, net cash flow, and 5-year NPV (8%) formulas and figures recalculated and verified against the brief's D1 data and the Excel workbook (Controls sheet); ISO/IEC 27002:2022, ISO/IEC 27001:2022, and Verizon DBIR 2025 sources confirmed; all assumptions reviewed and owned by the author |
 | Claude (Anthropic), AI assistant | João Azevedo | Drafting support for Part 3 (R4, R6, calculation appendix and text drafts in English) and help with the building of the recommendation sheets | Every number is a formula; NPV recalculated year by year; inputs compared with the Part 1 and Part 2 workbooks; formulas and terms checked against the class slides; all decisions reviewed and owned by the author |
 | [tool] | Tiago Candeias | [what for] | [how checked] |
 
