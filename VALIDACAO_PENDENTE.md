@@ -1,11 +1,11 @@
 # O que falta validar (por membro)
 
-Estado a 3 dez 2026. Cada membro marca `[x]` quando validar o ponto e faz commit. Antes de mexer em qualquer ficheiro, façam `git pull` do `main`.
+Estado a 3 dez 2026, atualizado a 8 dez 2026. Cada membro marca `[x]` quando validar o ponto e faz commit. Antes de mexer em qualquer ficheiro, façam `git pull` do `main`.
 
 Marcas que **têm de sair antes da entrega** (procurar nos ficheiros):
 
 - `[CONFIRM AFTER GROUP REVIEW]`: R2 do Francisco
-- `[ANDRÉ TO CONFIRM]`: Controls X1/X2 (Word e MD) e folha Controls do Excel
+- ~~`[ANDRÉ TO CONFIRM]`~~: tiradas a 8 dez (o André confirmou "mantém")
 
 ---
 
@@ -15,7 +15,7 @@ Marcas que **têm de sair antes da entrega** (procurar nos ficheiros):
 - [ ] **Integridade académica.** O enunciado (secção 4) diz: *"Do not submit personal data or classmates' work to external tools."* O Francisco usou um assistente de IA, e esse assistente leu o trabalho do André e os nomes do grupo. Decidir como declarar isto na declaração de ferramentas.
 - [ ] **Repo público.** O enunciado proíbe partilhar soluções entre grupos e o repo está público. Decidir se passa a privado (GitHub → Settings → Danger Zone → Change visibility).
 - [ ] **Workbook único.** Decidir se o `Francisco_Part1/Part1_Risk_Register.xlsx` passa a ser o `Calculations.xlsx` do grupo. Já tem as folhas Inputs, Scales, Register, Controls, Uncertainty e Checks, todas com fórmulas.
-- [ ] Cada membro preenche a sua linha em `Andre_Part2/Tools_Declaration_draft.md`.
+- [x] Cada membro preenche a sua linha em `Andre_Part2/Tools_Declaration_draft.md` (8 dez: as quatro linhas estão preenchidas).
 
 ---
 
@@ -44,22 +44,22 @@ O que foi alterado no ficheiro do André:
 
 Para validar:
 
-- [ ] **Custo de um dia de IT (€250).** As fontes apontam para cerca de **€130/dia** para um técnico interno: €1.652/mês × 14 meses × 1,2375 (contribuição da entidade empregadora de 23,75%) ÷ cerca de 220 dias úteis. Fontes: [Jooble, administrador de sistemas](https://pt.jooble.org/salary/system-administrator) e [PwC Tax Summaries](https://taxsummaries.pwc.com/portugal/individual/other-taxes). Decidir:
+- [x] (8 dez: André mantém €250; acrescentada a frase de sensibilidade com fontes) **Custo de um dia de IT (€250).** As fontes apontam para cerca de **€130/dia** para um técnico interno: €1.652/mês × 14 meses × 1,2375 (contribuição da entidade empregadora de 23,75%) ÷ cerca de 220 dias úteis. Fontes: [Jooble, administrador de sistemas](https://pt.jooble.org/salary/system-administrator) e [PwC Tax Summaries](https://taxsummaries.pwc.com/portugal/individual/other-taxes). Decidir:
   - **manter €250**, e então justificar porquê (por exemplo, um técnico externo); ou
   - **passar para €130**. Nesse caso:
     - X1 passa a €1.260 inicial / €860 anual, com NPV ≈ €2.433;
     - X2 passa a €260 / €260, com NPV ≈ €1.247.
-- [ ] **Armazenamento off-site (€600/ano).** A Backblaze B2 cobra $6,95 por TB por mês ([preços](https://www.backblaze.com/cloud-storage/pricing)), por isso €600/ano dá para cerca de 7 TB.
+- [x] (8 dez: André mantém) **Armazenamento off-site (€600/ano).** A Backblaze B2 cobra $6,95 por TB por mês ([preços](https://www.backblaze.com/cloud-storage/pricing)), por isso €600/ano dá para cerca de 7 TB.
   - Confirmar se o volume de dados é plausível (o enunciado não o indica).
   - Confirmar se a imutabilidade (Object Lock) tem custo extra: a página de preços não o diz.
-- [ ] **40% dos caminhos restantes fechados pelo X2.** Não há fonte que o possa confirmar. Fica como pressuposto identificado, defendido pelo limite a partir do qual compensa:
+- [x] (8 dez: André mantém; não muda nenhuma recomendação) **40% dos caminhos restantes fechados pelo X2.** Não há fonte que o possa confirmar. Fica como pressuposto identificado, defendido pelo limite a partir do qual compensa:
   - com €250/dia, o X2 só tem NPV positivo a partir de **39%**;
   - com €130/dia, basta cerca de **20%**.
-- [ ] **Recuperação em 4 dias com o X1.** Confirmar o raciocínio: restaurar uma cópia limpa em vez de reconstruir os dados.
+- [x] (8 dez: André mantém) **Recuperação em 4 dias com o X1.** Confirmar o raciocínio: restaurar uma cópia limpa em vez de reconstruir os dados.
 - [ ] **ISO/IEC 27002:2022.** O texto atribui à norma orientações (cópia em local remoto, cifra, testes) e atributos ("Corrective", "Recover", "Continuity", "Supplier relationships security"). O grupo só tem o PDF da 27001, que traz o texto do controlo mas não estas orientações. Confirmar na 27002 ou suavizar o texto.
-- [ ] Depois de decidir, tirar todas as marcas `[ANDRÉ TO CONFIRM]` (Word, MD e Excel, folha Controls).
+- [x] Depois de decidir, tirar todas as marcas `[ANDRÉ TO CONFIRM]` (Word, MD e Excel, folha Controls).
 - [ ] Rever e completar o rascunho do R1: `Andre_Part2/R1_Introduction_Method_draft.md`.
-- [ ] Rever a declaração de ferramentas: `Andre_Part2/Tools_Declaration_draft.md`.
+- [x] Rever a declaração de ferramentas: `Andre_Part2/Tools_Declaration_draft.md`.
 - [ ] **11 dez:** verificação final de que cada número do relatório bate com uma célula do workbook. A folha *Checks* tem de mostrar "ALL OK".
 
 ---

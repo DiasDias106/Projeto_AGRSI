@@ -1,7 +1,7 @@
 # R5. Capability analysis (draft v4, Tiago, 5 Dec 2026)
 
 Target: about 2.25 pages in the report. Detailed tables go to the CiberCheckUp appendix. British spelling, as in the brief and R2.
-Framework: QNRCS version 1.0 (CNCS; English edition April 2020), files `QNRCS.pdf` and `QNRCS-eng.pdf` in this folder. Appendices: A = risk register (R2), B = calculations (R4), C = CiberCheckUp responses and evidence, D = full control-to-capability matrix. X1 and X2 come from `Controls(0.1)_en.md` (André); his open `[ANDRÉ TO CONFIRM]` marks are about costs, not scope, so they do not change this section.
+Framework: QNRCS version 1.0 (CNCS; English edition April 2020), files `QNRCS.pdf` and `QNRCS-eng.pdf` in this folder. Appendices: A = risk register (R2), B = calculations (R4), C = CiberCheckUp responses and evidence, D = full control-to-capability matrix. X1 and X2 come from `Controls(0.1)_en.md` (André); his cost assumptions were confirmed on 8 Dec and do not change this section.
 
 ---
 
