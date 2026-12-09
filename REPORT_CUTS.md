@@ -37,7 +37,7 @@ Cada um vê as diferenças da sua parte no GitHub: *Compare* `main...report-cuts
 - O método ISO geral saiu, porque já está no R1. Fica só o específico: abordagem por eventos e ativos, donos dos riscos e sinalização não financeira.
 - Em cada risco novo, o mecanismo e o cálculo passaram a um parágrafo. Todos os valores e etiquetas A-xx ficam.
 - Nas conclusões 4 e 5, a explicação do X2 e do X1 saiu, porque está no R3. Ficam as fraquezas partilhadas.
-- Ficam iguais: a tabela do registo, a regra de ordenação e a incerteza (com a marca `[CONFIRM AFTER GROUP REVIEW]`, que continua por decidir).
+- Ficam iguais: a tabela do registo, a regra de ordenação e a incerteza (a marca `[CONFIRM AFTER GROUP REVIEW]` saiu a 9 dez, com a revisão do grupo confirmada).
 
 ## João: R4 e R6
 
