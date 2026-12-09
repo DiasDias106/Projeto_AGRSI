@@ -16,7 +16,6 @@ Single reference list for the report. It merges the lists in R1, R2, R3 (Control
 
 - Backblaze. *B2 Cloud Storage Pricing*. https://www.backblaze.com/cloud-storage/pricing (accessed 8 Dec 2026)
 - ENISA. 2025. *Telecom Security Incidents 2024*, July 2025, p. 5. https://www.enisa.europa.eu/publications/telecom-security-incidents-2024 (accessed 2 Dec 2026)
-- Gordon, L. A. and Loeb, M. P. 2002. "The economics of information security investment". *ACM Transactions on Information and System Security*, 5(4), 438–457.
 - McMurtry, A. 2022. "Spanish truck driver strike triggers supply chain chaos". Anadolu Agency, 22 Mar 2022. https://aa.com.tr/en/europe/spanish-truck-driver-strike-triggers-supply-chain-chaos/2542126 (accessed 2 Dec 2026)
 - Payscale. *Average Systems Administrator Salary in Portugal*. https://www.payscale.com/research/PT/Job=Systems_Administrator/Salary/644833b0/Lisbon-System-Administration (accessed 8 Dec 2026)
 - Verizon. 2025. *2025 Data Breach Investigations Report*, press release, 23 Apr 2025. https://www.verizon.com/about/news/2025-data-breach-investigations-report (accessed 2 Dec 2026)

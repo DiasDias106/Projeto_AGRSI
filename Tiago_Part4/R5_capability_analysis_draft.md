@@ -17,22 +17,22 @@ The tool placed the company at **level 1 in all five objectives**. Only four of 
 
 ## 5.3 Control-to-capability matrix
 
-Table 5.1 shows what each control can change (Q = question number in the tool). The full version, with each mechanism and the prerequisites, is in Appendix D.
+Table 5.1 shows what each control can change (Q = question number in the tool). The full version, with each mechanism, is in Appendix D.
 
 **Table 5.1. Control-to-capability matrix (short version)**
 
-| Control | Objective and questions it can move | Evidence | Main limitation |
-|---|---|---|---|
-| C1 EDR | Detetar Q4, Q7; Responder Q11 | Coverage report; handled alerts; a tested containment | Without triage it is a tool, not monitoring. No 24/7 coverage |
-| C2 Project authorisation and access reviews | Proteger Q1, Q4 | Review records; separation tests | Project data only. No MFA, no classification |
-| C3 Fire detection and suppression | Proteger Q30 | Inspection and test records | No off-site copy, no continuity plan |
-| C4 Intrusion detection and CCTV | Detetar Q5; Proteger Q2 | Alarm logs; response times | Does not lower intrusion frequency |
-| C5 Second supplier and safety stock | Identificar Q18 (partly); Proteger Q30 | Signed contract; stock records | Consumables only. Not a supplier security assessment |
-| C6 Generator | Proteger Q30, Q12 (partly) | Test-run log | No continuity plan. Single Internet link remains |
-| C7 MFA (remote and privileged) | Proteger Q3 | Enrolment report; exceptions list | Other accounts stay without MFA |
-| C8 Central patch management | Identificar Q12, Q1–Q2 (partly); Proteger Q15, Q23; Detetar Q10 | Patch-compliance reports | Does not fix custom application logic |
-| X1 Off-site immutable backup | Proteger Q18, Q21 (partly), Q30; Recuperar Q1 | Restore-test reports; approved retention policy | Without tests it is only storage. No recovery or communication plan |
-| X2 Annual supplier security review | Identificar Q18, Q19, Q6 (partly); Detetar Q9 (partly) | Completed checklists; actions on findings | Once a year, not monitoring. Needs the supplier's help |
+| Control | Objective and questions it can move | Prerequisites | Evidence | Main limitation |
+|---|---|---|---|---|
+| C1 EDR | Detetar Q4, Q7; Responder Q11 | Agents on all devices; staff who triage alerts | Coverage report; handled alerts; a tested containment | Without triage it is a tool, not monitoring. No 24/7 coverage |
+| C2 Project authorisation and access reviews | Proteger Q1, Q4 | Owner per project; review schedule | Review records; separation tests | Project data only. No MFA, no classification |
+| C3 Fire detection and suppression | Proteger Q30 | Maintenance contract; alarm procedure | Inspection and test records | No off-site copy, no continuity plan |
+| C4 Intrusion detection and CCTV | Detetar Q5; Proteger Q2 | Someone who answers alarms; footage retention | Alarm logs; response times | Does not lower intrusion frequency |
+| C5 Second supplier and safety stock | Identificar Q18 (partly); Proteger Q30 | Contract; stock monitoring | Signed contract; stock records | Consumables only. Not a supplier security assessment |
+| C6 Generator | Proteger Q30, Q12 (partly) | Fuel; test runs | Test-run log | No continuity plan. Single Internet link remains |
+| C7 MFA (remote and privileged) | Proteger Q3 | Enrolment of all remote and admin users; factor recovery | Enrolment report; exceptions list | Other accounts stay without MFA |
+| C8 Central patch management | Identificar Q12, Q1–Q2 (partly); Proteger Q15, Q23; Detetar Q10 | Inventory; deadlines by criticality; owners | Patch-compliance reports | Does not fix custom application logic |
+| X1 Off-site immutable backup | Proteger Q18, Q21 (partly), Q30; Recuperar Q1 | Separate credentials; approved retention; two restore tests a year | Restore-test reports; approved retention policy | Without tests it is only storage. No recovery or communication plan |
+| X2 Annual supplier security review | Identificar Q18, Q19, Q6 (partly); Detetar Q9 (partly) | Checklist; list of critical suppliers; supplier cooperation | Completed checklists; actions on findings | Once a year, not monitoring. Needs the supplier's help |
 
 **Overlaps, dependencies and conflicts.** C7, C8 and X2 act on separate D1 entry routes (stolen credentials, patchable flaws, partner routes), and C1 and X1 act later (C1 stops encryption, X1 shortens recovery), so none double counts. C7 checks who the user is, C2 what the user may open, and X2 yearly that partner access still fits. C3, C4 and C6 protect the site and power but not the data; X1 fills this gap and gives two of the three QNRCS evidence items for PR.PI-4, but a backup policy document is still needed. C1, X1 and X2 depend on staff to triage alerts, run restore tests and follow up findings: without them, each is a purchase, not a capability. We found no conflict between the ten controls.
 

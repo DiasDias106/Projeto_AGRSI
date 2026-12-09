@@ -57,7 +57,6 @@ Residual levels: ARO 0.002 → L1, SLE unchanged → I5, score 5.
 Break-even checks:
 - F1 ARO for NPV = 0: 5,708.22 / (0.60 × 257,875) = **0.0369/yr**, 7.4 times the supplied 0.005.
 - Extra yearly benefit for NPV = 0: 5,708.22 - 773.63 = **€4,934.59/yr** (the CBA with a positive sign).
-- Gordon-Loeb reference (T07): 37% of the F1 ALE = **€477.07/yr**, far below the C3 ACS of €5,708.22. For D1: 37% × 6,375 = €2,358.75/yr, above the X1 ACS of €1,475.68.
 
 ## 5. Recommendation C (D3)
 

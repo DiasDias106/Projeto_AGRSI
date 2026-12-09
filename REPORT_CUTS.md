@@ -4,7 +4,7 @@
 
 **Regras seguidas em todos os cortes:**
 - Nenhum número, decisão, desempate ou conclusão foi alterado.
-- Todas as tabelas de resultados ficaram iguais, exceto uma coluna da Tabela 5.1 (ver Tiago).
+- Todas as tabelas de resultados ficaram iguais (a coluna "Prerequisites" da Tabela 5.1 chegou a sair, mas voltou: o enunciado pede-a explicitamente).
 - O que saiu é repetição (o método da ISO aparece no R1; as fórmulas estão no Apêndice B) ou prosa que dizia o mesmo por mais palavras.
 - No Word, as tabelas passaram a ter colunas com largura ajustada ao conteúdo, o que poupa espaço sem mudar o texto.
 
@@ -55,6 +55,15 @@ Cada um vê as diferenças da sua parte no GitHub: *Compare* `main...report-cuts
 
 - As linhas de nota interna no início ("Target…", "Framework…") não aparecem no relatório.
 - O método (5.1) e os pontos fracos (5.2) foram condensados, mantendo os números: 79 questões, 21 inferidas, 20 em branco, 59 respondidas, 4 na opção 2, 55 na opção 1.
-- **Tabela 5.1:** saiu a coluna "Prerequisites". Continua completa no Apêndice D, e o texto da 5.3 diz isso.
+- **Tabela 5.1:** igual à original, com a coluna "Prerequisites", que o enunciado pede na matriz.
 - "Overlaps, dependencies and conflicts" passou de lista a parágrafo, com o mesmo conteúdo.
 - A Tabela 5.2 ficou igual. "Why no objective rises" e "Limits" foram condensados.
+
+## Revisão contra o enunciado (9 dez)
+
+Depois de comparar o relatório com o enunciado, frase a frase:
+
+- **Tabela 5.1 (Tiago):** voltou a coluna "Prerequisites". O enunciado pede na matriz "prerequisites, evidence and limitations".
+- **Gordon-Loeb (João):** saiu do R4 (recomendações A e B), do Apêndice B e das referências. Não está na tabela de fórmulas do enunciado, e o enunciado pede "select suitable formulas, not all". As linhas continuam na folha BreakEven do Excel, só como verificação extra.
+- **D3 (Francisco), R2, Apêndice A e Excel (A-D3.3):** acrescentada a justificação de a reimpressão ocupar 2 dias de produção, apesar da folga de capacidade (133,33 contra 85 peças/dia). Também se diz que, com a folga, o SLE seria cerca de €3 625 e que o nível de impacto, a pontuação e a escolha do D3 não mudam.
+- O texto principal continua em 10 páginas (2 a 11) e sobram cerca de 6 cm na página 11.
