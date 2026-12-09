@@ -1,6 +1,6 @@
 # Appendix A. Full risk register (profile G06)
 
-All values come from `Part1_Risk_Register.xlsx`, sheet *Register* (formulas). Daily production loss = 85 pieces × €17.50 = €1,487.50 (sheet *Inputs*, cell B12). Labels A-xx refer to sheet *New-risk assumptions* and to Table A.10. Levels follow the brief's scales (brief, Section 7; workbook, sheet *Scales*). Score = likelihood × impact. The frequency range of the new risks is in sheet *Uncertainty*, and sheet *Checks* confirms the calculations.
+All values come from `Calculations.xlsx`, sheet *Register* (formulas). Daily production loss = 85 pieces × €17.50 = €1,487.50 (sheet *Inputs*, cell B12). Labels A-xx refer to sheet *New-risk assumptions* and to Table A.10. Levels follow the brief's scales (brief, Section 7; workbook, sheet *Scales*). Score = likelihood × impact. The frequency range of the new risks is in sheet *Uncertainty*, and sheet *Checks* confirms the calculations.
 
 ## A.1 D1. Ransomware (supplied)
 

@@ -1,6 +1,6 @@
 """Build report/Report.tex (and Report.pdf with xelatex) from the group's Markdown sections.
 
-Same sources and order as build_report.py; no content changes.
+Reads the Markdown sections in report order; no content changes.
 Usage: python tools/build_report_tex.py <project root> [--no-pdf]
 """
 import os, re, shutil, subprocess, sys
@@ -166,7 +166,7 @@ def render_list(lines, i):
     emit("")
     return i
 
-# ---------- content (same order and filters as build_report.py) ----------
+# ---------- content, in report order ----------
 render(read("Andre_Part2/R1_Introduction_Method_draft.md"),
        {"R1. Introduction and method (draft for André Crispim)": "1. Introduction and method"},
        skip_sections=("References",))
