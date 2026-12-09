@@ -17,7 +17,7 @@ The tool placed the company at **level 1 in all five objectives**. Only four of 
 
 ## 5.3 Control-to-capability matrix
 
-Table 5.1 shows what each control can change (Q = question number in the tool). The full version, with each mechanism, is in Appendix D.
+Table 5.1 shows what each control can change (Q = question number in the tool). Appendix D adds the mechanism and the specific aspects of each control.
 
 **Table 5.1. Control-to-capability matrix (short version)**
 
