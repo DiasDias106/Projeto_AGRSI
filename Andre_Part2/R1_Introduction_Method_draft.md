@@ -15,7 +15,6 @@ We follow the risk management process of **ISO/IEC 27005:2022**, with the course
 - **Data.** Every number is brief data, cited evidence or a labelled group assumption (for example A-D3.4). The six supplied risks use the brief's data unchanged.
 - **Loss model.** A lost piece costs €17.50 (€15 contribution margin plus €2.50 average compensation), so a lost day of production costs 85 × €17.50 = €1,487.50. D2 uses the profile loss per disclosed project and has no production loss.
 - **Units.** ARO is the expected number of events per year, not a probability. SLE is the loss per event (€) and ALE = SLE × ARO (€ per year). A day is a calendar day.
-- **Finance.** Five years at 8%, constant prices, initial cost at t = 0 and annual costs and benefits at the end of each year (annuity factor 3.9927). No inflation, tax or residual value.
 - **Traceability.** Every number comes from a formula cell in Calculations.xlsx. The Checks sheet confirms the main results.
 
 ## References (to merge into the report references)

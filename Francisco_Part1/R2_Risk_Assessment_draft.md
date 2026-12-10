@@ -4,7 +4,7 @@
 
 ## 2.1 Method
 
-Following ISO/IEC 27005:2022 (7.2.1), each risk is an event-based scenario, and for each one we also name the affected assets and the vulnerability, as in the asset-based approach. Each risk owner (7.2.2) is a role with the authority and knowledge to decide the treatment: risks that need budget or escalation belong to the general manager, and the IT lead or a process lead runs the treatment. Analysis is semi-quantitative (7.3.1 c), and non-financial consequences are flagged separately, because a single threshold is not always enough (7.4.1).
+Following ISO/IEC 27005:2022 (7.2.1), each risk is an event-based scenario, and for each one we also name the affected assets and the vulnerability, as in the asset-based approach. Each risk owner (7.2.2) is a role with the authority and knowledge to decide the treatment: risks that need budget or escalation belong to the general manager, and the IT lead or a process lead runs the treatment.
 
 ## 2.2 The three new risks
 
@@ -20,7 +20,7 @@ Each new risk targets a different weakness from the case, has a different loss m
 
 ## 2.3 Register summary
 
-Full register with assets, vulnerabilities and owners: Appendix A.
+Assets, events, vulnerabilities, consequences and SLE calculations of each risk: Appendix A.
 
 | Rank | ID | SLE (€) | ARO | ALE (€/yr) | L | I | Score | Non-financial flag | Owner (decision) |
 |---|---|---|---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Ranking rule: score first, then ALE as a tiebreaker. D1 and D2 tie at 12; D1 ran
 3. **O1 is second by ALE (€5,852.50) but only Moderate.** Its ARO of exactly 0.10 sits at the top of level 2, so a small rise in frequency would make it High.
 4. **The digital risks share the same weaknesses.** No MFA enables D1, D2 and D3; untested project-level authorisation enables D2 and D3; partner VPN/SMB access is one route into D1 and the main route into D3. One control can therefore affect more than one risk.
 5. **Backups on the same site make D1 and F1 worse.** Ransomware can reach connected backups, and fire destroys them with the servers. X1 answers this weakness (Section 3).
-6. **Recommendation C: D3 is the strongest candidate.** It has the highest ALE of the new risks (€1,543.75), it is the only new risk with a material non-financial flag, and it shares its enabling weakness with D2. F3 and O3 stay in the register as Moderate risks with justified acceptance.
+6. **D3 is the new risk for recommendation C** (Section 4.4). F3 and O3 stay in the register as Moderate risks with justified acceptance.
 
 ## Sources (to add to the report references)
 
