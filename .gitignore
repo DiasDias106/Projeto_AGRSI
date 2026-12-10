@@ -11,3 +11,4 @@ report/*.fls
 report/*.fdb_latexmk
 report/*.xdv
 report/missfont.log
+report/Report.pdf
