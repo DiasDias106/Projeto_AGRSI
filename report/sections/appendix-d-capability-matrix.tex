@@ -1,0 +1,68 @@
+% Appendix D. Control-to-capability matrix (owner: Tiago Candeias)
+% Included by Report.tex; the shared look is in style.tex.
+
+\section{Appendix D. Control-to-capability matrix: specific aspects and mechanism}
+For each control, this list adds to Table 5.1 the topic of each question it can move, the specific aspects it can influence and its mechanism.
+
+\begin{itemize}
+\item \textbf{C1 EDR}
+\begin{itemize}
+\item \emph{Questions it can move:} Detetar Q4 (anomalous behaviour), Q7 (malicious code); Responder Q11 (containment).
+\item \emph{Specific aspects:} Endpoint detection and monitoring; containment of malware.
+\item \emph{Mechanism:} Detects and blocks attacker behaviour after entry, which prevents generalised encryption in 60\% of D1 cases.
+\end{itemize}
+\item \textbf{C2 Project authorisation and access reviews}
+\begin{itemize}
+\item \emph{Questions it can move:} Proteger Q1 (access lifecycle), Q4 (least privilege, periodic review).
+\item \emph{Specific aspects:} Access by project; separation of customers; access review.
+\item \emph{Mechanism:} Enforces access by project in the application and file service, and reviews permissions.
+\end{itemize}
+\item \textbf{C3 Fire detection and suppression}
+\begin{itemize}
+\item \emph{Questions it can move:} Proteger Q30 (resilience); no Recuperar question moves.
+\item \emph{Specific aspects:} Physical protection of the production site and the technical room.
+\item \emph{Mechanism:} Detects and suppresses fire early, so the destructive F1 scenario is 60\% less frequent.
+\end{itemize}
+\item \textbf{C4 Intrusion detection and CCTV}
+\begin{itemize}
+\item \emph{Questions it can move:} Detetar Q5 (physical monitoring); Proteger Q2 (physical access).
+\item \emph{Specific aspects:} Monitoring of physical access; detection of intrusion.
+\item \emph{Mechanism:} Detects intrusion early, so one printer is stolen instead of five.
+\end{itemize}
+\item \textbf{C5 Second supplier and safety stock}
+\begin{itemize}
+\item \emph{Questions it can move:} Identificar Q18 (supply-chain risk managed, partly); Proteger Q30 (resilience).
+\item \emph{Specific aspects:} Supply-chain dependency; operational resilience.
+\item \emph{Mechanism:} 30 days of stock and a second supplier keep production running in O1.
+\end{itemize}
+\item \textbf{C6 Generator}
+\begin{itemize}
+\item \emph{Questions it can move:} Proteger Q30 (resilience), Q12 (availability, partly).
+\item \emph{Specific aspects:} Power resilience; continuity of essential systems.
+\item \emph{Mechanism:} Keeps 50\% of production for 24 h during a power cut (O2 loss falls to 1.5 days).
+\end{itemize}
+\item \textbf{C7 MFA (remote and privileged)}
+\begin{itemize}
+\item \emph{Questions it can move:} Proteger Q3 (remote access; option 3 names two-factor access).
+\item \emph{Specific aspects:} Strong authentication for remote and privileged accounts.
+\item \emph{Mechanism:} Blocks 80\% of the stolen-credential paths into D1 (D1 frequency × 0.60).
+\end{itemize}
+\item \textbf{C8 Central patch management}
+\begin{itemize}
+\item \emph{Questions it can move:} Identificar Q12 (vulnerabilities), Q1–Q2 (inventories, partly); Proteger Q15 (baseline), Q23 (vulnerability plan); Detetar Q10 (scans).
+\item \emph{Specific aspects:} Patch process; deadlines by criticality; asset visibility for patching.
+\item \emph{Mechanism:} Blocks 80\% of the patchable-vulnerability paths into D1 (D1 frequency × 0.80).
+\end{itemize}
+\item \textbf{X1 Off-site immutable backup}
+\begin{itemize}
+\item \emph{Questions it can move:} Proteger Q18 (backups), Q21 (plans tested; restore tests only), Q30 (resilience); Recuperar Q1 (recovery plan).
+\item \emph{Specific aspects:} Separate backup copy; tested restore; recovery of data after D1 or F1.
+\item \emph{Mechanism:} Daily copy of ID01 and FS01, off-domain and off-site, that ransomware cannot encrypt; recovery in 4 days, not 10 (impact only).
+\end{itemize}
+\item \textbf{X2 Annual supplier security review}
+\begin{itemize}
+\item \emph{Questions it can move:} Identificar Q18 (supply-chain risk), Q19 (supplier contracts), Q6 (supply chain, partly); Detetar Q9 (provider activity, partly); Proteger Q1, Q4 (partner accounts only).
+\item \emph{Specific aspects:} Supplier security assessment; review of the partner's VPN and SMB access.
+\item \emph{Mechanism:} A yearly checklist review finds and closes partner weaknesses: 40\% of the remaining D1 paths (D1 frequency × 0.90).
+\end{itemize}
+\end{itemize}

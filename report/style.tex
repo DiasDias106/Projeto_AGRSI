@@ -1,0 +1,56 @@
+% Shared look of the report: fonts, colours, headings, header and footer, tables.
+% Change the style here, not in the section files.
+\usepackage{fontspec}
+\IfFontExistsTF{Cambria}{\setmainfont{Cambria}}{\setmainfont{Caladea}}% Caladea/Carlito are metric-compatible
+\IfFontExistsTF{Calibri}{\setsansfont{Calibri}}{\setsansfont{Carlito}}
+\usepackage[a4paper,margin=2.5cm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{fcblue}{RGB}{12,77,162}
+\definecolor{rulegrey}{gray}{0.55}
+\usepackage{graphicx,booktabs,array,xltabular,ragged2e,microtype}
+\usepackage[hang,flushmargin]{footmisc}
+\usepackage{enumitem}
+\setlist{nosep,topsep=2pt,leftmargin=1.4em}
+\setlist[itemize]{label={\color{fcblue}\small\textbullet}}
+\usepackage{caption}
+\captionsetup{font={small,bf,color=fcblue},justification=raggedright,singlelinecheck=false,skip=4pt}
+\captionsetup[longtable]{position=above}
+\usepackage{titlesec}
+\titleformat{\section}{\sffamily\Large\bfseries\color{fcblue}}{}{0pt}{\phantomsection}[{\color{fcblue}\titlerule[0.6pt]}]
+\titleformat{\subsection}{\sffamily\large\bfseries\color{fcblue}}{}{0pt}{\phantomsection}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{fcblue!85!black}}{}{0pt}{\phantomsection}
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{8pt}{2pt}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\LTpre}{4pt}\setlength{\LTpost}{6pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{rulegrey}AGRSI 2026--2027 \textperiodcentered{} IberoPrint3D}
+\fancyhead[R]{\sffamily\footnotesize\color{rulegrey}Group 6 (profile G06)}
+\fancyfoot[C]{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{{\color{rulegrey!60}\hrule width\headwidth height\headrulewidth}}
+\usepackage{xurl}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=fcblue,urlcolor=fcblue,citecolor=fcblue,
+  pdftitle={IberoPrint3D: Information Security Risk Assessment and Treatment},
+  pdfauthor={André Crispim, Francisco Dias, João Azevedo, Tiago Candeias},bookmarksnumbered=false}
+\urlstyle{same}
+\newcommand{\appendixpart}{}
+
+% ---------- tables ----------
+% Write tables as below so they match the rest of the report: a black \hline under every row,
+% the header repeated after a page break, \small text (\footnotesize for 6 or more columns).
+% X columns share the width; \hsize factors must add up to the number of columns.
+%
+% \begingroup\small\setlength{\tabcolsep}{4pt}
+% \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.6\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.4\hsize}X}
+% \hline \textbf{Header 1} & \textbf{Header 2} \\ \hline \endfirsthead
+% \hline \textbf{Header 1} & \textbf{Header 2} \\ \hline \endhead
+% Cell & Cell \\ \hline
+% \end{xltabular}\endgroup
