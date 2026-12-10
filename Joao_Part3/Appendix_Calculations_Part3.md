@@ -9,13 +9,13 @@
 | Residual ARO | ARO before × frequency factor | per option | Options!H |
 | ALE reduction | ALE before - ALE after | per option | Options!K |
 | Net cash flow per year (years 1-5) | ALE reduction - annual cost | per option | Options!P |
-| Annuity factor, 5 years, 8% | (1 - 1.08^-5) / 0.08 | 3.99271 | Inputs!B10 |
+| Annuity factor, 5 years, 8% | (1 - 1.08^-5) / 0.08 | 3.99271 | Inputs!B30 |
 | NPV (T06, T07) | -initial + net cash flow × annuity factor | per option | Options!Q |
 | ACS = EAC, annualised cost of the safeguard (T04) | annual cost + initial / annuity factor | per option | Options!R |
 | CBA (T04, T06) | ALE before - ALE after - ACS (= NPV / annuity factor) | per option | Options!S |
 | ROSI (T07) | (ALE before - ALE after - ACS) / ACS | per option | Options!T |
 | IRR (T07) | rate where NPV = 0; RATE(5, net cash flow, -initial); compared with the 8% hurdle rate | per option | Options!U |
-| Likelihood and impact levels | brief Section 7 scales, upper bound inclusive | | Inputs!A14:C18 |
+| Likelihood and impact levels | brief Section 7 scales, upper bound inclusive | | Scales!A2:E7 |
 
 Timing (brief Section 7): initial cost at t = 0, annual costs and benefits at the end of years 1 to 5. No inflation, tax or residual value. The sheet CashFlows recalculates the NPV of the three recommended controls year by year with the discount factors 1/1.08^t. The difference from the formula above is €0.00.
 
