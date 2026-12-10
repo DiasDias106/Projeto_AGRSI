@@ -4,7 +4,7 @@
 
 ## 1.1 Introduction
 
-IberoPrint3D is a 12-person company that makes on-demand 3D-printed objects for customers in mainland Portugal and peninsular Spain, from one rented site. Orders arrive through a web portal (WEB01), are processed by an order system (APP01) and are printed on 20 local printers. As the company's risk assessment team, we answer three questions for management: which risks matter most (Section 2), which controls should be considered, at what cost and with what effect (Sections 3 and 4), and what capability the company would show with those controls (Section 5). We use group profile **G06**: 85 pieces per day, €3,000 per disclosed confidential project and a budget of €25,000 per recommendation (initial cost plus first-year cost).
+We use group profile **G06**: 85 pieces per day, €3,000 per disclosed confidential project and a budget of €25,000 per recommendation (initial cost plus first-year cost). Section 2 ranks the risks, Sections 3 and 4 evaluate the additional controls and the three recommendations, and Section 5 assesses the capability the company would show with those controls.
 
 ## 1.2 Method
 
