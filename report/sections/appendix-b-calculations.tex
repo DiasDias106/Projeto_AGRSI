@@ -8,21 +8,21 @@ The results are in Sections 4.2 to 4.4; the cells and sheets named below are in 
 Cells in brackets.
 
 \begin{itemize}
-\item \textbf{SLE} = direct loss + production days × daily loss + other loss (Baseline!E)
-\item \textbf{ALE} = SLE × ARO (Baseline!G)
-\item \textbf{Residual ARO} = ARO before × frequency factor (Options!H)
-\item \textbf{ALE reduction} = ALE before - ALE after (Options!K)
-\item \textbf{Net cash flow per year} = ALE reduction - annual cost (Options!P)
-\item \textbf{Annuity factor} = (1 - 1.08\textasciicircum{}−5) / 0.08 = 3.99271 (5 years, 8\%) (Inputs!B30)
-\item \textbf{NPV (T06, T07)} = -initial + net cash flow × annuity factor (Options!Q)
-\item \textbf{ACS (= EAC) (T04)} = annual cost + initial / annuity factor (Options!R)
-\item \textbf{CBA (T04, T06)} = ALE before - ALE after - ACS (= NPV / annuity factor) (Options!S)
-\item \textbf{ROSI (T07)} = (ALE before - ALE after - ACS) / ACS (Options!T)
-\item \textbf{IRR (T07)} = rate where NPV = 0: RATE(5, net cash flow, -initial) (Options!U)
-\item \textbf{Levels} = brief Section 7 scales, upper bound inclusive (Scales!A2:E7)
+\item \textbf{SLE} = direct loss + production days × daily loss + other loss (Risks!N)
+\item \textbf{ALE} = SLE × ARO (Risks!P)
+\item \textbf{Residual ARO} = ARO before × frequency factor (Recommendations!H)
+\item \textbf{ALE reduction} = ALE before - ALE after (Recommendations!K)
+\item \textbf{Net cash flow per year} = ALE reduction - annual cost (Recommendations!P)
+\item \textbf{Annuity factor} = (1 - 1.08\textasciicircum{}−5) / 0.08 = 3.99271 (5 years, 8\%) (Inputs!B22)
+\item \textbf{NPV (T06, T07)} = -initial + net cash flow × annuity factor (Recommendations!Q)
+\item \textbf{ACS (= EAC) (T04)} = annual cost + initial / annuity factor (Recommendations!R)
+\item \textbf{CBA (T04, T06)} = ALE before - ALE after - ACS (= NPV / annuity factor) (Recommendations!S)
+\item \textbf{ROSI (T07)} = (ALE before - ALE after - ACS) / ACS (Recommendations!T)
+\item \textbf{IRR (T07)} = rate where NPV = 0: RATE(5, net cash flow, -initial) (Recommendations!U)
+\item \textbf{Levels} = brief Section 7 scales, upper bound inclusive (Inputs!A25:E30)
 \end{itemize}
 
-Timing (brief Section 7): initial cost at t = 0, yearly flows at the end of years 1 to 5, no inflation, tax or residual value. Sheet CashFlows rechecks the NPVs (difference €0.00).
+Timing (brief Section 7): initial cost at t = 0, yearly flows at the end of years 1 to 5, no inflation, tax or residual value.
 
 \subsection{B.2 Intermediate steps for each candidate}
 \begingroup\small\setlength{\tabcolsep}{4pt}
@@ -42,7 +42,7 @@ C8: positive net cash flow (€375), but its €2,000 is not repaid in 5 years (
 
 D3 frequency factors (J-08 to J-12): C2 = 1 - 0.40 × 0.80 = \textbf{0.68}; C7 = 1 - 0.30 × 0.80 = \textbf{0.76}.
 
-\textbf{Break-even checks} (sheet BreakEven):
+\textbf{Break-even checks} (sheet Recommendations):
 
 \begin{itemize}
 \item X1, NPV ≥ 0 if recovery ≤ 10 - 1,475.68 / (0.20 × 1,487.50) = \textbf{5.04 days}.

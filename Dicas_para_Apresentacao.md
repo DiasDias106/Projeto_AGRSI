@@ -22,7 +22,7 @@ Isto mostra que a decisão seguiu uma regra e que conhecem o ponto em que ela mu
 **Outras regras:**
 - Quando é um pressuposto, digam que é um pressuposto, com o rótulo (A-D3.4, J-05) e a forma como o testámos. Isso conta a favor. O enunciado diz *"Reasoned differences in assumptions for additional risks and controls are expected."*
 - Não digam "pusemos sempre o pior caso". Não é verdade em todos os valores (o €250 do dia de IT é cauteloso, mas o ARO do D3 não é o pior caso). A frase certa é: **"usámos estimativas justificadas e testámos um intervalo plausível; a decisão não muda dentro desse intervalo."**
-- Se não souberem, digam onde está ("está no Apêndice B / na folha BreakEven") e raciocinem em voz alta a partir da regra. Não inventem números.
+- Se não souberem, digam onde está ("está no Apêndice B / na folha Recommendations") e raciocinem em voz alta a partir da regra. Não inventem números.
 - Respostas curtas (30 a 60 segundos). Se ele quiser mais, pergunta.
 
 ---
@@ -38,15 +38,15 @@ Isto mostra que a decisão seguiu uma regra e que conhecem o ponto em que ela mu
 | O quê | Valor | Onde está |
 |---|---|---|
 | Perfil G06 | 85 peças/dia, €3,000 por projeto divulgado, €25,000 por recomendação | Enunciado, secção 7 |
-| Perda por peça / por dia | €17.50 (€15 margem + €2.50 compensação) / €1,487.50 | Excel, *Inputs* B12 |
-| D1 | SLE €31,875, ARO 0.20, ALE €6,375, 3 × 4 = 12 High | *Register* |
-| D2 | SLE €35,000, ARO 0.15, ALE €5,250, 12 High, baixa tolerância | *Register* |
-| F1 | SLE €257,875, ARO 0.005, ALE €1,289.38, 1 × 5 = 5 | *Register* |
-| D3 / F3 / O3 | ALE €1,543.75 / €566.25 / €448.13, todos com pontuação 6 | *Register*, *New-risk assumptions* |
-| X1 no D1 | recuperação de 10 para 4 dias, SLE €22,950, ALE €4,590, NPV €1,235, 12 → 9 | *Controls*, *Options* |
-| C7 no D1 | NPV €2,390 (o melhor), ARO 0.12, continua 12 High | *Options* |
-| C3 no F1 | custo €18,000 + €1,200/ano, NPV −€19,702, pontuação continua 5 | *Options* |
-| C2 no D3 | ARO × 0.68, NPV −€6,819; com o efeito no D2, NPV €9,950.53 | *Options*, *Assumptions* |
+| Perda por peça / por dia | €17.50 (€15 margem + €2.50 compensação) / €1,487.50 | Excel, *Inputs* B15 |
+| D1 | SLE €31,875, ARO 0.20, ALE €6,375, 3 × 4 = 12 High | *Risks* |
+| D2 | SLE €35,000, ARO 0.15, ALE €5,250, 12 High, baixa tolerância | *Risks* |
+| F1 | SLE €257,875, ARO 0.005, ALE €1,289.38, 1 × 5 = 5 | *Risks* |
+| D3 / F3 / O3 | ALE €1,543.75 / €566.25 / €448.13, todos com pontuação 6 | *Risks*, *Inputs* |
+| X1 no D1 | recuperação de 10 para 4 dias, SLE €22,950, ALE €4,590, NPV €1,235, 12 → 9 | *Inputs*, *Recommendations* |
+| C7 no D1 | NPV €2,390 (o melhor), ARO 0.12, continua 12 High | *Recommendations* |
+| C3 no F1 | custo €18,000 + €1,200/ano, NPV −€19,702, pontuação continua 5 | *Recommendations* |
+| C2 no D3 | ARO × 0.68, NPV −€6,819; com o efeito no D2, NPV €9,950.53 | *Recommendations*, *Inputs* |
 | CiberCheckUp | nível 1 nos 5 objetivos; 55 das 59 respostas na opção 1; 20 em branco | Apêndice C |
 
 Fórmulas: ALE = SLE × ARO. ACS = custo anual + custo inicial / 3.9927. CBA = ALE antes − ALE depois − ACS. ROSI = CBA / ACS. NPV a 5 anos, 8%.
@@ -67,7 +67,7 @@ Não. O D2 é **confidencialidade**: o projeto sai da empresa e a perda é a do 
 O O1 pára a entrada de consumíveis e com isso a produção. O O3 pára a saída: produz-se na mesma, mas falham os prazos de envio, por isso só há compensação (€2.50 por peça), sem margem perdida. No F3 a eletricidade continua (por isso não é o O2): as impressoras trabalham com a fila já aprovada, mas param as encomendas novas, os uploads e os pagamentos. Daí o défice de 50% e não de 100%.
 
 **Como estimaram as frequências dos riscos novos?**
-As fontes (OWASP, Verizon DBIR, ENISA, a greve em Espanha) mostram que o mecanismo é real, não a frequência na IberoPrint3D. Por isso o ARO é um pressuposto com rótulo (A-D3.4, A-F3.4, A-O3.4). Testámos um intervalo plausível (D3 e F3 de 0.10 a 0.50, O3 de 0.05 a 0.30; folha *Uncertainty*): o impacto fica no nível 2 e a pontuação entre 4 e 8. Nenhum passa a High, por isso a conclusão não depende do valor exato.
+As fontes (OWASP, Verizon DBIR, ENISA, a greve em Espanha) mostram que o mecanismo é real, não a frequência na IberoPrint3D. Por isso o ARO é um pressuposto com rótulo (A-D3.4, A-F3.4, A-O3.4). Testámos um intervalo plausível (D3 e F3 de 0.10 a 0.50, O3 de 0.05 a 0.30; folha *Risks*): o impacto fica no nível 2 e a pontuação entre 4 e 8. Nenhum passa a High, por isso a conclusão não depende do valor exato.
 
 **Porque é que a reimpressão do D3 custa 2 dias de produção, se há capacidade livre (133 contra 85 peças/dia)?**
 Os clientes empresariais têm prioridade e um compromisso de 5 dias, por isso assumimos que a reimpressão passa à frente e desloca produção. Testámos a alternativa: se a folga absorvesse a reimpressão, o SLE seria cerca de €3,625. O nível de impacto, a pontuação e a escolha do D3 para a recomendação C não mudam.
@@ -96,7 +96,7 @@ Os backups estão online, no mesmo sítio, e foram restaurados pela última vez 
 Não, é uma decisão nossa para além da norma: se o local do backup for comprometido, a cópia sobrevive. Digam isto assim, sem atribuir à norma.
 
 **Porque 4 dias de recuperação?**
-Basta restaurar e validar uma cópia limpa, em vez de reconstruir os dados. É um pressuposto (J-05), na prática um objetivo de tempo de recuperação que os testes têm de confirmar. Limites: o NPV continua positivo até 5 dias e a pontuação continua em 9 até 8,7 dias (folha *BreakEven*).
+Basta restaurar e validar uma cópia limpa, em vez de reconstruir os dados. É um pressuposto (J-05), na prática um objetivo de tempo de recuperação que os testes têm de confirmar. Limites: o NPV continua positivo até 5 dias e a pontuação continua em 9 até 8,7 dias (folha *Recommendations*).
 
 **Porque é que a perda direta de €17,000 não desce com o X1?**
 Para não contar a mesma coisa duas vezes. O X1 só reduz os dias parados; a perda direta do enunciado fica igual.
@@ -171,7 +171,7 @@ Não é mais tecnologia. São as práticas que os controlos pressupõem: uma pol
 ### Perguntas gerais (qualquer pessoa)
 
 **Qual é o ponto mais fraco da vossa análise?**
-Os pressupostos: as frequências dos riscos novos, o efeito e os custos do X1 e do X2, e as percentagens dos caminhos do D3. Fizemos verificações de equilíbrio (*BreakEven*) para mostrar quais é que mudariam uma decisão: o X1 aguenta até 5 dias de recuperação no NPV e 8,7 dias na pontuação.
+Os pressupostos: as frequências dos riscos novos, o efeito e os custos do X1 e do X2, e as percentagens dos caminhos do D3. Fizemos verificações de equilíbrio (folha *Recommendations*) para mostrar quais é que mudariam uma decisão: o X1 aguenta até 5 dias de recuperação no NPV e 8,7 dias na pontuação.
 
 **Porque não usaram valores pesquisados em vez dos do enunciado?**
 O enunciado manda não substituir os parâmetros base fornecidos. Usámos fontes só para justificar os riscos novos e os nossos controlos.
@@ -190,5 +190,5 @@ Está na declaração (Apêndice E): que ferramenta, para quê e como verificám
 - [ ] Cada um treina a história de 1 minuto (secção 2) em voz alta.
 - [ ] Cada um treina as perguntas da sua parte e pelo menos três de outra parte.
 - [ ] Fazer um ensaio em grupo: um faz de professor e escolhe perguntas ao acaso desta lista.
-- [ ] Saber abrir o Calculations.xlsx e mostrar onde está cada número (folhas *Register*, *Options*, *BreakEven*, *Checks*).
+- [ ] Saber abrir o Calculations.xlsx e mostrar onde está cada número (só 3 folhas: *Inputs*, *Risks*, *Recommendations*).
 - [ ] Rever os pressupostos com rótulo (A-D3.x, A-F3.x, A-O3.x, J-05, J-08 a J-12) e saber explicar de onde vem cada um.
