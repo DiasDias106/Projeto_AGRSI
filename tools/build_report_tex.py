@@ -116,11 +116,11 @@ def table(rows, caption=None):
     if caption:
         emit(r"\caption*{" + inline(caption) + r"}\\")
     head = " & ".join(r"\textbf{" + inline(c.strip("*") if c.startswith("**") and c.endswith("**") else c) + "}" for c in cells[0])
-    emit(r"\toprule " + head + r" \\ \midrule \endfirsthead")
-    emit(r"\toprule " + head + r" \\ \midrule \endhead")
-    emit(r"\bottomrule \endlastfoot")
+    # a black rule under every row, so each row reads as its own line
+    emit(r"\hline " + head + r" \\ \hline \endfirsthead")
+    emit(r"\hline " + head + r" \\ \hline \endhead")
     for r in cells[1:]:
-        emit(" & ".join(inline(c) for c in r) + r" \\")
+        emit(" & ".join(inline(c) for c in r) + r" \\ \hline")
     emit(r"\end{xltabular}\endgroup")
 
 CAPTION = re.compile(r"^\*\*((Table|Figure) [0-9A-Z]+(\.\d+)*\.?\s.*)\*\*$")

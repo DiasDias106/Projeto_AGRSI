@@ -112,18 +112,17 @@ Assets, events, vulnerabilities, consequences and SLE calculations of each risk:
 
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedLeft\arraybackslash\hsize=0.535\hsize}X>{\RaggedRight\arraybackslash\hsize=1.356\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.183\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.643\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.967\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.212\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.212\hsize}X>{\RaggedRight\arraybackslash\hsize=0.874\hsize}X>{\RaggedRight\arraybackslash\hsize=1.506\hsize}X>{\RaggedRight\arraybackslash\hsize=2.512\hsize}X}
-\toprule \textbf{Rank} & \textbf{ID} & \textbf{SLE (€)} & \textbf{ARO} & \textbf{ALE (€/yr)} & \textbf{L} & \textbf{I} & \textbf{Score} & \textbf{Non-financial flag} & \textbf{Owner (decision)} \\ \midrule \endfirsthead
-\toprule \textbf{Rank} & \textbf{ID} & \textbf{SLE (€)} & \textbf{ARO} & \textbf{ALE (€/yr)} & \textbf{L} & \textbf{I} & \textbf{Score} & \textbf{Non-financial flag} & \textbf{Owner (decision)} \\ \midrule \endhead
-\bottomrule \endlastfoot
-1 & D1 Ransomware & 31,875.00 & 0.20 & 6,375.00 & 3 & 4 & 12 High & Yes & General manager \\
-2 & D2 Disclosure via authorisation flaw & 35,000.00 & 0.15 & 5,250.00 & 3 & 4 & 12 High & \textbf{Yes, low tolerance} & General manager \\
-3 & O1 Supplier unavailable & 58,525.00 & 0.10 & 5,852.50 & 2 & 4 & 8 Moderate & Limited & General manager \\
-4 & F2 Printer theft & 32,578.13 & 0.10 & 3,257.81 & 2 & 4 & 8 Moderate & No & General manager \\
-5 & O2 Power failure 48 h & 3,775.00 & 0.50 & 1,887.50 & 4 & 2 & 8 Moderate & No & General manager / IT lead \\
-6 & D3 Approved-file tampering & 6,175.00 & 0.25 & 1,543.75 & 3 & 2 & 6 Moderate & Yes & IT lead + preparation/\allowbreak{}quality lead \\
-7 & F3 Internet link loss & 2,831.25 & 0.20 & 566.25 & 3 & 2 & 6 Moderate & No & IT lead \\
-8 & O3 Carrier disruption & 2,987.50 & 0.15 & 448.13 & 3 & 2 & 6 Moderate & Limited & Commercial/\allowbreak{}administrative lead \\
-9 & F1 Destructive fire & 257,875.00 & 0.005 & 1,289.38 & 1 & 5 & 5 Moderate & Yes (safety) & General manager \\
+\hline \textbf{Rank} & \textbf{ID} & \textbf{SLE (€)} & \textbf{ARO} & \textbf{ALE (€/yr)} & \textbf{L} & \textbf{I} & \textbf{Score} & \textbf{Non-financial flag} & \textbf{Owner (decision)} \\ \hline \endfirsthead
+\hline \textbf{Rank} & \textbf{ID} & \textbf{SLE (€)} & \textbf{ARO} & \textbf{ALE (€/yr)} & \textbf{L} & \textbf{I} & \textbf{Score} & \textbf{Non-financial flag} & \textbf{Owner (decision)} \\ \hline \endhead
+1 & D1 Ransomware & 31,875.00 & 0.20 & 6,375.00 & 3 & 4 & 12 High & Yes & General manager \\ \hline
+2 & D2 Disclosure via authorisation flaw & 35,000.00 & 0.15 & 5,250.00 & 3 & 4 & 12 High & \textbf{Yes, low tolerance} & General manager \\ \hline
+3 & O1 Supplier unavailable & 58,525.00 & 0.10 & 5,852.50 & 2 & 4 & 8 Moderate & Limited & General manager \\ \hline
+4 & F2 Printer theft & 32,578.13 & 0.10 & 3,257.81 & 2 & 4 & 8 Moderate & No & General manager \\ \hline
+5 & O2 Power failure 48 h & 3,775.00 & 0.50 & 1,887.50 & 4 & 2 & 8 Moderate & No & General manager / IT lead \\ \hline
+6 & D3 Approved-file tampering & 6,175.00 & 0.25 & 1,543.75 & 3 & 2 & 6 Moderate & Yes & IT lead + preparation/\allowbreak{}quality lead \\ \hline
+7 & F3 Internet link loss & 2,831.25 & 0.20 & 566.25 & 3 & 2 & 6 Moderate & No & IT lead \\ \hline
+8 & O3 Carrier disruption & 2,987.50 & 0.15 & 448.13 & 3 & 2 & 6 Moderate & Limited & Commercial/\allowbreak{}administrative lead \\ \hline
+9 & F1 Destructive fire & 257,875.00 & 0.005 & 1,289.38 & 1 & 5 & 5 Moderate & Yes (safety) & General manager \\ \hline
 \end{xltabular}\endgroup
 Ranking rule: score first, then ALE as a tiebreaker. D1 and D2 tie at 12; D1 ranks first because its ALE is higher.
 
@@ -174,14 +173,13 @@ D1 has the highest ALE of the supplied risks (€6,375/\allowbreak{}yr; SLE €3
 
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=1.149\hsize}X>{\RaggedRight\arraybackslash\hsize=1.428\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.774\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.968\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.066\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.163\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.677\hsize}X>{\RaggedRight\arraybackslash\hsize=0.580\hsize}X>{\RaggedRight\arraybackslash\hsize=1.197\hsize}X}
-\toprule \textbf{Control} & \textbf{Effect on D1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{IRR} & \textbf{Residual score} \\ \midrule \endfirsthead
-\toprule \textbf{Control} & \textbf{Effect on D1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{IRR} & \textbf{Residual score} \\ \midrule \endhead
-\bottomrule \endlastfoot
-C1 EDR & ARO × 0.40 → 0.08 & €10,000 & €2,550.00 & −€3,176.83 & −€12,684.14 & −45.4\% & n/\allowbreak{}a & 2 × 4 = 8 Moderate \\
-C7 MFA & ARO × 0.60 → 0.12 & €4,200 & €3,825.00 & €598.63 & €2,390.16 & 30.7\% & 34.9\% & 3 × 4 = 12 High \\
-C8 Patch management & ARO × 0.80 → 0.16 & €2,900 & €5,100.00 & −€125.91 & −€502.73 & −9.0\% & −2.1\% & 3 × 4 = 12 High \\
-\textbf{X1 Off-site immutable backup} & \textbf{Recovery 10 → 4 days, SLE €22,950} & \textbf{€2,600} & \textbf{€4,590.00} & \textbf{€309.32} & \textbf{€1,235.01} & \textbf{21.0\%} & \textbf{35.8\%} & \textbf{3 × 3 = 9 Moderate} \\
-X2 Supplier review & ARO × 0.90 → 0.18 & €1,000 & €5,737.50 & €12.27 & €49.00 & 2.0\% & 11.7\% & 3 × 4 = 12 High \\
+\hline \textbf{Control} & \textbf{Effect on D1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{IRR} & \textbf{Residual score} \\ \hline \endfirsthead
+\hline \textbf{Control} & \textbf{Effect on D1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{IRR} & \textbf{Residual score} \\ \hline \endhead
+C1 EDR & ARO × 0.40 → 0.08 & €10,000 & €2,550.00 & −€3,176.83 & −€12,684.14 & −45.4\% & n/\allowbreak{}a & 2 × 4 = 8 Moderate \\ \hline
+C7 MFA & ARO × 0.60 → 0.12 & €4,200 & €3,825.00 & €598.63 & €2,390.16 & 30.7\% & 34.9\% & 3 × 4 = 12 High \\ \hline
+C8 Patch management & ARO × 0.80 → 0.16 & €2,900 & €5,100.00 & −€125.91 & −€502.73 & −9.0\% & −2.1\% & 3 × 4 = 12 High \\ \hline
+\textbf{X1 Off-site immutable backup} & \textbf{Recovery 10 → 4 days, SLE €22,950} & \textbf{€2,600} & \textbf{€4,590.00} & \textbf{€309.32} & \textbf{€1,235.01} & \textbf{21.0\%} & \textbf{35.8\%} & \textbf{3 × 3 = 9 Moderate} \\ \hline
+X2 Supplier review & ARO × 0.90 → 0.18 & €1,000 & €5,737.50 & €12.27 & €49.00 & 2.0\% & 11.7\% & 3 × 4 = 12 High \\ \hline
 \end{xltabular}\endgroup
 \textbf{Choice: X1.} Only C1 and X1 take D1 out of High. C1 loses €12,684 in NPV terms because its annual cost (€6,000) is larger than the loss it removes (€3,825/\allowbreak{}yr). X1 has a positive NPV (€1,235), a ROSI of 21\% and an IRR of 35.8\%, well above the 8\% hurdle rate, and uses only 10\% of the budget. It treats the weakness that Section 2 found makes D1 worse (online, same-site, untested backups), and it works whatever the entry route, because it acts after the attack.
 
@@ -199,10 +197,9 @@ F1 has the highest SLE (€257,875, more than ten times the budget), but a frequ
 
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=1.576\hsize}X>{\RaggedRight\arraybackslash\hsize=1.576\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.674\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.674\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.928\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.013\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.589\hsize}X>{\RaggedRight\arraybackslash\hsize=0.970\hsize}X}
-\toprule \textbf{Control} & \textbf{Effect on F1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \midrule \endfirsthead
-\toprule \textbf{Control} & \textbf{Effect on F1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \midrule \endhead
-\bottomrule \endlastfoot
-\textbf{C3 Fire detection and suppression} & \textbf{ARO × 0.40 → 0.002; SLE unchanged} & \textbf{€19,200} & \textbf{€515.75} & \textbf{−€4,934.59} & \textbf{−€19,702.39} & \textbf{−86.5\%} & \textbf{1 × 5 = 5 Moderate} \\
+\hline \textbf{Control} & \textbf{Effect on F1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \hline \endfirsthead
+\hline \textbf{Control} & \textbf{Effect on F1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \hline \endhead
+\textbf{C3 Fire detection and suppression} & \textbf{ARO × 0.40 → 0.002; SLE unchanged} & \textbf{€19,200} & \textbf{€515.75} & \textbf{−€4,934.59} & \textbf{−€19,702.39} & \textbf{−86.5\%} & \textbf{1 × 5 = 5 Moderate} \\ \hline
 \end{xltabular}\endgroup
 \textbf{Choice: C3, as a conditional recommendation.} C3 removes only €773.63/\allowbreak{}yr of expected loss but costs €18,000 at the start and €1,200/\allowbreak{}yr; its yearly net cash flow is negative (−€426.38), so the IRR is not defined. We still put it forward for three reasons: (1) F1 threatens staff safety, a material non-financial consequence; (2) the ALE hides the size of one event: a single fire costs €257,875 and stops production for 90 days, which may end a 12-person company, and a risk-averse organisation prefers the option with the lower maximum loss (by expected loss alone, C3 is not justified); (3) it has clear conditions: C3 breaks even if the real F1 frequency is 0.037/\allowbreak{}yr (7.4 times the supplied value), or if an extra benefit of about €4,935/\allowbreak{}yr appears, such as an insurance discount or a landlord requirement.
 
@@ -216,11 +213,10 @@ F1 has the highest SLE (€257,875, more than ten times the budget), but a frequ
 
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=1.631\hsize}X>{\RaggedRight\arraybackslash\hsize=1.217\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.589\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.843\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.928\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.928\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.589\hsize}X>{\RaggedRight\arraybackslash\hsize=1.274\hsize}X}
-\toprule \textbf{Control} & \textbf{Effect on D3} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \midrule \endfirsthead
-\toprule \textbf{Control} & \textbf{Effect on D3} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \midrule \endhead
-\bottomrule \endlastfoot
-\textbf{C2 Project authorisation and access reviews} & \textbf{ARO × 0.68 → 0.17} & \textbf{€5,200} & \textbf{€1,049.75} & \textbf{−€1,707.83} & \textbf{−€6,818.85} & \textbf{−77.6\%} & \textbf{3 × 2 = 6 Moderate} \\
-C7 MFA & ARO × 0.76 → 0.19 & €4,200 & €1,173.25 & −€1,580.87 & −€6,311.95 & −81.0\% & 3 × 2 = 6 Moderate \\
+\hline \textbf{Control} & \textbf{Effect on D3} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \hline \endfirsthead
+\hline \textbf{Control} & \textbf{Effect on D3} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \hline \endhead
+\textbf{C2 Project authorisation and access reviews} & \textbf{ARO × 0.68 → 0.17} & \textbf{€5,200} & \textbf{€1,049.75} & \textbf{−€1,707.83} & \textbf{−€6,818.85} & \textbf{−77.6\%} & \textbf{3 × 2 = 6 Moderate} \\ \hline
+C7 MFA & ARO × 0.76 → 0.19 & €4,200 & €1,173.25 & −€1,580.87 & −€6,311.95 & −81.0\% & 3 × 2 = 6 Moderate \\ \hline
 \end{xltabular}\endgroup
 \textbf{Choice: C2.} Both controls have a negative NPV on D3 alone (so no IRR) and both leave the score at 6. \textbf{Tie:} C2 removes more D3 risk (32\% against 24\% of the frequency) and treats the root condition that D3 shares with D2, untested project-level authorisation. The €507 NPV difference in favour of C7 is small compared with the uncertainty in the path shares. On D3 alone, C2 would pay off only if D3 happened 1.11 times a year, which is not plausible. Its value is the protection of business customers and a side effect on D2, which is High and has low tolerance: as a side effect only, C2 lowers the D2 ALE from €5,250 to €1,050, and its NPV becomes €9,950.53 (C7 with its D1 side effect: €3,869.46). Neither A nor B treats D2.
 
@@ -230,12 +226,11 @@ C7 MFA & ARO × 0.76 → 0.19 & €4,200 & €1,173.25 & −€1,580.87 & −€
 \addcontentsline{toc}{subsection}{4.5 Summary and ties}
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.385\hsize}X>{\RaggedRight\arraybackslash\hsize=0.482\hsize}X>{\RaggedRight\arraybackslash\hsize=0.774\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.774\hsize}X>{\RaggedRight\arraybackslash\hsize=1.449\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.163\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.677\hsize}X>{\RaggedRight\arraybackslash\hsize=1.196\hsize}X>{\RaggedRight\arraybackslash\hsize=2.100\hsize}X}
-\toprule \textbf{Rec} & \textbf{Risk} & \textbf{Control} & \textbf{Year-1 cost} & \textbf{ALE before → after} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Score before → after} & \textbf{Decision} \\ \midrule \endfirsthead
-\toprule \textbf{Rec} & \textbf{Risk} & \textbf{Control} & \textbf{Year-1 cost} & \textbf{ALE before → after} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Score before → after} & \textbf{Decision} \\ \midrule \endhead
-\bottomrule \endlastfoot
-A & D1 & X1 & €2,600 & €6,375.00 → €4,590.00 & €1,235.01 & 21.0\% & 12 High → 9 Moderate & Justified acceptance \\
-B & F1 & C3 & €19,200 & €1,289.38 → €515.75 & −€19,702.39 & −86.5\% & 5 → 5 Moderate & Conditional; explicit management decision \\
-C & D3 & C2 & €5,200 & €1,543.75 → €1,049.75 & −€6,818.85 & −77.6\% & 6 → 6 Moderate & Justified acceptance; D2 side effect \\
+\hline \textbf{Rec} & \textbf{Risk} & \textbf{Control} & \textbf{Year-1 cost} & \textbf{ALE before → after} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Score before → after} & \textbf{Decision} \\ \hline \endfirsthead
+\hline \textbf{Rec} & \textbf{Risk} & \textbf{Control} & \textbf{Year-1 cost} & \textbf{ALE before → after} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Score before → after} & \textbf{Decision} \\ \hline \endhead
+A & D1 & X1 & €2,600 & €6,375.00 → €4,590.00 & €1,235.01 & 21.0\% & 12 High → 9 Moderate & Justified acceptance \\ \hline
+B & F1 & C3 & €19,200 & €1,289.38 → €515.75 & −€19,702.39 & −86.5\% & 5 → 5 Moderate & Conditional; explicit management decision \\ \hline
+C & D3 & C2 & €5,200 & €1,543.75 → €1,049.75 & −€6,818.85 & −77.6\% & 6 → 6 Moderate & Justified acceptance; D2 side effect \\ \hline
 \end{xltabular}\endgroup
 A and B share no risk or control; C7 appears in A and C, but on different risks, so the calculations differ. The three ties (sections 4.2 and 4.4) are broken by NPV, by ALE and the non-financial flag, and by D3 risk reduction and the root cause shared with D2.
 
@@ -258,19 +253,18 @@ Table 5.1 shows what each control can change (Q = question number in the tool). 
 \begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.814\hsize}X>{\RaggedRight\arraybackslash\hsize=0.899\hsize}X>{\RaggedRight\arraybackslash\hsize=1.144\hsize}X>{\RaggedRight\arraybackslash\hsize=0.920\hsize}X>{\RaggedRight\arraybackslash\hsize=1.223\hsize}X}
 \caption*{Table 5.1. Control-to-capability matrix (short version)}\\
-\toprule \textbf{Control} & \textbf{Objective and questions it can move} & \textbf{Prerequisites} & \textbf{Evidence} & \textbf{Main limitation} \\ \midrule \endfirsthead
-\toprule \textbf{Control} & \textbf{Objective and questions it can move} & \textbf{Prerequisites} & \textbf{Evidence} & \textbf{Main limitation} \\ \midrule \endhead
-\bottomrule \endlastfoot
-C1 EDR & Detetar Q4, Q7; Responder Q11 & Agents on all devices; staff who triage alerts & Coverage report; handled alerts; a tested containment & Without triage it is a tool, not monitoring. No 24/\allowbreak{}7 coverage \\
-C2 Project authorisation and access reviews & Proteger Q1, Q4 & Owner per project; review schedule & Review records; separation tests & Project data only. No MFA, no classification \\
-C3 Fire detection and suppression & Proteger Q30 & Maintenance contract; alarm procedure & Inspection and test records & No off-site copy, no continuity plan \\
-C4 Intrusion detection and CCTV & Detetar Q5; Proteger Q2 & Someone who answers alarms; footage retention & Alarm logs; response times & Does not lower intrusion frequency \\
-C5 Second supplier and safety stock & Identificar Q18 (partly); Proteger Q30 & Contract; stock monitoring & Signed contract; stock records & Consumables only. Not a supplier security assessment \\
-C6 Generator & Proteger Q30, Q12 (partly) & Fuel; test runs & Test-run log & No continuity plan. Single Internet link remains \\
-C7 MFA (remote and privileged) & Proteger Q3 & Enrolment of all remote and admin users; factor recovery & Enrolment report; exceptions list & Other accounts stay without MFA \\
-C8 Central patch management & Identificar Q12, Q1–Q2 (partly); Proteger Q15, Q23; Detetar Q10 & Inventory; deadlines by criticality; owners & Patch-compliance reports & Does not fix custom application logic \\
-X1 Off-site immutable backup & Proteger Q18, Q21 (partly), Q30; Recuperar Q1 & Separate credentials; approved retention; two restore tests a year & Restore-test reports; approved retention policy & Without tests it is only storage. No recovery or communication plan \\
-X2 Annual supplier security review & Identificar Q18, Q19, Q6 (partly); Detetar Q9 (partly) & Checklist; list of critical suppliers; supplier cooperation & Completed checklists; actions on findings & Once a year, not monitoring. Needs the supplier's help \\
+\hline \textbf{Control} & \textbf{Objective and questions it can move} & \textbf{Prerequisites} & \textbf{Evidence} & \textbf{Main limitation} \\ \hline \endfirsthead
+\hline \textbf{Control} & \textbf{Objective and questions it can move} & \textbf{Prerequisites} & \textbf{Evidence} & \textbf{Main limitation} \\ \hline \endhead
+C1 EDR & Detetar Q4, Q7; Responder Q11 & Agents on all devices; staff who triage alerts & Coverage report; handled alerts; a tested containment & Without triage it is a tool, not monitoring. No 24/\allowbreak{}7 coverage \\ \hline
+C2 Project authorisation and access reviews & Proteger Q1, Q4 & Owner per project; review schedule & Review records; separation tests & Project data only. No MFA, no classification \\ \hline
+C3 Fire detection and suppression & Proteger Q30 & Maintenance contract; alarm procedure & Inspection and test records & No off-site copy, no continuity plan \\ \hline
+C4 Intrusion detection and CCTV & Detetar Q5; Proteger Q2 & Someone who answers alarms; footage retention & Alarm logs; response times & Does not lower intrusion frequency \\ \hline
+C5 Second supplier and safety stock & Identificar Q18 (partly); Proteger Q30 & Contract; stock monitoring & Signed contract; stock records & Consumables only. Not a supplier security assessment \\ \hline
+C6 Generator & Proteger Q30, Q12 (partly) & Fuel; test runs & Test-run log & No continuity plan. Single Internet link remains \\ \hline
+C7 MFA (remote and privileged) & Proteger Q3 & Enrolment of all remote and admin users; factor recovery & Enrolment report; exceptions list & Other accounts stay without MFA \\ \hline
+C8 Central patch management & Identificar Q12, Q1–Q2 (partly); Proteger Q15, Q23; Detetar Q10 & Inventory; deadlines by criticality; owners & Patch-compliance reports & Does not fix custom application logic \\ \hline
+X1 Off-site immutable backup & Proteger Q18, Q21 (partly), Q30; Recuperar Q1 & Separate credentials; approved retention; two restore tests a year & Restore-test reports; approved retention policy & Without tests it is only storage. No recovery or communication plan \\ \hline
+X2 Annual supplier security review & Identificar Q18, Q19, Q6 (partly); Detetar Q9 (partly) & Checklist; list of critical suppliers; supplier cooperation & Completed checklists; actions on findings & Once a year, not monitoring. Needs the supplier's help \\ \hline
 \end{xltabular}\endgroup
 \textbf{Overlaps, dependencies and conflicts.} C7, C8 and X2 act on separate D1 entry routes (stolen credentials, patchable flaws, partner routes), and C1 and X1 act later (C1 stops encryption, X1 shortens recovery), so none double counts. C7 checks who the user is, C2 what the user may open, and X2 yearly that partner access still fits. C3, C4 and C6 protect the site and power but not the data; X1 fills this gap and gives two of the three QNRCS evidence items for PR.PI-4, but a backup policy document is still needed. C1, X1 and X2 depend on staff to triage alerts, run restore tests and follow up findings: without them, each is a purchase, not a capability. We found no conflict between the ten controls.
 
@@ -281,14 +275,13 @@ Table 5.2 assumes that all ten controls are implemented \textbf{and operated wit
 \begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.613\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.451\hsize}X>{\RaggedRight\arraybackslash\hsize=0.566\hsize}X>{\RaggedRight\arraybackslash\hsize=1.520\hsize}X>{\RaggedRight\arraybackslash\hsize=1.850\hsize}X}
 \caption*{Table 5.2. Projected level per objective with all ten controls}\\
-\toprule \textbf{Objective} & \textbf{Initial} & \textbf{Projected} & \textbf{What the controls add} & \textbf{Still missing for level 2 (QNRCS subcategory)} \\ \midrule \endfirsthead
-\toprule \textbf{Objective} & \textbf{Initial} & \textbf{Projected} & \textbf{What the controls add} & \textbf{Still missing for level 2 (QNRCS subcategory)} \\ \midrule \endhead
-\bottomrule \endlastfoot
-Identificar & 1 & 1 & Vulnerabilities handled by a process (C8); supplier risk assessed and reviewed (X2, C5); better inventory for patching (C8, partly) & Risk method and criteria (ID.AR-4, ID.GR-1); classification and critical-asset list (ID.GA-5, ID.AO-4); resilience requirements (ID.AO-5); policy communicated (ID.GV-1) \\
-Proteger & 1 & 1 & Access procedures and reviews (C2); MFA (C7); physical monitoring (C4); patch process (C8); site resilience (C3, C6); off-site copy with restore tests (X1) & Recurring training (PR.FC-1); change control (PR.PI-3); data protection rules (PR.SD-1); improvement of protection processes (PR.PI-7); tested response and recovery plans (PR.PI-10) \\
-Detetar & 1 & 1 (close to 2) & Endpoint and malware detection (C1); physical monitoring (C4); automatic vulnerability scans (C8); partner checks (X2, partly) & Central collection and correlation of events (DE.AE-3); impact of events determined (DE.AE-4); detection processes tested (DE.PD-3); staff who triage alerts \\
-Responder & 1 & 1 & Automatic isolation of an endpoint (C1, partly) & A response plan (RS.PR-1); known roles (RS.CO-1); reporting criteria (RS.CO-2); sharing by plan (RS.CO-3); forensics (RS.AN-3) \\
-Recuperar & 1 & 1 & Recovery from a tested off-site copy (X1); smaller losses from fire, power cuts and supply stops (C3, C5, C6) & A recovery plan (RC.PR-1, beyond the backup step); communication of recovery activities (RC.CO) \\
+\hline \textbf{Objective} & \textbf{Initial} & \textbf{Projected} & \textbf{What the controls add} & \textbf{Still missing for level 2 (QNRCS subcategory)} \\ \hline \endfirsthead
+\hline \textbf{Objective} & \textbf{Initial} & \textbf{Projected} & \textbf{What the controls add} & \textbf{Still missing for level 2 (QNRCS subcategory)} \\ \hline \endhead
+Identificar & 1 & 1 & Vulnerabilities handled by a process (C8); supplier risk assessed and reviewed (X2, C5); better inventory for patching (C8, partly) & Risk method and criteria (ID.AR-4, ID.GR-1); classification and critical-asset list (ID.GA-5, ID.AO-4); resilience requirements (ID.AO-5); policy communicated (ID.GV-1) \\ \hline
+Proteger & 1 & 1 & Access procedures and reviews (C2); MFA (C7); physical monitoring (C4); patch process (C8); site resilience (C3, C6); off-site copy with restore tests (X1) & Recurring training (PR.FC-1); change control (PR.PI-3); data protection rules (PR.SD-1); improvement of protection processes (PR.PI-7); tested response and recovery plans (PR.PI-10) \\ \hline
+Detetar & 1 & 1 (close to 2) & Endpoint and malware detection (C1); physical monitoring (C4); automatic vulnerability scans (C8); partner checks (X2, partly) & Central collection and correlation of events (DE.AE-3); impact of events determined (DE.AE-4); detection processes tested (DE.PD-3); staff who triage alerts \\ \hline
+Responder & 1 & 1 & Automatic isolation of an endpoint (C1, partly) & A response plan (RS.PR-1); known roles (RS.CO-1); reporting criteria (RS.CO-2); sharing by plan (RS.CO-3); forensics (RS.AN-3) \\ \hline
+Recuperar & 1 & 1 & Recovery from a tested off-site copy (X1); smaller losses from fire, power cuts and supply stops (C3, C5, C6) & A recovery plan (RC.PR-1, beyond the backup step); communication of recovery activities (RC.CO) \\ \hline
 \end{xltabular}\endgroup
 \textbf{Why no objective rises.} Most of the ten controls are technical purchases that raise single questions; only C2, X1 and X2 bring a routine. Level 2 in every objective also needs documented processes, plans, training and tests, and a purchase does not by itself establish governance, coverage, training or tested operation (brief, Section 4). Detetar comes closest: four of its ten answered questions could move (Q4, Q5, Q7, Q10), but central collection (Q2) and detection tests are missing, and C1 only monitors if staff handle its alerts. Recuperar stays at 1 because X1 can move Q1, but Q2 and Q3 need a communication plan.
 
@@ -350,18 +343,17 @@ With the summary in Section 2.3, this table forms the full register. Values: \te
 
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.852\hsize}X>{\RaggedRight\arraybackslash\hsize=0.985\hsize}X>{\RaggedRight\arraybackslash\hsize=0.891\hsize}X>{\RaggedRight\arraybackslash\hsize=1.081\hsize}X>{\RaggedRight\arraybackslash\hsize=1.522\hsize}X>{\RaggedRight\arraybackslash\hsize=0.669\hsize}X}
-\toprule \textbf{Risk} & \textbf{Affected assets / processes} & \textbf{Event} & \textbf{Vulnerability or condition} & \textbf{Consequences} & \textbf{SLE (€)} \\ \midrule \endfirsthead
-\toprule \textbf{Risk} & \textbf{Affected assets / processes} & \textbf{Event} & \textbf{Vulnerability or condition} & \textbf{Consequences} & \textbf{SLE (€)} \\ \midrule \endhead
-\bottomrule \endlastfoot
-\textbf{D1} Ransomware & WEB01, APP01, ID01/\allowbreak{}FS01, BACK01, staff workstations; whole order-to-print process & Ransomware (direct or via the partner) encrypts local files and connected backups & No MFA; no patch deadlines; partner VPN/\allowbreak{}SMB access; online same-site backups, last restored 18 months ago & 10 days to recover; production stops; clients may have to resubmit lost projects. Non-financial: customer projects lost; reputation with business customers & 17,000 + 10 × 1,487.50 = \textbf{31,875.00} \\
-\textbf{D2} Disclosure via authorisation flaw & Confidential customer projects on APP01 and FS01 & An account copies 10 confidential projects of other customers & Project-level authorisation never tested; manual access reviews; no MFA & Response cost and commercial loss per disclosed project; production continues. Non-financial: confidentiality breach (low tolerance), possibly of personal data & 5,000 + 10 × 3,000 = \textbf{35,000.00} \\
-\textbf{F1} Destructive fire & Whole site: 20 printers, IT equipment, BACK01, stock & Destructive fire & No automatic detection or suppression; backups on the same site; single site & All printers and IT lost; 90 days to reopen. Non-financial: staff safety; all local data lost; customers lost for a long time & 124,000 + 90 × 1,487.50 = \textbf{257,875.00} \\
-\textbf{F2} Printer theft & Printers in the production area & Five printers stolen, replaced after 15 days & Card access and escorted visitors, but no intrusion detection or CCTV & 25\% production deficit for 15 days; no disclosure of customer files & 27,000 + 15 × 0.25 × 1,487.50 = \textbf{32,578.13} \\
-\textbf{O1} Supplier unavailable & Consumables supply; all production & The consumables supplier is unavailable for 45 days & Single supplier; stock covers only 7 days & Production stops for the remaining 38 days. Non-financial (limited): missed commitments to priority customers & 2,000 + 38 × 1,487.50 = \textbf{58,525.00} \\
-\textbf{O2} Power failure 48 h & Printers; servers and network (on UPS) & Power fails at the site for 48 hours & UPS covers servers and network only; no generator & Safe shutdown of IT; 2 days of production lost & 800 + 2 × 1,487.50 = \textbf{3,775.00} \\
-\textbf{D3} Approved-file tampering (new) & Approved print files on FS01; PRINT01 queue; business-customer orders & An approved file is changed (partner misuse or a wrong-folder write), then printed and dispatched & Partner can edit SMB folders; authorisation not tested; no MFA; no lock or hash check of the approved file before printing & A 2-day batch (170 pieces) printed wrong and recalled; material wasted; the reprint takes 2 days. Non-financial: faulty functional parts may reach customers & 1,500 (A-D3.2) + 170 × 10 (A-D3.3) + 2 × 1,487.50 = \textbf{6,175.00} \\
-\textbf{F3} Internet link loss (new) & Internet link; WEB01 portal; payment status to APP01; partner VPN; e-mail & The only Internet link is cut (for example by civil works) for 3 days (A-F3.1) & One Internet connection, no backup link; portal and partner access hosted on site & No new orders, uploads, partner work or payment confirmations; 50\% of production lost for 3 days (A-F3.2) & 600 (A-F3.3) + 3 × 0.5 × 1,487.50 = \textbf{2,831.25} \\
-\textbf{O3} Carrier disruption (new) & Outbound dispatch; carriers; dispatch commitments of 5, 7 and 10–15 days & Carriers stop for 7 days, for example in a road-transport strike (A-O3.1) & Dependence on contracted carriers; no alternative dispatch arrangement & 7 days of output (595 pieces) late, with compensation; courier for priority orders. Non-financial (limited): missed commitments & 1,500 (A-O3.3) + 7 × 85 × 2.50 (A-O3.2) = \textbf{2,987.50} \\
+\hline \textbf{Risk} & \textbf{Affected assets / processes} & \textbf{Event} & \textbf{Vulnerability or condition} & \textbf{Consequences} & \textbf{SLE (€)} \\ \hline \endfirsthead
+\hline \textbf{Risk} & \textbf{Affected assets / processes} & \textbf{Event} & \textbf{Vulnerability or condition} & \textbf{Consequences} & \textbf{SLE (€)} \\ \hline \endhead
+\textbf{D1} Ransomware & WEB01, APP01, ID01/\allowbreak{}FS01, BACK01, staff workstations; whole order-to-print process & Ransomware (direct or via the partner) encrypts local files and connected backups & No MFA; no patch deadlines; partner VPN/\allowbreak{}SMB access; online same-site backups, last restored 18 months ago & 10 days to recover; production stops; clients may have to resubmit lost projects. Non-financial: customer projects lost; reputation with business customers & 17,000 + 10 × 1,487.50 = \textbf{31,875.00} \\ \hline
+\textbf{D2} Disclosure via authorisation flaw & Confidential customer projects on APP01 and FS01 & An account copies 10 confidential projects of other customers & Project-level authorisation never tested; manual access reviews; no MFA & Response cost and commercial loss per disclosed project; production continues. Non-financial: confidentiality breach (low tolerance), possibly of personal data & 5,000 + 10 × 3,000 = \textbf{35,000.00} \\ \hline
+\textbf{F1} Destructive fire & Whole site: 20 printers, IT equipment, BACK01, stock & Destructive fire & No automatic detection or suppression; backups on the same site; single site & All printers and IT lost; 90 days to reopen. Non-financial: staff safety; all local data lost; customers lost for a long time & 124,000 + 90 × 1,487.50 = \textbf{257,875.00} \\ \hline
+\textbf{F2} Printer theft & Printers in the production area & Five printers stolen, replaced after 15 days & Card access and escorted visitors, but no intrusion detection or CCTV & 25\% production deficit for 15 days; no disclosure of customer files & 27,000 + 15 × 0.25 × 1,487.50 = \textbf{32,578.13} \\ \hline
+\textbf{O1} Supplier unavailable & Consumables supply; all production & The consumables supplier is unavailable for 45 days & Single supplier; stock covers only 7 days & Production stops for the remaining 38 days. Non-financial (limited): missed commitments to priority customers & 2,000 + 38 × 1,487.50 = \textbf{58,525.00} \\ \hline
+\textbf{O2} Power failure 48 h & Printers; servers and network (on UPS) & Power fails at the site for 48 hours & UPS covers servers and network only; no generator & Safe shutdown of IT; 2 days of production lost & 800 + 2 × 1,487.50 = \textbf{3,775.00} \\ \hline
+\textbf{D3} Approved-file tampering (new) & Approved print files on FS01; PRINT01 queue; business-customer orders & An approved file is changed (partner misuse or a wrong-folder write), then printed and dispatched & Partner can edit SMB folders; authorisation not tested; no MFA; no lock or hash check of the approved file before printing & A 2-day batch (170 pieces) printed wrong and recalled; material wasted; the reprint takes 2 days. Non-financial: faulty functional parts may reach customers & 1,500 (A-D3.2) + 170 × 10 (A-D3.3) + 2 × 1,487.50 = \textbf{6,175.00} \\ \hline
+\textbf{F3} Internet link loss (new) & Internet link; WEB01 portal; payment status to APP01; partner VPN; e-mail & The only Internet link is cut (for example by civil works) for 3 days (A-F3.1) & One Internet connection, no backup link; portal and partner access hosted on site & No new orders, uploads, partner work or payment confirmations; 50\% of production lost for 3 days (A-F3.2) & 600 (A-F3.3) + 3 × 0.5 × 1,487.50 = \textbf{2,831.25} \\ \hline
+\textbf{O3} Carrier disruption (new) & Outbound dispatch; carriers; dispatch commitments of 5, 7 and 10–15 days & Carriers stop for 7 days, for example in a road-transport strike (A-O3.1) & Dependence on contracted carriers; no alternative dispatch arrangement & 7 days of output (595 pieces) late, with compensation; courier for priority orders. Non-financial (limited): missed commitments & 1,500 (A-O3.3) + 7 × 85 × 2.50 (A-O3.2) = \textbf{2,987.50} \\ \hline
 \end{xltabular}\endgroup
 \clearpage
 \section*{Appendix B. Calculations for recommendations A, B and C}
@@ -372,21 +364,20 @@ The results are in Sections 4.2 to 4.4; the cells and sheets named below are in 
 \addcontentsline{toc}{subsection}{B.1 Formulas and financial inputs}
 \begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.673\hsize}X>{\RaggedRight\arraybackslash\hsize=1.746\hsize}X>{\RaggedRight\arraybackslash\hsize=0.581\hsize}X}
-\toprule \textbf{Item} & \textbf{Formula} & \textbf{Cell} \\ \midrule \endfirsthead
-\toprule \textbf{Item} & \textbf{Formula} & \textbf{Cell} \\ \midrule \endhead
-\bottomrule \endlastfoot
-SLE & direct loss + production days × daily loss + other loss & Baseline!E \\
-ALE & SLE × ARO & Baseline!G \\
-Residual ARO & ARO before × frequency factor & Options!H \\
-ALE reduction & ALE before - ALE after & Options!K \\
-Net cash flow per year & ALE reduction - annual cost & Options!P \\
-Annuity factor & (1 - 1.08\textasciicircum{}−5) / 0.08 = 3.99271 (5 years, 8\%) & Inputs!B30 \\
-NPV (T06, T07) & -initial + net cash flow × annuity factor & Options!Q \\
-ACS (= EAC) (T04) & annual cost + initial / annuity factor & Options!R \\
-CBA (T04, T06) & ALE before - ALE after - ACS (= NPV / annuity factor) & Options!S \\
-ROSI (T07) & (ALE before - ALE after - ACS) / ACS & Options!T \\
-IRR (T07) & rate where NPV = 0: RATE(5, net cash flow, -initial) & Options!U \\
-Levels & brief Section 7 scales, upper bound inclusive & Scales!A2:E7 \\
+\hline \textbf{Item} & \textbf{Formula} & \textbf{Cell} \\ \hline \endfirsthead
+\hline \textbf{Item} & \textbf{Formula} & \textbf{Cell} \\ \hline \endhead
+SLE & direct loss + production days × daily loss + other loss & Baseline!E \\ \hline
+ALE & SLE × ARO & Baseline!G \\ \hline
+Residual ARO & ARO before × frequency factor & Options!H \\ \hline
+ALE reduction & ALE before - ALE after & Options!K \\ \hline
+Net cash flow per year & ALE reduction - annual cost & Options!P \\ \hline
+Annuity factor & (1 - 1.08\textasciicircum{}−5) / 0.08 = 3.99271 (5 years, 8\%) & Inputs!B30 \\ \hline
+NPV (T06, T07) & -initial + net cash flow × annuity factor & Options!Q \\ \hline
+ACS (= EAC) (T04) & annual cost + initial / annuity factor & Options!R \\ \hline
+CBA (T04, T06) & ALE before - ALE after - ACS (= NPV / annuity factor) & Options!S \\ \hline
+ROSI (T07) & (ALE before - ALE after - ACS) / ACS & Options!T \\ \hline
+IRR (T07) & rate where NPV = 0: RATE(5, net cash flow, -initial) & Options!U \\ \hline
+Levels & brief Section 7 scales, upper bound inclusive & Scales!A2:E7 \\ \hline
 \end{xltabular}\endgroup
 Timing (brief Section 7): initial cost at t = 0, yearly flows at the end of years 1 to 5, no inflation, tax or residual value. Sheet CashFlows rechecks the NPVs (difference €0.00).
 
@@ -394,17 +385,16 @@ Timing (brief Section 7): initial cost at t = 0, yearly flows at the end of year
 \addcontentsline{toc}{subsection}{B.2 Intermediate steps for each candidate}
 \begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.444\hsize}X>{\RaggedRight\arraybackslash\hsize=0.995\hsize}X>{\RaggedRight\arraybackslash\hsize=1.087\hsize}X>{\RaggedRight\arraybackslash\hsize=1.474\hsize}X}
-\toprule \textbf{Candidate} & \textbf{Residual ARO (or SLE)} & \textbf{Net cash flow/\allowbreak{}yr (€)} & \textbf{ACS (€)} \\ \midrule \endfirsthead
-\toprule \textbf{Candidate} & \textbf{Residual ARO (or SLE)} & \textbf{Net cash flow/\allowbreak{}yr (€)} & \textbf{ACS (€)} \\ \midrule \endhead
-\bottomrule \endlastfoot
-A: C1 & 0.20 × 0.40 = 0.08 & 3,825 - 6,000 = −2,175.00 & 6,000 + 4,000 / 3.99271 = 7,001.83 \\
-A: C7 & 0.20 × 0.60 = 0.12 & 2,550 - 1,200 = 1,350.00 & 1,200 + 3,000 / 3.99271 = 1,951.37 \\
-A: C8 & 0.20 × 0.80 = 0.16 & 1,275 - 900 = 375.00 & 900 + 2,000 / 3.99271 = 1,400.91 \\
-A: X1 & SLE 17,000 + 4 × 1,487.50 = 22,950 & 1,785 - 1,100 = 685.00 & 1,100 + 1,500 / 3.99271 = 1,475.68 \\
-A: X2 & 0.20 × 0.90 = 0.18 & 637.50 - 500 = 137.50 & 500 + 500 / 3.99271 = 625.23 \\
-B: C3 & 0.005 × 0.40 = 0.002 & 773.63 - 1,200 = −426.38 & 1,200 + 18,000 / 3.99271 = 5,708.22 \\
-C: C2 & 0.25 × 0.68 = 0.17 & 494 - 1,200 = −706.00 & 1,200 + 4,000 / 3.99271 = 2,201.83 \\
-C: C7 & 0.25 × 0.76 = 0.19 & 370.50 - 1,200 = −829.50 & 1,200 + 3,000 / 3.99271 = 1,951.37 \\
+\hline \textbf{Candidate} & \textbf{Residual ARO (or SLE)} & \textbf{Net cash flow/\allowbreak{}yr (€)} & \textbf{ACS (€)} \\ \hline \endfirsthead
+\hline \textbf{Candidate} & \textbf{Residual ARO (or SLE)} & \textbf{Net cash flow/\allowbreak{}yr (€)} & \textbf{ACS (€)} \\ \hline \endhead
+A: C1 & 0.20 × 0.40 = 0.08 & 3,825 - 6,000 = −2,175.00 & 6,000 + 4,000 / 3.99271 = 7,001.83 \\ \hline
+A: C7 & 0.20 × 0.60 = 0.12 & 2,550 - 1,200 = 1,350.00 & 1,200 + 3,000 / 3.99271 = 1,951.37 \\ \hline
+A: C8 & 0.20 × 0.80 = 0.16 & 1,275 - 900 = 375.00 & 900 + 2,000 / 3.99271 = 1,400.91 \\ \hline
+A: X1 & SLE 17,000 + 4 × 1,487.50 = 22,950 & 1,785 - 1,100 = 685.00 & 1,100 + 1,500 / 3.99271 = 1,475.68 \\ \hline
+A: X2 & 0.20 × 0.90 = 0.18 & 637.50 - 500 = 137.50 & 500 + 500 / 3.99271 = 625.23 \\ \hline
+B: C3 & 0.005 × 0.40 = 0.002 & 773.63 - 1,200 = −426.38 & 1,200 + 18,000 / 3.99271 = 5,708.22 \\ \hline
+C: C2 & 0.25 × 0.68 = 0.17 & 494 - 1,200 = −706.00 & 1,200 + 4,000 / 3.99271 = 2,201.83 \\ \hline
+C: C7 & 0.25 × 0.76 = 0.19 & 370.50 - 1,200 = −829.50 & 1,200 + 3,000 / 3.99271 = 1,951.37 \\ \hline
 \end{xltabular}\endgroup
 C8: positive net cash flow (€375), but its €2,000 is not repaid in 5 years (CBA, NPV, ROSI < 0).
 
@@ -430,29 +420,28 @@ We completed the CNCS CiberCheckUp (questionnaire ``Capacidades Mínimas'', 79 q
 \begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.586\hsize}X>{\RaggedRight\arraybackslash\hsize=0.949\hsize}X>{\RaggedRight\arraybackslash\hsize=1.465\hsize}X}
 \caption*{Table C.1. Questions left blank and why}\\
-\toprule \textbf{Question} & \textbf{Topic} & \textbf{Why we left it blank} \\ \midrule \endfirsthead
-\toprule \textbf{Question} & \textbf{Topic} & \textbf{Why we left it blank} \\ \midrule \endhead
-\bottomrule \endlastfoot
-Identificar 7 & Mission and strategy & Not described in the brief \\
-Identificar 11 & Legal requirements & No laws or regulations are named in the brief \\
-Identificar 13 & Sharing threat information & Not described in the brief \\
-Identificar 15 & Risk method & Even option 1 needs a written method; it is ``ad hoc'' \\
-Proteger 7 & Duties of privileged users & Not described for the IT staff \\
-Proteger 11 & Asset removal and transfer & Not described in the brief \\
-Proteger 13 & Data exfiltration & Every option claims protection; none exists (D2) \\
-Proteger 16 & Secure development & Even option 1 claims security rules; none exist \\
-Proteger 17 & Change management & Not described in the brief \\
-Proteger 23 & Vulnerability management & Even option 1 needs a plan; no update deadlines \\
-Proteger 24 & Maintenance records & Not described in the brief \\
-Proteger 25 & Remote maintenance & Not described; the partner VPN is for files only \\
-Proteger 27 & Removable media & Not described in the brief \\
-Proteger 28 & Only needed services & Not described in the brief \\
-Detetar 2 & Central event collection & Even option 1 needs central logs, which do not exist \\
-Detetar 6 & Staff monitoring & Not described in the brief \\
-Detetar 8 & Unauthorised mobile apps & No company mobile devices are described \\
-Responder 4 & Sharing per response plan & There is no response plan \\
-Responder 6 & Voluntary external sharing & Not described in the brief \\
-Responder 10 & Vulnerability reports & No channel for such reports is described \\
+\hline \textbf{Question} & \textbf{Topic} & \textbf{Why we left it blank} \\ \hline \endfirsthead
+\hline \textbf{Question} & \textbf{Topic} & \textbf{Why we left it blank} \\ \hline \endhead
+Identificar 7 & Mission and strategy & Not described in the brief \\ \hline
+Identificar 11 & Legal requirements & No laws or regulations are named in the brief \\ \hline
+Identificar 13 & Sharing threat information & Not described in the brief \\ \hline
+Identificar 15 & Risk method & Even option 1 needs a written method; it is ``ad hoc'' \\ \hline
+Proteger 7 & Duties of privileged users & Not described for the IT staff \\ \hline
+Proteger 11 & Asset removal and transfer & Not described in the brief \\ \hline
+Proteger 13 & Data exfiltration & Every option claims protection; none exists (D2) \\ \hline
+Proteger 16 & Secure development & Even option 1 claims security rules; none exist \\ \hline
+Proteger 17 & Change management & Not described in the brief \\ \hline
+Proteger 23 & Vulnerability management & Even option 1 needs a plan; no update deadlines \\ \hline
+Proteger 24 & Maintenance records & Not described in the brief \\ \hline
+Proteger 25 & Remote maintenance & Not described; the partner VPN is for files only \\ \hline
+Proteger 27 & Removable media & Not described in the brief \\ \hline
+Proteger 28 & Only needed services & Not described in the brief \\ \hline
+Detetar 2 & Central event collection & Even option 1 needs central logs, which do not exist \\ \hline
+Detetar 6 & Staff monitoring & Not described in the brief \\ \hline
+Detetar 8 & Unauthorised mobile apps & No company mobile devices are described \\ \hline
+Responder 4 & Sharing per response plan & There is no response plan \\ \hline
+Responder 6 & Voluntary external sharing & Not described in the brief \\ \hline
+Responder 10 & Vulnerability reports & No channel for such reports is described \\ \hline
 \end{xltabular}\endgroup
 \begin{center}\captionof*{figure}{Figure C.1. Tool result (export of 4 Dec 2026)}
 \includegraphics[width=0.42\linewidth]{../Tiago_Part4/CiberCheckUp_Results_summary.png}\end{center}
@@ -529,18 +518,17 @@ For each control, this list adds to Table 5.1 the topic of each question it can 
 \addcontentsline{toc}{section}{Appendix E. Tools declaration}
 \begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.562\hsize}X>{\RaggedRight\arraybackslash\hsize=0.401\hsize}X>{\RaggedRight\arraybackslash\hsize=1.206\hsize}X>{\RaggedRight\arraybackslash\hsize=1.832\hsize}X}
-\toprule \textbf{Tool} & \textbf{Used by} & \textbf{What for} & \textbf{How the results were checked} \\ \midrule \endfirsthead
-\toprule \textbf{Tool} & \textbf{Used by} & \textbf{What for} & \textbf{How the results were checked} \\ \midrule \endhead
-\bottomrule \endlastfoot
-Microsoft Excel & All & Calculation workbook: inputs, risk register, controls, recommendations (formulas only) & Recalculated in Excel; a Checks sheet compares the key results with expected values and the brief's baseline; every number in the report text compared with the workbook (9 Dec 2026) \\
-Microsoft Word & André Crispim & First draft of the Part 2 text (controls X1 and X2) & Text moved into the report; its numbers compared with the workbook (Controls sheet) \\
-LaTeX (XeLaTeX, MiKTeX) and a Python script & Francisco Dias & Layout of the report PDF from the group's section texts & Page limit and layout checked in the PDF; section texts unchanged by the layout step \\
-CNCS CiberCheckUp (``Capacidades Mínimas'') & Tiago Candeias & Initial capability assessment, answered once from the company's initial practices in the brief & Each answer was checked against the brief. Items with no evidence were left blank, with the reason for each in the CiberCheckUp appendix. The export of 4 Dec 2026 is part of the submission (it shows no version number). \\
-QNRCS v1.0 (CNCS, 2020) & Tiago Candeias & Framework behind the tool: objectives, subcategories and evidence lists, used for the matrix and the projection & Tool questions matched to QNRCS subcategories by their wording. Projected levels credited only where a control gives the evidence the QNRCS lists. \\
-Claude (Anthropic), AI assistant & Francisco Dias & Drafting support for Part 1 (register structure, text drafts in English), building the register workbook, checking sources and calculations, and writing the script that lays out the report & Every number recalculated in Excel; every cited source opened and the quoted text confirmed; report layout checked page by page; all assumptions reviewed and owned by the author \\
-Claude (Anthropic), AI assistant & André Crispim & Drafting support for Part 2 (additional controls X1 and X2 in English) and initial proposal of quantitative estimates & All SLE, ALE, net cash flow, and 5-year NPV (8\%) formulas and figures recalculated and verified against the brief's D1 data and the Excel workbook (Controls sheet); ISO/\allowbreak{}IEC 27002:2022, ISO/\allowbreak{}IEC 27001:2022, and Verizon DBIR 2025 sources confirmed; all assumptions reviewed and owned by the author \\
-Claude (Anthropic), AI assistant & João Azevedo & Drafting support for Part 3 (R4, R6, calculation appendix and text drafts in English) and help with the building of the recommendation sheets & Every number is a formula; NPV recalculated year by year; inputs compared with the Part 1 and Part 2 workbooks; formulas and terms checked against the class slides; all decisions reviewed and owned by the author \\
-Claude (Anthropic), language model, used through Claude Code & Tiago Candeias & Support in Part 4: first proposal of answers from the brief, drafting and editing of the matrix and the R5 text, cross-checks with the brief and the other parts & Every proposed answer was checked against the brief before it was entered in the tool. The tool was filled in by hand. The final choices (rule for blanks, weak items, projected levels) were made and reviewed by the author. Control effects were compared with the catalogue in Section 6 of the brief. \\
+\hline \textbf{Tool} & \textbf{Used by} & \textbf{What for} & \textbf{How the results were checked} \\ \hline \endfirsthead
+\hline \textbf{Tool} & \textbf{Used by} & \textbf{What for} & \textbf{How the results were checked} \\ \hline \endhead
+Microsoft Excel & All & Calculation workbook: inputs, risk register, controls, recommendations (formulas only) & Recalculated in Excel; a Checks sheet compares the key results with expected values and the brief's baseline; every number in the report text compared with the workbook (9 Dec 2026) \\ \hline
+Microsoft Word & André Crispim & First draft of the Part 2 text (controls X1 and X2) & Text moved into the report; its numbers compared with the workbook (Controls sheet) \\ \hline
+LaTeX (XeLaTeX, MiKTeX) and a Python script & Francisco Dias & Layout of the report PDF from the group's section texts & Page limit and layout checked in the PDF; section texts unchanged by the layout step \\ \hline
+CNCS CiberCheckUp (``Capacidades Mínimas'') & Tiago Candeias & Initial capability assessment, answered once from the company's initial practices in the brief & Each answer was checked against the brief. Items with no evidence were left blank, with the reason for each in the CiberCheckUp appendix. The export of 4 Dec 2026 is part of the submission (it shows no version number). \\ \hline
+QNRCS v1.0 (CNCS, 2020) & Tiago Candeias & Framework behind the tool: objectives, subcategories and evidence lists, used for the matrix and the projection & Tool questions matched to QNRCS subcategories by their wording. Projected levels credited only where a control gives the evidence the QNRCS lists. \\ \hline
+Claude (Anthropic), AI assistant & Francisco Dias & Drafting support for Part 1 (register structure, text drafts in English), building the register workbook, checking sources and calculations, and writing the script that lays out the report & Every number recalculated in Excel; every cited source opened and the quoted text confirmed; report layout checked page by page; all assumptions reviewed and owned by the author \\ \hline
+Claude (Anthropic), AI assistant & André Crispim & Drafting support for Part 2 (additional controls X1 and X2 in English) and initial proposal of quantitative estimates & All SLE, ALE, net cash flow, and 5-year NPV (8\%) formulas and figures recalculated and verified against the brief's D1 data and the Excel workbook (Controls sheet); ISO/\allowbreak{}IEC 27002:2022, ISO/\allowbreak{}IEC 27001:2022, and Verizon DBIR 2025 sources confirmed; all assumptions reviewed and owned by the author \\ \hline
+Claude (Anthropic), AI assistant & João Azevedo & Drafting support for Part 3 (R4, R6, calculation appendix and text drafts in English) and help with the building of the recommendation sheets & Every number is a formula; NPV recalculated year by year; inputs compared with the Part 1 and Part 2 workbooks; formulas and terms checked against the class slides; all decisions reviewed and owned by the author \\ \hline
+Claude (Anthropic), language model, used through Claude Code & Tiago Candeias & Support in Part 4: first proposal of answers from the brief, drafting and editing of the matrix and the R5 text, cross-checks with the brief and the other parts & Every proposed answer was checked against the brief before it was entered in the tool. The tool was filled in by hand. The final choices (rule for blanks, weak items, projected levels) were made and reviewed by the author. Control effects were compared with the catalogue in Section 6 of the brief. \\ \hline
 \end{xltabular}\endgroup
 All authors understand and can defend the calculations and decisions in their part.
 
