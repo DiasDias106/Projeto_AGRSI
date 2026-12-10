@@ -1,28 +1,44 @@
-# Appendix D. Full control-to-capability matrix
+# Appendix D. Control-to-capability matrix: specific aspects and mechanism
 
-Long version of Table 5.1 (R5). Q = question number in the CNCS CiberCheckUp, questionnaire "Capacidades Mínimas"; the mapping of questions to QNRCS v1.0 subcategories is in Appendix C.
+For each control, this list adds to Table 5.1 the topic of each question it can move, the specific aspects it can influence and its mechanism.
 
-"Credit only practices and evidence that the controls provide" (brief, Section 4). Each row separates what the control **does by design** from the capability the company must still **show** (people, process, evidence).
-
-| Control | CiberCheckUp objective(s) and questions it can move (Q = question number in the tool) | Specific aspects it can influence | Mechanism (short) | Prerequisites | Evidence that would show the capability | Limitations (what it does not give) |
-|---|---|---|---|---|---|---|
-| **C1** EDR on servers and workstations | Detetar Q4 (anomalous behaviour), Q7 (malicious code); Responder Q11 (containment) | Endpoint detection, continuous monitoring of endpoints, containment of malware | Detects and blocks attacker behaviour after entry, which prevents generalised encryption in 60% of D1 cases | Agents on every server and workstation; someone who reads and acts on alerts; a defined response path | Coverage report (share of devices with an active agent); alert-handling records; a tested containment | Without people who triage alerts, it is a tool, not a monitoring capability. No 24/7 coverage is stated. Does not fix project-level authorisation (D2). Does not create backups or a tested response plan. |
-| **C2** Project authorisation and access reviews | Proteger Q1 (access lifecycle), Q4 (least privilege, periodic review) | Access control by project, separation between customers, periodic access review | Enforces project-level access in the application and file service, tests separation, and reviews permissions | Ownership of each project's access; a list of who needs what; a review schedule | Records of periodic reviews; separation test results; removed permissions | Covers access to project data only. Does not add MFA, does not fix offboarding in other systems, does not classify information. |
-| **C3** Automatic fire detection and suppression | Proteger Q30 (resilience); no Recuperar question moves | Physical protection of the production site and the technical room | Detects and suppresses fire early, so the destructive F1 scenario is 60% less frequent | Installation; maintenance contract; staff who know the alarm procedure | Maintenance and inspection records; test reports | Does not provide off-site backups or a continuity plan. A fire that still spreads keeps its full loss. |
-| **C4** Physical intrusion detection and CCTV | Detetar Q5 (physical monitoring); Proteger Q2 (external persons monitored) | Monitoring of physical access, detection of intrusion | Detects intrusion early, so one printer is stolen instead of five | Alarm monitoring and a response route (who comes, how fast); retention of footage | Alarm logs; response times; footage retention records | Does not lower the frequency of intrusion. Does not by itself create an incident-response capability. |
-| **C5** Alternative consumables supplier and safety stock | Identificar Q18 (supply-chain risk managed, partly); Proteger Q30 | Supply-chain dependency, operational resilience | 30 days of stock and a second supplier stop production halts in O1 | Contract with the second supplier; stock rotation; someone who watches stock levels | Signed supply contract; stock records | Covers consumables only. It is not a supplier **security** assessment, so the supplier gap stays. |
-| **C6** Generator for essential systems and partial production | Proteger Q30 (critical systems resilient), Q12 (availability, partly) | Power resilience, continuity of essential systems | Keeps 50% of production for 24 h during a power cut (O2 loss falls to 1.5 days) | Fuel supply; regular test runs; a list of what the generator feeds | Test-run records; maintenance log | No continuity plan comes with it. It does not cover the single Internet link. |
-| **C7** MFA on remote and privileged access | Proteger Q3 (option 3 names two-factor remote access) | Strong authentication for remote and privileged accounts | Blocks 80% of the stolen-credential paths into D1 (D1 frequency × 0.60) | Enrolment of all remote and admin users; a recovery process for lost factors | Enrolment report; list of exceptions; sign-in logs | Does not cover all accounts (only remote and privileged). Does not fix authorisation errors or access reviews (C2). |
-| **C8** Centralised security patch management | Identificar Q12 (vulnerabilities treated by a process), Q1–Q2 (inventory, partly); Proteger Q23 (vulnerability plan), Q15; Detetar Q10 | Patch process, deadlines by criticality, asset visibility for patching | Blocks 80% of the patchable-vulnerability paths into D1 (D1 frequency × 0.80) | An inventory of the systems to patch; deadlines by criticality; owners | Patch-compliance reports; deadline records | Does not fix custom application logic (e.g. project authorisation). A tool without deadlines and owners is not a vulnerability-management process. |
-| **X1** Off-site, encrypted, immutable backup of ID01 and FS01, with two restore tests a year (ISO/IEC 27002:2022, 8.13) | Proteger Q18 (backups kept and tested), Q21 (partly: restore tests only), Q30; Recuperar Q1 (recovery using backups) | Separated backup copy, tested restore, recovery of data after D1 or F1 | A daily copy outside the domain and the site, which ransomware cannot encrypt; recovery in 4 days instead of 10 (D1 impact only, no change in frequency) | Off-site storage contract; credentials separate from the domain; retention approved by management; an isolated place for restore tests; the IT lead runs the tests | Restore-test reports (two a year); retention policy approved by management; storage contract; backup logs | Without the restore tests it is only storage, and the 10-day recovery stays. Covers ID01 and FS01 data, not a full recovery plan or a communication plan. Does not prevent the attack |
-| **X2** Annual security review of the modelling partner and critical suppliers (ISO/IEC 27002:2022, 5.22) | Identificar Q18 (supply-chain risk managed), Q19 (option 3 names periodic assessment), Q6 (partly); Detetar Q9 (partly); Proteger Q1, Q4 (partner accounts only) | Supplier security assessment, review of the partner's VPN and SMB access | A yearly checklist review finds and closes partner weaknesses before use; assumed to remove 40% of the residual D1 paths (D1 frequency × 0.90) | A written checklist; a formal list of critical suppliers; supplier cooperation; access to the partner's accounts and SMB permissions; management decides on findings | Completed checklists; list of critical suppliers; findings and the actions taken; removed partner permissions | A snapshot once a year, not continuous monitoring. Depends on the supplier's cooperation. Does not replace C2 or C7. No exercise of continuity with suppliers (Identificar Q20) |
-
-## Overlaps, dependencies and conflicts
-- **C7 and C8 overlap on D1** but act on different entry routes (stolen credentials versus patchable flaws). Their effects are distinct, so they do not double-count.
-- **C1 depends on people.** EDR raises detection only if someone handles alerts. Without that, the projected level for detection should stay low.
-- **C2 and C7 complement each other.** C7 checks who you are; C2 checks what you may open.
-- **C3, C4 and C6** improve physical and power resilience, but none of them creates a continuity plan, tested backups or an off-site copy. X1 covers the off-site copy and the restore tests for ID01 and FS01 data.
-- **X1 closes the gap left by C3, C4 and C6** for data: after a fire or ransomware, a clean copy exists off site. It does not create a continuity or communication plan.
-- **X1 and C1 act on D1 at different times.** C1 stops encryption early; X1 shortens recovery when encryption happens. No double counting, because X1 changes impact and C1 changes the share of severe cases.
-- **X2 complements C2 and C7** for the partner: C7 adds MFA to its VPN, C2 limits what it opens, and X2 checks once a year that this is still true. X2 covers only the D1 paths left after C7 and C8, so it does not double-count them.
-- **No control covers** recurring training, a scheduled policy review, formal risk management, or a tested incident-response plan (X2 covers supplier security assessment). These gaps will limit the projected levels for governance and response.
+- **C1 EDR**
+  - *Questions it can move:* Detetar Q4 (anomalous behaviour), Q7 (malicious code); Responder Q11 (containment).
+  - *Specific aspects:* Endpoint detection and monitoring; containment of malware.
+  - *Mechanism:* Detects and blocks attacker behaviour after entry, which prevents generalised encryption in 60% of D1 cases.
+- **C2 Project authorisation and access reviews**
+  - *Questions it can move:* Proteger Q1 (access lifecycle), Q4 (least privilege, periodic review).
+  - *Specific aspects:* Access by project; separation of customers; access review.
+  - *Mechanism:* Enforces access by project in the application and file service, and reviews permissions.
+- **C3 Fire detection and suppression**
+  - *Questions it can move:* Proteger Q30 (resilience); no Recuperar question moves.
+  - *Specific aspects:* Physical protection of the production site and the technical room.
+  - *Mechanism:* Detects and suppresses fire early, so the destructive F1 scenario is 60% less frequent.
+- **C4 Intrusion detection and CCTV**
+  - *Questions it can move:* Detetar Q5 (physical monitoring); Proteger Q2 (physical access).
+  - *Specific aspects:* Monitoring of physical access; detection of intrusion.
+  - *Mechanism:* Detects intrusion early, so one printer is stolen instead of five.
+- **C5 Second supplier and safety stock**
+  - *Questions it can move:* Identificar Q18 (supply-chain risk managed, partly); Proteger Q30 (resilience).
+  - *Specific aspects:* Supply-chain dependency; operational resilience.
+  - *Mechanism:* 30 days of stock and a second supplier keep production running in O1.
+- **C6 Generator**
+  - *Questions it can move:* Proteger Q30 (resilience), Q12 (availability, partly).
+  - *Specific aspects:* Power resilience; continuity of essential systems.
+  - *Mechanism:* Keeps 50% of production for 24 h during a power cut (O2 loss falls to 1.5 days).
+- **C7 MFA (remote and privileged)**
+  - *Questions it can move:* Proteger Q3 (remote access; option 3 names two-factor access).
+  - *Specific aspects:* Strong authentication for remote and privileged accounts.
+  - *Mechanism:* Blocks 80% of the stolen-credential paths into D1 (D1 frequency × 0.60).
+- **C8 Central patch management**
+  - *Questions it can move:* Identificar Q12 (vulnerabilities), Q1–Q2 (inventories, partly); Proteger Q15 (baseline), Q23 (vulnerability plan); Detetar Q10 (scans).
+  - *Specific aspects:* Patch process; deadlines by criticality; asset visibility for patching.
+  - *Mechanism:* Blocks 80% of the patchable-vulnerability paths into D1 (D1 frequency × 0.80).
+- **X1 Off-site immutable backup**
+  - *Questions it can move:* Proteger Q18 (backups), Q21 (plans tested; restore tests only), Q30 (resilience); Recuperar Q1 (recovery plan).
+  - *Specific aspects:* Separate backup copy; tested restore; recovery of data after D1 or F1.
+  - *Mechanism:* Daily copy of ID01 and FS01, off-domain and off-site, that ransomware cannot encrypt; recovery in 4 days, not 10 (impact only).
+- **X2 Annual supplier security review**
+  - *Questions it can move:* Identificar Q18 (supply-chain risk), Q19 (supplier contracts), Q6 (supply chain, partly); Detetar Q9 (provider activity, partly); Proteger Q1, Q4 (partner accounts only).
+  - *Specific aspects:* Supplier security assessment; review of the partner's VPN and SMB access.
+  - *Mechanism:* A yearly checklist review finds and closes partner weaknesses: 40% of the remaining D1 paths (D1 frequency × 0.90).

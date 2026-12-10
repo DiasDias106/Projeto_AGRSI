@@ -1,0 +1,56 @@
+% Appendix B. Calculations (owner: João Azevedo)
+% Included by Report.tex; the shared look is in style.tex.
+
+\section{Appendix B. Calculations for recommendations A, B and C}
+The results are in Sections 4.2 to 4.4; the cells and sheets named below are in \texttt{Calculations.xlsx}.
+
+\subsection{B.1 Formulas and financial inputs}
+Cells in brackets.
+
+\begin{itemize}
+\item \textbf{SLE} = direct loss + production days × daily loss + other loss (Baseline!E)
+\item \textbf{ALE} = SLE × ARO (Baseline!G)
+\item \textbf{Residual ARO} = ARO before × frequency factor (Options!H)
+\item \textbf{ALE reduction} = ALE before - ALE after (Options!K)
+\item \textbf{Net cash flow per year} = ALE reduction - annual cost (Options!P)
+\item \textbf{Annuity factor} = (1 - 1.08\textasciicircum{}−5) / 0.08 = 3.99271 (5 years, 8\%) (Inputs!B30)
+\item \textbf{NPV (T06, T07)} = -initial + net cash flow × annuity factor (Options!Q)
+\item \textbf{ACS (= EAC) (T04)} = annual cost + initial / annuity factor (Options!R)
+\item \textbf{CBA (T04, T06)} = ALE before - ALE after - ACS (= NPV / annuity factor) (Options!S)
+\item \textbf{ROSI (T07)} = (ALE before - ALE after - ACS) / ACS (Options!T)
+\item \textbf{IRR (T07)} = rate where NPV = 0: RATE(5, net cash flow, -initial) (Options!U)
+\item \textbf{Levels} = brief Section 7 scales, upper bound inclusive (Scales!A2:E7)
+\end{itemize}
+
+Timing (brief Section 7): initial cost at t = 0, yearly flows at the end of years 1 to 5, no inflation, tax or residual value. Sheet CashFlows rechecks the NPVs (difference €0.00).
+
+\subsection{B.2 Intermediate steps for each candidate}
+\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.444\hsize}X>{\RaggedRight\arraybackslash\hsize=0.995\hsize}X>{\RaggedRight\arraybackslash\hsize=1.087\hsize}X>{\RaggedRight\arraybackslash\hsize=1.474\hsize}X}
+\hline \textbf{Candidate} & \textbf{Residual ARO (or SLE)} & \textbf{Net cash flow/\allowbreak{}yr (€)} & \textbf{ACS (€)} \\ \hline \endfirsthead
+\hline \textbf{Candidate} & \textbf{Residual ARO (or SLE)} & \textbf{Net cash flow/\allowbreak{}yr (€)} & \textbf{ACS (€)} \\ \hline \endhead
+A: C1 & 0.20 × 0.40 = 0.08 & 3,825 - 6,000 = −2,175.00 & 6,000 + 4,000 / 3.99271 = 7,001.83 \\ \hline
+A: C7 & 0.20 × 0.60 = 0.12 & 2,550 - 1,200 = 1,350.00 & 1,200 + 3,000 / 3.99271 = 1,951.37 \\ \hline
+A: C8 & 0.20 × 0.80 = 0.16 & 1,275 - 900 = 375.00 & 900 + 2,000 / 3.99271 = 1,400.91 \\ \hline
+A: X1 & SLE 17,000 + 4 × 1,487.50 = 22,950 & 1,785 - 1,100 = 685.00 & 1,100 + 1,500 / 3.99271 = 1,475.68 \\ \hline
+A: X2 & 0.20 × 0.90 = 0.18 & 637.50 - 500 = 137.50 & 500 + 500 / 3.99271 = 625.23 \\ \hline
+B: C3 & 0.005 × 0.40 = 0.002 & 773.63 - 1,200 = −426.38 & 1,200 + 18,000 / 3.99271 = 5,708.22 \\ \hline
+C: C2 & 0.25 × 0.68 = 0.17 & 494 - 1,200 = −706.00 & 1,200 + 4,000 / 3.99271 = 2,201.83 \\ \hline
+C: C7 & 0.25 × 0.76 = 0.19 & 370.50 - 1,200 = −829.50 & 1,200 + 3,000 / 3.99271 = 1,951.37 \\ \hline
+\end{xltabular}\endgroup
+C8: positive net cash flow (€375), but its €2,000 is not repaid in 5 years (CBA, NPV, ROSI < 0).
+
+D3 frequency factors (J-08 to J-12): C2 = 1 - 0.40 × 0.80 = \textbf{0.68}; C7 = 1 - 0.30 × 0.80 = \textbf{0.76}.
+
+\textbf{Break-even checks} (sheet BreakEven):
+
+\begin{itemize}
+\item X1, NPV ≥ 0 if recovery ≤ 10 - 1,475.68 / (0.20 × 1,487.50) = \textbf{5.04 days}.
+\item X1, impact stays at level 3 if recovery ≤ (30,000 - 17,000) / 1,487.50 = \textbf{8.74 days}.
+\item C3, F1 ARO for NPV = 0: 5,708.22 / (0.60 × 257,875) = \textbf{0.0369/\allowbreak{}yr}, 7.4 times the supplied 0.005.
+\item C3, extra yearly benefit for NPV = 0: 5,708.22 - 773.63 = \textbf{€4,934.59/\allowbreak{}yr}.
+\item C2 on D3 alone needs D3 ARO = 2,201.83 / (0.32 × 6,175) = \textbf{1.11/\allowbreak{}yr}.
+\end{itemize}
+
+\textbf{Side effects} (not added to the D3 indicators; NPVs in Section 4.4): C2 on D2 (frequency × 0.20), CBA 494 + 4,200 - 2,201.83 = 2,492.17/\allowbreak{}yr, ROSI 113.2\%; C7 on D1 (× 0.60), CBA 969.13/\allowbreak{}yr, ROSI 49.7\%.
+
