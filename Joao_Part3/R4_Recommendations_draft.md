@@ -34,9 +34,7 @@ D1 has the highest ALE of the supplied risks (€6,375/yr; SLE €31,875; ARO 0.
 
 F1 has the highest SLE (€257,875, more than ten times the budget), but a frequency of 0.005 and a score of only 1 × 5 = 5. C3 is the only candidate that changes the modelled F1 loss, so we explain its limits instead of inventing a comparison.
 
-| Control | Effect on F1 | Year-1 cost | ALE after | CBA/yr | NPV 5 yr | ROSI | Residual score |
-|---|---|---|---|---|---|---|---|
-| **C3 Fire detection and suppression** | **ARO × 0.40 → 0.002; SLE unchanged** | **€19,200** | **€515.75** | **-€4,934.59** | **-€19,702.39** | **-86.5%** | **1 × 5 = 5 Moderate** |
+**C3 Fire detection and suppression:** ARO × 0.40 → 0.002 (SLE unchanged); year-1 cost €19,200; ALE after €515.75; CBA −€4,934.59/yr; NPV (5 yr) −€19,702.39; ROSI −86.5%; residual score 1 × 5 = 5, Moderate.
 
 **Choice: C3, as a conditional recommendation.** C3 removes only €773.63/yr of expected loss but costs €18,000 at the start and €1,200/yr; its yearly net cash flow is negative (−€426.38), so the IRR is not defined. We still put it forward for three reasons: (1) F1 threatens staff safety, a material non-financial consequence; (2) the ALE hides the size of one event: a single fire costs €257,875 and stops production for 90 days, which may end a 12-person company, and a risk-averse organisation prefers the option with the lower maximum loss (by expected loss alone, C3 is not justified); (3) it has clear conditions: C3 breaks even if the real F1 frequency is 0.037/yr (7.4 times the supplied value), or if an extra benefit of about €4,935/yr appears, such as an insurance discount or a landlord requirement.
 

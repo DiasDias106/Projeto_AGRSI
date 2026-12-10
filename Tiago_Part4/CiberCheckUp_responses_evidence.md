@@ -2,32 +2,12 @@
 
 Draft for the "CiberCheckUp evidence" appendix (brief Section 4: "Initial responses and actual results, plus the evidence/assumptions used"). Shortened on 10 Dec 2026: only the blank answers are listed here; every answered question is in the tool export.
 
-We completed the CNCS CiberCheckUp (questionnaire "Capacidades Mínimas", 79 questions) once, on 4 Dec 2026, for the company's initial state. The framework is QNRCS version 1.0 (CNCS, English edition, April 2020); the export shows no version number. Result: level 1 in all five objectives (Figure C.1). Every answer is in the export CiberCheckUp_Resultados.pdf (in Portuguese), included in the submission: 55 answers at option 1, 4 at option 2, none at option 3 and 20 blank. Table C.1 gives the reason for each blank (answer rule in Section 5.1).
+We completed the CNCS CiberCheckUp (questionnaire "Capacidades Mínimas", 79 questions) once, on 4 Dec 2026, for the company's initial state. The framework is QNRCS version 1.0 (CNCS, English edition, April 2020); the export shows no version number. Result: level 1 in all five objectives (Figure C.1). Every answer is in the export CiberCheckUp_Resultados.pdf (in Portuguese), included in the submission: 55 answers at option 1, 4 at option 2, none at option 3 and 20 blank. The list below gives the reason for each blank (answer rule in Section 5.1).
 
-**Table C.1. Questions left blank and why**
+**Questions left blank and why**
 
-| Question | Topic | Why we left it blank |
-|---|---|---|
-| Identificar 7 | Mission and strategy | Not described in the brief |
-| Identificar 11 | Legal requirements | No laws or regulations are named in the brief |
-| Identificar 13 | Sharing threat information | Not described in the brief |
-| Identificar 15 | Risk method | Even option 1 needs a written method; it is "ad hoc" |
-| Proteger 7 | Duties of privileged users | Not described for the IT staff |
-| Proteger 11 | Asset removal and transfer | Not described in the brief |
-| Proteger 13 | Data exfiltration | Every option claims protection; none exists (D2) |
-| Proteger 16 | Secure development | Even option 1 claims security rules; none exist |
-| Proteger 17 | Change management | Not described in the brief |
-| Proteger 23 | Vulnerability management | Even option 1 needs a plan; no update deadlines |
-| Proteger 24 | Maintenance records | Not described in the brief |
-| Proteger 25 | Remote maintenance | Not described; the partner VPN is for files only |
-| Proteger 27 | Removable media | Not described in the brief |
-| Proteger 28 | Only needed services | Not described in the brief |
-| Detetar 2 | Central event collection | Even option 1 needs central logs, which do not exist |
-| Detetar 6 | Staff monitoring | Not described in the brief |
-| Detetar 8 | Unauthorised mobile apps | No company mobile devices are described |
-| Responder 4 | Sharing per response plan | There is no response plan |
-| Responder 6 | Voluntary external sharing | Not described in the brief |
-| Responder 10 | Vulnerability reports | No channel for such reports is described |
+- **Not described in the brief** (no evidence either way): Identificar 7 (mission and strategy), 11 (legal requirements: no laws or regulations are named), 13 (sharing threat information); Proteger 7 (duties of privileged users, not described for the IT staff), 11 (asset removal and transfer), 17 (change management), 24 (maintenance records), 25 (remote maintenance: the partner VPN is for files only), 27 (removable media), 28 (only needed services); Detetar 6 (staff monitoring), 8 (unauthorised mobile apps: no company mobile devices are described); Responder 4 (sharing per response plan: there is no response plan), 6 (voluntary external sharing), 10 (vulnerability reports: no channel is described).
+- **Even the lowest option claims too much**: Identificar 15 (risk method: option 1 needs a written method, but risk management is "ad hoc"); Proteger 13 (data exfiltration: every option claims protection; none exists, see D2), 16 (secure development: option 1 claims security rules; none exist), 23 (vulnerability management: option 1 needs a plan; updates have no deadlines); Detetar 2 (central event collection: option 1 needs central logs, which do not exist).
 
 ## Check notes (3 Dec 2026, not printed in the report)
 

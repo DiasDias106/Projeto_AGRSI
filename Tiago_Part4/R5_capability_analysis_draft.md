@@ -38,17 +38,15 @@ Table 5.1 shows what each control can change (Q = question number in the tool). 
 
 ## 5.4 Joint projection and gaps
 
-Table 5.2 assumes that all ten controls are implemented **and operated with their prerequisites**. We projected per question, crediting a question only when a control gives both the practice and the QNRCS evidence for it. Most QNRCS evidence lists start with a written policy or procedure, which most controls do not provide.
+The projection assumes that all ten controls are implemented **and operated with their prerequisites**. We projected per question, crediting a question only when a control gives both the practice and the QNRCS evidence for it. Most QNRCS evidence lists start with a written policy or procedure, which most controls do not provide.
 
-**Table 5.2. Projected level per objective with all ten controls**
+**Projection with all ten controls: every objective stays at level 1 (initial level 1)**
 
-| Objective | Initial | Projected | What the controls add | Still missing for level 2 (QNRCS subcategory) |
-|---|---|---|---|---|
-| Identificar | 1 | 1 | Vulnerabilities handled by a process (C8); supplier risk assessed and reviewed (X2, C5); better inventory for patching (C8, partly) | Risk method and criteria (ID.AR-4, ID.GR-1); classification and critical-asset list (ID.GA-5, ID.AO-4); resilience requirements (ID.AO-5); policy communicated (ID.GV-1) |
-| Proteger | 1 | 1 | Access procedures and reviews (C2); MFA (C7); physical monitoring (C4); patch process (C8); site resilience (C3, C6); off-site copy with restore tests (X1) | Recurring training (PR.FC-1); change control (PR.PI-3); data protection rules (PR.SD-1); improvement of protection processes (PR.PI-7); tested response and recovery plans (PR.PI-10) |
-| Detetar | 1 | 1 (close to 2) | Endpoint and malware detection (C1); physical monitoring (C4); automatic vulnerability scans (C8); partner checks (X2, partly) | Central collection and correlation of events (DE.AE-3); impact of events determined (DE.AE-4); detection processes tested (DE.PD-3); staff who triage alerts |
-| Responder | 1 | 1 | Automatic isolation of an endpoint (C1, partly) | A response plan (RS.PR-1); known roles (RS.CO-1); reporting criteria (RS.CO-2); sharing by plan (RS.CO-3); forensics (RS.AN-3) |
-| Recuperar | 1 | 1 | Recovery from a tested off-site copy (X1); smaller losses from fire, power cuts and supply stops (C3, C5, C6) | A recovery plan (RC.PR-1, beyond the backup step); communication of recovery activities (RC.CO) |
+- **Identificar**: the controls add vulnerabilities handled by a process (C8); supplier risk assessed and reviewed (X2, C5); better inventory for patching (C8, partly). *Still missing for level 2:* Risk method and criteria (ID.AR-4, ID.GR-1); classification and critical-asset list (ID.GA-5, ID.AO-4); resilience requirements (ID.AO-5); policy communicated (ID.GV-1).
+- **Proteger**: the controls add access procedures and reviews (C2); MFA (C7); physical monitoring (C4); patch process (C8); site resilience (C3, C6); off-site copy with restore tests (X1). *Still missing for level 2:* Recurring training (PR.FC-1); change control (PR.PI-3); data protection rules (PR.SD-1); improvement of protection processes (PR.PI-7); tested response and recovery plans (PR.PI-10).
+- **Detetar** (close to 2): the controls add endpoint and malware detection (C1); physical monitoring (C4); automatic vulnerability scans (C8); partner checks (X2, partly). *Still missing for level 2:* Central collection and correlation of events (DE.AE-3); impact of events determined (DE.AE-4); detection processes tested (DE.PD-3); staff who triage alerts.
+- **Responder**: the controls add automatic isolation of an endpoint (C1, partly). *Still missing for level 2:* A response plan (RS.PR-1); known roles (RS.CO-1); reporting criteria (RS.CO-2); sharing by plan (RS.CO-3); forensics (RS.AN-3).
+- **Recuperar**: the controls add recovery from a tested off-site copy (X1); smaller losses from fire, power cuts and supply stops (C3, C5, C6). *Still missing for level 2:* A recovery plan (RC.PR-1, beyond the backup step); communication of recovery activities (RC.CO).
 
 **Why no objective rises.** Most of the ten controls are technical purchases that raise single questions; only C2, X1 and X2 bring a routine. Level 2 in every objective also needs documented processes, plans, training and tests, and a purchase does not by itself establish governance, coverage, training or tested operation (brief, Section 4). Detetar comes closest: four of its ten answered questions could move (Q4, Q5, Q7, Q10), but central collection (Q2) and detection tests are missing, and C1 only monitors if staff handle its alerts. Recuperar stays at 1 because X1 can move Q1, but Q2 and Q3 need a communication plan.
 
