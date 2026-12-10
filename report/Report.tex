@@ -16,12 +16,13 @@
 \captionsetup{font={small,bf,color=fcblue},justification=raggedright,singlelinecheck=false,skip=4pt}
 \captionsetup[longtable]{position=above}
 \usepackage{titlesec}
-\titleformat{\section}{\sffamily\Large\bfseries\color{fcblue}}{}{0pt}{}[{\color{fcblue}\titlerule[0.6pt]}]
-\titleformat{\subsection}{\sffamily\large\bfseries\color{fcblue}}{}{0pt}{}
-\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{fcblue!85!black}}{}{0pt}{}
+\titleformat{\section}{\sffamily\Large\bfseries\color{fcblue}}{}{0pt}{\phantomsection}[{\color{fcblue}\titlerule[0.6pt]}]
+\titleformat{\subsection}{\sffamily\large\bfseries\color{fcblue}}{}{0pt}{\phantomsection}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{fcblue!85!black}}{}{0pt}{\phantomsection}
 \titlespacing*{\section}{0pt}{14pt}{6pt}
 \titlespacing*{\subsection}{0pt}{10pt}{3pt}
 \titlespacing*{\subsubsection}{0pt}{8pt}{2pt}
+\setcounter{secnumdepth}{0}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{4pt plus 1pt}
 \setlength{\emergencystretch}{1.5em}
@@ -69,18 +70,14 @@ Tiago Candeias & n.\textordmasculine{} 67976\\
 {\normalsize Lisbon, 13 December 2026\par}
 \end{titlepage}
 \setcounter{page}{1}
-\section*{1. Introduction and method}
-\addcontentsline{toc}{section}{1. Introduction and method}
-\subsection*{1.1 Introduction}
-\addcontentsline{toc}{subsection}{1.1 Introduction}
+\section{1. Introduction and method}
+\subsection{1.1 Introduction}
 We use group profile \textbf{G06}: 85 pieces per day, €3,000 per disclosed confidential project and a budget of €25,000 per recommendation (initial cost plus first-year cost). Section 2 ranks the risks, Sections 3 and 4 evaluate the additional controls and the three recommendations, and Section 5 assesses the capability the company would show with those controls.
 
-\subsection*{1.2 Method}
-\addcontentsline{toc}{subsection}{1.2 Method}
+\subsection{1.2 Method}
 We follow the risk management process of \textbf{ISO/\allowbreak{}IEC 27005:2022}, with the course materials: context and criteria (clause 6: the brief's scales, acceptance criteria and loss model), risk identification (7.2: nine scenarios, six supplied and three new), semi-quantitative analysis (7.3: SLE in euros and ARO in events per year, placed on the five-level scales), evaluation (7.4: score = likelihood × impact against the acceptance criteria, with non-financial consequences flagged separately) and treatment (clause 8: two additional controls and three independent recommendations, each evaluated with CBA and a 5-year NPV). For the capability analysis we use the \textbf{CNCS CiberCheckUp} and its framework, QNRCS (Section 5).
 
-\subsection*{1.3 Data, assumptions and conventions}
-\addcontentsline{toc}{subsection}{1.3 Data, assumptions and conventions}
+\subsection{1.3 Data, assumptions and conventions}
 \begin{itemize}
 \item \textbf{Data.} Every number is brief data, cited evidence or a labelled group assumption (for example A-D3.4). The six supplied risks use the brief's data unchanged.
 \item \textbf{Loss model.} A lost piece costs €17.50 (€15 contribution margin plus €2.50 average compensation), so a lost day of production costs 85 × €17.50 = €1,487.50. D2 uses the profile loss per disclosed project and has no production loss.
@@ -88,14 +85,11 @@ We follow the risk management process of \textbf{ISO/\allowbreak{}IEC 27005:2022
 \item \textbf{Traceability.} Every number comes from a formula cell in Calculations.xlsx. The Checks sheet confirms the main results.
 \end{itemize}
 
-\section*{2. Risk assessment}
-\addcontentsline{toc}{section}{2. Risk assessment}
-\subsection*{2.1 Method}
-\addcontentsline{toc}{subsection}{2.1 Method}
+\section{2. Risk assessment}
+\subsection{2.1 Method}
 Following ISO/\allowbreak{}IEC 27005:2022 (7.2.1), each risk is an event-based scenario, and for each one we also name the affected assets and the vulnerability, as in the asset-based approach. Each risk owner (7.2.2) is a role with the authority and knowledge to decide the treatment: risks that need budget or escalation belong to the general manager, and the IT lead or a process lead runs the treatment.
 
-\subsection*{2.2 The three new risks}
-\addcontentsline{toc}{subsection}{2.2 The three new risks}
+\subsection{2.2 The three new risks}
 Each new risk targets a different weakness from the case, has a different loss mechanism from the six supplied risks and needs different controls. ISO/\allowbreak{}IEC 27005 (7.2.1) asks for such risks to be identified separately, even when they look related.
 
 \textbf{D3. Unauthorised change to an approved print file (integrity).} D1 is about availability and D2 about confidentiality; D3 is about integrity. The modelling partner's VPN accounts can edit SMB folders, there is no MFA, project-level authorisation was never tested, and nothing locks or checks the approved version before printing. A misused partner account or a write to the wrong folder can change an approved file, and the wrong pieces are printed and sent. Unlike in the supplied risks, the pieces are made and then scrapped, so their material is lost, and the reprint takes two days of capacity. Business customers have priority and a five-day dispatch commitment, so we assume the reprint goes ahead of other work and displaces two days of output. If the spare installed capacity (133.33 − 85 ≈ 48 pieces/\allowbreak{}day) absorbed it instead, the SLE would be about €3,625 (material plus €2.50 compensation per late piece), and the impact level, the score and the choice of D3 for recommendation C would not change. We do not count the margin again, because the order is still sold after the reprint. SLE = €1,500 for investigation, recall and returns (A-D3.2) + 170 × €10 of material (A-D3.3) + 2 × €1,487.50 = \textbf{€6,175}; ARO = \textbf{0.25} (A-D3.4). Evidence for the mechanism: Broken Access Control is the first category of the OWASP Top 10:2021, and the Verizon DBIR 2025 reports third-party involvement in 30\% of breaches.
@@ -106,8 +100,7 @@ Each new risk targets a different weakness from the case, has a different loss m
 
 \textbf{Uncertainty.} The sources show that the mechanisms are real, not how often they happen at IberoPrint3D. ISO/\allowbreak{}IEC 27005 (7.3.3) suggests team assessments and external sources to make likelihood estimates more reliable: each mechanism is backed by an external report, and the whole group reviewed the estimates. With the frequencies varied over a plausible range (D3 and F3 from 0.10 to 0.50, O3 from 0.05 to 0.30; workbook, sheet Uncertainty), the impact stays at level 2 and the score between 4 and 8. No new risk would become High.
 
-\subsection*{2.3 Register summary}
-\addcontentsline{toc}{subsection}{2.3 Register summary}
+\subsection{2.3 Register summary}
 Assets, events, vulnerabilities, consequences and SLE calculations of each risk: Appendix A.
 
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
@@ -126,8 +119,7 @@ Assets, events, vulnerabilities, consequences and SLE calculations of each risk:
 \end{xltabular}\endgroup
 Ranking rule: score first, then ALE as a tiebreaker. D1 and D2 tie at 12; D1 ranks first because its ALE is higher.
 
-\subsection*{2.4 Findings}
-\addcontentsline{toc}{subsection}{2.4 Findings}
+\subsection{2.4 Findings}
 \begin{enumerate}
 \item \textbf{Two High risks need treatment or escalation: D1 and D2.} D1 has the highest ALE (€6,375), so it is the risk for recommendation A. D2 must be escalated whatever its score, because management has low tolerance for confidential-project disclosure.
 \item \textbf{The score hides F1.} F1 has the lowest score (5) but by far the highest SLE (€257,875, more than ten times the budget). It is the risk for recommendation B, and accepting it needs an explicit management decision, not only the score.
@@ -137,10 +129,8 @@ Ranking rule: score first, then ALE as a tiebreaker. D1 and D2 tie at 12; D1 ran
 \item \textbf{D3 is the new risk for recommendation C} (Section 4.4). F3 and O3 stay in the register as Moderate risks with justified acceptance.
 \end{enumerate}
 
-\section*{3. Additional controls X1 and X2}
-\addcontentsline{toc}{section}{3. Additional controls X1 and X2}
-\subsection*{3.1 X1: Off-site backup (ISO/\allowbreak{}IEC 27002:2022, control 8.13)}
-\addcontentsline{toc}{subsection}{3.1 X1: Off-site backup (ISO/\allowbreak{}IEC 27002:2022, control 8.13)}
+\section{3. Additional controls X1 and X2}
+\subsection{3.1 X1: Off-site backup (ISO/\allowbreak{}IEC 27002:2022, control 8.13)}
 \textbf{Why.} Backups are online, on the same site, and were last restored 18 months ago, so ransomware (D1) can encrypt them too. ISO/\allowbreak{}IEC 27002:2022 control 8.13 (Information backup) is ``corrective'' (``Recover'', ``Continuity'') and recommends keeping copies in a protected location, physically separate from the main facilities, testing backups regularly and encrypting them in proportion to the risk. The control text, also in ISO/\allowbreak{}IEC 27001:2022 Annex A, requires that backup copies are ``maintained and regularly tested in accordance with the agreed topic-specific policy on backup'' (ISO/\allowbreak{}IEC 27001:2022, Annex A, control 8.13).
 
 \textbf{Mechanism, scope and responsibility.} A daily backup of the data on ID01 and FS01, kept off-site, encrypted, protected by credentials separate from the domain and subject to two restore tests a year in an isolated environment. We add immutability, a team decision beyond what the standard requires, so that the copy survives if the backup location is compromised. The head of IT runs it; management approves the policy and the retention period. Unlike C1, C7 and C8, X1 does not change the frequency of D1: it acts after the attack, to reduce the operational impact.
@@ -149,26 +139,22 @@ Ranking rule: score first, then ALE as a tiebreaker. D1 and D2 tie at 12; D1 ran
 
 \textbf{Basis of the estimates.} The costs and the 4-day recovery are group assumptions, checked against market prices below. The €250 IT day is above the market internal cost in Portugal (about €130–160; Payscale), so it is cautious: X1 keeps a positive NPV up to about €374 per day. The €600 of storage per year matches public cloud prices (Backblaze B2, about 7–8 TB).
 
-\subsection*{3.2 X2: Annual supplier security review (ISO/\allowbreak{}IEC 27002:2022, control 5.22)}
-\addcontentsline{toc}{subsection}{3.2 X2: Annual supplier security review (ISO/\allowbreak{}IEC 27002:2022, control 5.22)}
+\subsection{3.2 X2: Annual supplier security review (ISO/\allowbreak{}IEC 27002:2022, control 5.22)}
 \textbf{Why.} Suppliers have only confidentiality clauses and no periodic security assessment, while the modelling partner works through individual VPN accounts and edits SMB folders. ISO/\allowbreak{}IEC 27002:2022 control 5.22 (Monitoring, review and change management of supplier services) is preventive and belongs to the operational capability ``Supplier relationships security'': it recommends regularly monitoring, reviewing and evaluating suppliers' security practices and their changes (ISO/\allowbreak{}IEC 27002:2022).
 
 \textbf{Mechanism, scope and responsibility.} An annual checklist review of the modelling partner and the critical suppliers (consumables and payments), which also covers the partner's accounts and SMB permissions. It does not replace technical access controls such as C2 or C7. It needs a written checklist, a formal list of critical suppliers, the supplier's cooperation and access to the SMB accounts and permissions. IT management runs it; management decides on any non-conformities.
 
 \textbf{Effects, costs and limitations.} The brief assigns half of the D1 paths to stolen credentials (C7) and a quarter to patchable flaws (C8), and these shares are distinct. X2 acts only on the remaining quarter, which includes the partner routes, so it does not overlap with C7 or C8. We assume that the review closes the weaknesses behind 40\% of these paths: 0.25 × 0.40 = 0.10, so the D1 frequency is multiplied by 0.90 and the ALE falls by €637.50 per year. The 40\% is not measured but traceable, and the Verizon DBIR 2025 supports the mechanism (third-party involvement in breaches doubled to 30\%); it changes no recommendation, because X2 is not selected in A, B or C. The costs are €500 initial (2 IT days for the checklist) and €500 per year (2 days for the review). We keep X2 because it addresses supply-chain governance, which no catalogue control covers, but it depends on the partner's cooperation and is a yearly snapshot, not continuous monitoring.
 
-\section*{4. Recommendations A, B and C}
-\addcontentsline{toc}{section}{4. Recommendations A, B and C}
-\subsection*{4.1 Method and decision rule}
-\addcontentsline{toc}{subsection}{4.1 Method and decision rule}
+\section{4. Recommendations A, B and C}
+\subsection{4.1 Method and decision rule}
 Each recommendation is a separate option with the full G06 budget of €25,000: the three are alternatives, not a package. Following ISO/\allowbreak{}IEC 27005:2022, we choose a treatment option (modify, share, avoid or retain), select a control on feasibility and cost-benefit, and check the residual risk against the acceptance criteria.
 
 We use a few indicators from the brief's formula table (formulas and cells in Appendix B): ALE reduction; \textbf{ACS}, the annualised cost of the safeguard (annual cost + initial cost / 3.9927); \textbf{CBA} per year = ALE before − ALE after − ACS; \textbf{NPV} over 5 years at 8\%; \textbf{ROSI} = CBA / ACS; and \textbf{IRR}, compared with the 8\% hurdle rate and defined only when the yearly net cash flow (ALE reduction − annual cost) is positive. With our ACS, CBA, NPV and ROSI always have the same sign.
 
 \textbf{Decision rule} (the same for A, B and C): (1) initial plus first annual cost within €25,000 (all candidates pass); (2) prefer a control that takes the risk out of the High band or lowers its score, because a High risk ``requires further treatment or escalation''; (3) then NPV, with ROSI as a check; (4) then certainty: an effect supplied by the brief is more certain than a group assumption; (5) side effects and feasibility decide what is left.
 
-\subsection*{4.2 Recommendation A: D1 ransomware (highest initial ALE)}
-\addcontentsline{toc}{subsection}{4.2 Recommendation A: D1 ransomware (highest initial ALE)}
+\subsection{4.2 Recommendation A: D1 ransomware (highest initial ALE)}
 D1 has the highest ALE of the supplied risks (€6,375/\allowbreak{}yr; SLE €31,875; ARO 0.20; score 3 × 4 = 12, High). C1, C7, C8 and X2 reduce its likelihood; X1 reduces its impact.
 
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
@@ -191,8 +177,7 @@ X2 Supplier review & ARO × 0.90 → 0.18 & €1,000 & €5,737.50 & €12.27 & 
 
 \textbf{CVSS note.} The portal flaw (CVSS v3.1 9.8, \texttt{AV:N/\allowbreak{}AC:L/\allowbreak{}PR:N/\allowbreak{}UI:N/\allowbreak{}S:U/\allowbreak{}C:H/\allowbreak{}I:H/\allowbreak{}A:H}) measures \textbf{technical severity} (exploitable over the network, with low complexity, no privileges or user action, and high impact on confidentiality, integrity and availability), not \textbf{exposure} (WEB01 is in the DMZ, with segmentation limiting its flows to APP01) or \textbf{business loss} (the D1 SLE). ``Critical'' in CVSS is not ``Critical'' in our matrix: D1 is High. The flaw belongs to the patchable share of D1 (C8); X1 does not close it, so it should be fixed as normal operation.
 
-\subsection*{4.3 Recommendation B: F1 destructive fire (highest initial SLE)}
-\addcontentsline{toc}{subsection}{4.3 Recommendation B: F1 destructive fire (highest initial SLE)}
+\subsection{4.3 Recommendation B: F1 destructive fire (highest initial SLE)}
 F1 has the highest SLE (€257,875, more than ten times the budget), but a frequency of 0.005 and a score of only 1 × 5 = 5. C3 is the only candidate that changes the modelled F1 loss, so we explain its limits instead of inventing a comparison.
 
 \textbf{C3 Fire detection and suppression:} ARO × 0.40 → 0.002 (SLE unchanged); year-1 cost €19,200; ALE after €515.75; CBA −€4,934.59/\allowbreak{}yr; NPV (5 yr) −€19,702.39; ROSI −86.5\%; residual score 1 × 5 = 5, Moderate.
@@ -201,8 +186,7 @@ F1 has the highest SLE (€257,875, more than ten times the budget), but a frequ
 
 \textbf{Residual risk and acceptance.} Frequency 0.002, loss €257,875 (a fire that still spreads keeps its full loss), ALE €515.75/\allowbreak{}yr, score 1 × 5 = 5, Moderate; the score does not change because the likelihood was already at level 1. Because of the size of the loss, the general manager must decide explicitly, not by the score alone. \textbf{Alternatives and feasibility.} No other candidate changes the modelled F1 loss: X1 helps reopening, but not the 90 days needed to replace the printers. Insurance (risk sharing) is the usual option for such risks, but it is not a candidate and we have no premium data, so we only record it. C3 uses 77\% of the budget, the landlord must approve the works, and yearly maintenance is in the €1,200.
 
-\subsection*{4.4 Recommendation C: D3 approved-file tampering}
-\addcontentsline{toc}{subsection}{4.4 Recommendation C: D3 approved-file tampering}
+\subsection{4.4 Recommendation C: D3 approved-file tampering}
 \textbf{Why D3.} The three new risks tie at score 6. D3 has the highest ALE (€1,543.75 against €566.25 for F3 and €448.13 for O3), it is the only one with a material non-financial consequence (wrong functional parts can reach business customers), and it is the only one where candidate controls apply. No candidate addresses a second Internet link (F3) or an alternative carrier (O3), so F3 and O3 stay with justified acceptance.
 
 \textbf{Applicability.} Instead of copying percentages, we split D3 into three paths (group assumptions J-08 to J-10): stolen partner credentials (30\%), writes outside the assigned project (40\%) and changes inside the assigned project after approval (30\%). C2 enforces project-level access, so its 80\% effect applies only to the second path (J-11). C7 adds MFA to remote access, including the partner VPN, so its 80\% applies only to the first path (J-12). C1, C8 and X1 do not stop a wrong file from being printed, and the effect of X2 on D3 cannot be estimated, so we do not quantify it.
@@ -218,8 +202,7 @@ C7 MFA & ARO × 0.76 → 0.19 & €4,200 & €1,173.25 & −€1,580.87 & −€
 
 \textbf{Residual risk and acceptance.} Frequency 0.17, loss €6,175, ALE €1,049.75/\allowbreak{}yr, score 3 × 2 = 6, Moderate: justified acceptance by the risk owners (IT lead and preparation/\allowbreak{}quality lead), with the general manager informed because of the non-financial flag. \textbf{Untreated concern:} changes inside the assigned project after approval (30\%) stay open; they need a lock or integrity check of the approved version, which no candidate provides. \textbf{Feasibility:} C2 needs changes to WEB01/\allowbreak{}APP01 and to the SMB permissions on FS01, separation tests, a review owner scheduled within the two-person IT team, and the partner's acceptance of narrower access.
 
-\subsection*{4.5 Summary and ties}
-\addcontentsline{toc}{subsection}{4.5 Summary and ties}
+\subsection{4.5 Summary and ties}
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.385\hsize}X>{\RaggedRight\arraybackslash\hsize=0.482\hsize}X>{\RaggedRight\arraybackslash\hsize=0.774\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.774\hsize}X>{\RaggedRight\arraybackslash\hsize=1.449\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.163\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.677\hsize}X>{\RaggedRight\arraybackslash\hsize=1.196\hsize}X>{\RaggedRight\arraybackslash\hsize=2.100\hsize}X}
 \hline \textbf{Rec} & \textbf{Risk} & \textbf{Control} & \textbf{Year-1 cost} & \textbf{ALE before → after} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Score before → after} & \textbf{Decision} \\ \hline \endfirsthead
@@ -230,20 +213,16 @@ C & D3 & C2 & €5,200 & €1,543.75 → €1,049.75 & −€6,818.85 & −77.6\
 \end{xltabular}\endgroup
 A and B share no risk or control; C7 appears in A and C, but on different risks, so the calculations differ. The three ties (sections 4.2 and 4.4) are broken by NPV, by ALE and the non-financial flag, and by D3 risk reduction and the root cause shared with D2.
 
-\section*{5. Capability analysis}
-\addcontentsline{toc}{section}{5. Capability analysis}
-\subsection*{5.1 Purpose and method}
-\addcontentsline{toc}{subsection}{5.1 Purpose and method}
+\section{5. Capability analysis}
+\subsection{5.1 Purpose and method}
 A control can lower a risk without giving the company a capability, which needs people, a process and evidence that it works. We completed the CNCS CiberCheckUp once, for the initial company context, on 4 Dec 2026 (questionnaire ``Capacidades Mínimas'', 79 questions in five objectives: Identificar, Proteger, Detetar, Responder and Recuperar, i.e. Identify, Protect, Detect, Respond and Recover). The export shows no version number, so we record the date and the framework (QNRCS version 1.0). The QNRCS has no named maturity levels, so we use the tool's three options per question (levels 1 to 3) as the level criteria, and the QNRCS evidence lists to decide what a control can prove.
 
 We answered only from the brief's initial practices: the option the brief states or, when the facts are partial, the lowest option they allow. We left 20 questions blank because the brief gives no evidence for them or even option 1 claims too much (Appendix C). The tool reads a blank as ``not applicable''; for us it means ``no evidence'', so we credited no capability we could not show.
 
-\subsection*{5.2 Initial result and main weaknesses}
-\addcontentsline{toc}{subsection}{5.2 Initial result and main weaknesses}
+\subsection{5.2 Initial result and main weaknesses}
 The tool placed the company at \textbf{level 1 in all five objectives}. Only four of the 59 answered questions reached option 2 (supplier contracts, remote access, network zones and detection roles), and none reached option 3. The main weaknesses are: (1) \textbf{informal governance}: ad hoc risk management, a policy with no scheduled review, and inventories without owners, criticality and dependencies; (2) \textbf{weak access and patching}: no MFA, access reviews on manual request, and no update deadlines by criticality; (3) \textbf{basic detection}: alerts, but no central monitoring; (4) \textbf{untested response and recovery}: an untested procedure, online same-site backups last restored 18 months ago, and no continuity plan. The 20 blanks could hide gaps or strengths, but with 55 of the 59 answers at option 1, another choice is unlikely to change a level.
 
-\subsection*{5.3 Control-to-capability matrix}
-\addcontentsline{toc}{subsection}{5.3 Control-to-capability matrix}
+\subsection{5.3 Control-to-capability matrix}
 Table 5.1 shows what each control can change (Q = question number in the tool). Appendix D adds the mechanism and the specific aspects of each control.
 
 \begingroup\small\setlength{\tabcolsep}{4pt}
@@ -264,8 +243,7 @@ X2 Annual supplier security review & Identificar Q18, Q19, Q6 (partly); Detetar 
 \end{xltabular}\endgroup
 \textbf{Overlaps, dependencies and conflicts.} C7, C8 and X2 act on separate D1 entry routes (stolen credentials, patchable flaws, partner routes), and C1 and X1 act later (C1 stops encryption, X1 shortens recovery), so none double counts. C7 checks who the user is, C2 what the user may open, and X2 yearly that partner access still fits. C3, C4 and C6 protect the site and power but not the data; X1 fills this gap and gives two of the three QNRCS evidence items for PR.PI-4, but a backup policy document is still needed. C1, X1 and X2 depend on staff to triage alerts, run restore tests and follow up findings: without them, each is a purchase, not a capability. We found no conflict between the ten controls.
 
-\subsection*{5.4 Joint projection and gaps}
-\addcontentsline{toc}{subsection}{5.4 Joint projection and gaps}
+\subsection{5.4 Joint projection and gaps}
 The projection assumes that all ten controls are implemented \textbf{and operated with their prerequisites}. We projected per question, crediting a question only when a control gives both the practice and the QNRCS evidence for it. Most QNRCS evidence lists start with a written policy or procedure, which most controls do not provide.
 
 \textbf{Projection with all ten controls: every objective stays at level 1 (initial level 1)}
@@ -282,8 +260,7 @@ The projection assumes that all ten controls are implemented \textbf{and operate
 
 \textbf{Limits.} Neither the tool nor the QNRCS says how answers become a level; we assumed that a level needs most questions at that option. The projection assumes the controls are operated well and is our reading, not a second run of the tool.
 
-\section*{6. Conclusion}
-\addcontentsline{toc}{section}{6. Conclusion}
+\section{6. Conclusion}
 IberoPrint3D faces two High risks, ransomware (D1) and disclosure of confidential projects (D2), which share weaknesses with the new risk D3: no MFA, untested project-level authorisation and partner write access to SMB folders. Fire (F1) has a low score but a loss of €257,875 per event, more than ten times the budget. The CiberCheckUp places the company at level 1 in all five QNRCS objectives.
 
 We compared the three recommendations as alternatives, each with the full €25,000 budget:
@@ -300,10 +277,8 @@ The financial indicators alone would favour C7 (MFA) for D1, with the best NPV (
 
 \label{endofmain}
 \clearpage
-\section*{References}
-\addcontentsline{toc}{section}{References}
-\subsection*{Standards and frameworks}
-\addcontentsline{toc}{subsection}{Standards and frameworks}
+\section{References}
+\subsection{Standards and frameworks}
 \begin{itemize}
 \item CNCS (Centro Nacional de Cibersegurança). 2020. \emph{National Cybersecurity Framework (QNRCS)}, version 1.0, English edition, April 2020. Lisbon: CNCS. (Portuguese original: \emph{Quadro Nacional de Referência para a Cibersegurança}.)
 \item CNCS. \emph{CiberCheckUp}, questionnaire ``Capacidades Mínimas''. \url{https://cibercheckup.cncs.gov.pt/} (completed and exported on 4 Dec 2026; the export shows no version number).
@@ -314,8 +289,7 @@ The financial indicators alone would favour C7 (MFA) for D1, with the best NPV (
 \item OWASP Foundation. 2021. \emph{OWASP Top 10:2021 – A01 Broken Access Control}. \url{https://owasp.org/Top10/A01_2021-Broken_Access_Control/} (accessed 2 Dec 2026)
 \end{itemize}
 
-\subsection*{Reports and articles}
-\addcontentsline{toc}{subsection}{Reports and articles}
+\subsection{Reports and articles}
 \begin{itemize}
 \item Backblaze. \emph{B2 Cloud Storage Pricing}. \url{https://www.backblaze.com/cloud-storage/pricing} (accessed 8 Dec 2026)
 \item ENISA. 2025. \emph{Telecom Security Incidents 2024}, July 2025, p. 5. \url{https://www.enisa.europa.eu/publications/telecom-security-incidents-2024} (accessed 2 Dec 2026)
@@ -324,16 +298,14 @@ The financial indicators alone would favour C7 (MFA) for D1, with the best NPV (
 \item Verizon. 2025. \emph{2025 Data Breach Investigations Report}, press release, 23 Apr 2025. \url{https://www.verizon.com/about/news/2025-data-breach-investigations-report} (accessed 2 Dec 2026)
 \end{itemize}
 
-\subsection*{Course materials}
-\addcontentsline{toc}{subsection}{Course materials}
+\subsection{Course materials}
 \begin{itemize}
 \item AGRSI 2026–2027. \emph{IberoPrint3D assignment brief} (group profile G06), FCUL.
 \item AGRSI 2026–2027. Course slides and formula reference table (tables T04, T06 and T07: ACS, CBA, NPV, ROSI, IRR), FCUL.
 \end{itemize}
 
 \clearpage\appendixpart
-\section*{Appendix A. Risk register details (profile G06)}
-\addcontentsline{toc}{section}{Appendix A. Risk register details (profile G06)}
+\section{Appendix A. Risk register details (profile G06)}
 With the summary in Section 2.3, this table forms the full register. Values: \texttt{Calculations.xlsx}, sheet \emph{Register} (lost production day: €1,487.50); A-xx assumptions: sheet \emph{New-risk assumptions}.
 
 \begingroup\footnotesize\setlength{\tabcolsep}{4pt}
@@ -351,12 +323,10 @@ With the summary in Section 2.3, this table forms the full register. Values: \te
 \textbf{O3} Carrier disruption (new) & Outbound dispatch; carriers; dispatch commitments of 5, 7 and 10–15 days & Carriers stop for 7 days, for example in a road-transport strike (A-O3.1) & Dependence on contracted carriers; no alternative dispatch arrangement & 7 days of output (595 pieces) late, with compensation; courier for priority orders. Non-financial (limited): missed commitments & 1,500 (A-O3.3) + 7 × 85 × 2.50 (A-O3.2) = \textbf{2,987.50} \\ \hline
 \end{xltabular}\endgroup
 \clearpage
-\section*{Appendix B. Calculations for recommendations A, B and C}
-\addcontentsline{toc}{section}{Appendix B. Calculations for recommendations A, B and C}
+\section{Appendix B. Calculations for recommendations A, B and C}
 The results are in Sections 4.2 to 4.4; the cells and sheets named below are in \texttt{Calculations.xlsx}.
 
-\subsection*{B.1 Formulas and financial inputs}
-\addcontentsline{toc}{subsection}{B.1 Formulas and financial inputs}
+\subsection{B.1 Formulas and financial inputs}
 Cells in brackets.
 
 \begin{itemize}
@@ -376,8 +346,7 @@ Cells in brackets.
 
 Timing (brief Section 7): initial cost at t = 0, yearly flows at the end of years 1 to 5, no inflation, tax or residual value. Sheet CashFlows rechecks the NPVs (difference €0.00).
 
-\subsection*{B.2 Intermediate steps for each candidate}
-\addcontentsline{toc}{subsection}{B.2 Intermediate steps for each candidate}
+\subsection{B.2 Intermediate steps for each candidate}
 \begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.444\hsize}X>{\RaggedRight\arraybackslash\hsize=0.995\hsize}X>{\RaggedRight\arraybackslash\hsize=1.087\hsize}X>{\RaggedRight\arraybackslash\hsize=1.474\hsize}X}
 \hline \textbf{Candidate} & \textbf{Residual ARO (or SLE)} & \textbf{Net cash flow/\allowbreak{}yr (€)} & \textbf{ACS (€)} \\ \hline \endfirsthead
@@ -408,8 +377,7 @@ D3 frequency factors (J-08 to J-12): C2 = 1 - 0.40 × 0.80 = \textbf{0.68}; C7 =
 \textbf{Side effects} (not added to the D3 indicators; NPVs in Section 4.4): C2 on D2 (frequency × 0.20), CBA 494 + 4,200 - 2,201.83 = 2,492.17/\allowbreak{}yr, ROSI 113.2\%; C7 on D1 (× 0.60), CBA 969.13/\allowbreak{}yr, ROSI 49.7\%.
 
 \clearpage
-\section*{Appendix C. Initial CiberCheckUp: result and blank answers}
-\addcontentsline{toc}{section}{Appendix C. Initial CiberCheckUp: result and blank answers}
+\section{Appendix C. Initial CiberCheckUp: result and blank answers}
 We completed the CNCS CiberCheckUp (questionnaire ``Capacidades Mínimas'', 79 questions) once, on 4 Dec 2026, for the company's initial state. The framework is QNRCS version 1.0 (CNCS, English edition, April 2020); the export shows no version number. Result: level 1 in all five objectives (Figure C.1). Every answer is in the export CiberCheckUp\_Resultados.pdf (in Portuguese), included in the submission: 55 answers at option 1, 4 at option 2, none at option 3 and 20 blank. The list below gives the reason for each blank (answer rule in Section 5.1).
 
 \textbf{Questions left blank and why}
@@ -422,8 +390,7 @@ We completed the CNCS CiberCheckUp (questionnaire ``Capacidades Mínimas'', 79 q
 \begin{center}\captionof*{figure}{Figure C.1. Tool result (export of 4 Dec 2026)}
 \includegraphics[width=0.42\linewidth]{../Tiago_Part4/CiberCheckUp_Results_summary.png}\end{center}
 \clearpage
-\section*{Appendix D. Control-to-capability matrix: specific aspects and mechanism}
-\addcontentsline{toc}{section}{Appendix D. Control-to-capability matrix: specific aspects and mechanism}
+\section{Appendix D. Control-to-capability matrix: specific aspects and mechanism}
 For each control, this list adds to Table 5.1 the topic of each question it can move, the specific aspects it can influence and its mechanism.
 
 \begin{itemize}
@@ -490,8 +457,7 @@ For each control, this list adds to Table 5.1 the topic of each question it can 
 \end{itemize}
 
 \clearpage
-\section*{Appendix E. Tools declaration}
-\addcontentsline{toc}{section}{Appendix E. Tools declaration}
+\section{Appendix E. Tools declaration}
 \begin{itemize}
 \item \textbf{Microsoft Excel} (All): Calculation workbook: inputs, risk register, controls, recommendations (formulas only). \emph{Checked:} Recalculated in Excel; a Checks sheet compares the key results with expected values and the brief's baseline; every number in the report text compared with the workbook (9 Dec 2026).
 \item \textbf{Microsoft Word} (André Crispim): First draft of the Part 2 text (controls X1 and X2). \emph{Checked:} Text moved into the report; its numbers compared with the workbook (Controls sheet).
