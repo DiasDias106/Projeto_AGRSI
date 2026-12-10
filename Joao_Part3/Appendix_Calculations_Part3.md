@@ -11,13 +11,13 @@ The results are in Sections 4.2 to 4.4; the cells and sheets named below are in 
 | Residual ARO | ARO before × frequency factor | Options!H |
 | ALE reduction | ALE before - ALE after | Options!K |
 | Net cash flow per year | ALE reduction - annual cost | Options!P |
-| Annuity factor | (1 - 1.08^-5) / 0.08 = 3.99271 (5 years, 8%) | Inputs!B10 |
+| Annuity factor | (1 - 1.08^-5) / 0.08 = 3.99271 (5 years, 8%) | Inputs!B30 |
 | NPV (T06, T07) | -initial + net cash flow × annuity factor | Options!Q |
 | ACS (= EAC) (T04) | annual cost + initial / annuity factor | Options!R |
 | CBA (T04, T06) | ALE before - ALE after - ACS (= NPV / annuity factor) | Options!S |
 | ROSI (T07) | (ALE before - ALE after - ACS) / ACS | Options!T |
 | IRR (T07) | rate where NPV = 0: RATE(5, net cash flow, -initial) | Options!U |
-| Levels | brief Section 7 scales, upper bound inclusive | Inputs!A14:C18 |
+| Levels | brief Section 7 scales, upper bound inclusive | Scales!A2:E7 |
 
 Timing (brief Section 7): initial cost at t = 0, yearly flows at the end of years 1 to 5, no inflation, tax or residual value. Sheet CashFlows rechecks the NPVs (difference €0.00).
 
