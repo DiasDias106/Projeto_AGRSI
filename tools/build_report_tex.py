@@ -208,10 +208,11 @@ render(read("Joao_Part3/Appendix_Calculations_Part3.md"))
 emit(r"\clearpage")
 render(read("Tiago_Part4/CiberCheckUp_responses_evidence.md"), skip_sections=("Check notes",),
        skip_line=lambda l: l.startswith('Draft for the "CiberCheckUp evidence" appendix'))
-if os.path.exists(os.path.join(ROOT, "Tiago_Part4", "CiberCheckUp_Results.png")):
-    heading("Tool result (export of 4 Dec 2026)", 2)
-    emit(r"\begin{center}\includegraphics[width=0.95\linewidth]{../Tiago_Part4/CiberCheckUp_Results.png}\end{center}")
-emit(r"\clearpage\begin{landscape}")  # the full matrix has six wide columns
+if os.path.exists(os.path.join(ROOT, "Tiago_Part4", "CiberCheckUp_Results_summary.png")):
+    # result panel of the export only (the answered questions are in the export file itself)
+    emit(r"\begin{center}\captionof*{figure}{Figure C.1. Tool result (export of 4 Dec 2026)}")
+    emit(r"\includegraphics[width=0.42\linewidth]{../Tiago_Part4/CiberCheckUp_Results_summary.png}\end{center}")
+emit(r"\clearpage\begin{landscape}")  # the matrix is too wide for a portrait page
 TABLE_WIDTH_CM = 24.7
 render(read("Tiago_Part4/Appendix_D_Capability_Matrix.md"))
 TABLE_WIDTH_CM = 16.0

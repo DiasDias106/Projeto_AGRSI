@@ -1,7 +1,7 @@
 # R5. Capability analysis (draft v4, Tiago, 5 Dec 2026)
 
 Target: about 2.25 pages in the report. Detailed tables go to the CiberCheckUp appendix. British spelling, as in the brief and R2.
-Framework: QNRCS version 1.0 (CNCS; English edition April 2020), files `QNRCS.pdf` and `QNRCS-eng.pdf` in this folder. Appendices: A = risk register (R2), B = calculations (R4), C = CiberCheckUp responses and evidence, D = full control-to-capability matrix. X1 and X2 come from `Controls(0.1)_en.md` (André); his cost assumptions were confirmed on 8 Dec and do not change this section.
+Framework: QNRCS version 1.0 (CNCS; English edition April 2020), files `QNRCS.pdf` and `QNRCS-eng.pdf` in this folder. Appendices: A = risk register (R2), B = calculations (R4), C = CiberCheckUp result and blank answers, D = full control-to-capability matrix. X1 and X2 come from `Controls(0.1)_en.md` (André); his cost assumptions were confirmed on 8 Dec and do not change this section.
 
 ---
 
@@ -9,7 +9,7 @@ Framework: QNRCS version 1.0 (CNCS; English edition April 2020), files `QNRCS.pd
 
 A control can lower a risk without giving the company a capability, which needs people, a process and evidence that it works. We completed the CNCS CiberCheckUp once, for the initial company context, on 4 Dec 2026 (questionnaire "Capacidades Mínimas", 79 questions in five objectives: Identificar, Proteger, Detetar, Responder and Recuperar, i.e. Identify, Protect, Detect, Respond and Recover). The export shows no version number, so we record the date and the framework (QNRCS version 1.0). The QNRCS has no named maturity levels, so we use the tool's three options per question (levels 1 to 3) as the level criteria, and the QNRCS evidence lists to decide what a control can prove.
 
-We answered only from the brief's initial practices: the option the brief states (S), the lowest option the facts allow when they are partial (I, 21 answers), and blank when the brief says nothing or no option fits (B, 20 answers). The tool reads a blank as "not applicable"; for us it means "no evidence", so we credited no capability we could not show. The answers, the export and the evidence are in Appendix C.
+We answered only from the brief's initial practices: the option the brief states or, when the facts are partial, the lowest option they allow. We left 20 questions blank because the brief gives no evidence for them or even option 1 claims too much (Appendix C). The tool reads a blank as "not applicable"; for us it means "no evidence", so we credited no capability we could not show.
 
 ## 5.2 Initial result and main weaknesses
 
@@ -52,4 +52,4 @@ Table 5.2 assumes that all ten controls are implemented **and operated with thei
 
 **Why no objective rises.** Most of the ten controls are technical purchases that raise single questions; only C2, X1 and X2 bring a routine. Level 2 in every objective also needs documented processes, plans, training and tests, and a purchase does not by itself establish governance, coverage, training or tested operation (brief, Section 4). Detetar comes closest: four of its ten answered questions could move (Q4, Q5, Q7, Q10), but central collection (Q2) and detection tests are missing, and C1 only monitors if staff handle its alerts. Recuperar stays at 1 because X1 can move Q1, but Q2 and Q3 need a communication plan.
 
-**Limits.** Neither the tool nor the QNRCS says how answers become a level; we assumed that a level needs most questions at that option. The projection assumes the controls are operated well and is our reading, not a second run of the tool. The next step is not more technology but the practices the controls assume: a reviewed policy, a simple risk method, recurring training and a tested response plan.
+**Limits.** Neither the tool nor the QNRCS says how answers become a level; we assumed that a level needs most questions at that option. The projection assumes the controls are operated well and is our reading, not a second run of the tool.
