@@ -1,0 +1,2 @@
+- [Work name](user-work-name.md) — use "Tiago Freitas", not "Tiago Candeias", in work documents
+- [Report writing style](report-writing-style.md) — no "Checked:" notes, trivia, "in English" remarks or overstated AI role
