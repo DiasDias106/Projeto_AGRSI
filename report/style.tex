@@ -42,6 +42,10 @@
   pdfauthor={André Crispim, Francisco Dias, João Azevedo, Tiago Freitas},bookmarksnumbered=false}
 \urlstyle{same}
 \newcommand{\appendixpart}{}
+% \key{...}: underline the few phrases of a paragraph that carry its point, so a reader who skims
+% only the headings and the underlined text still follows the report. Keep each one short.
+\usepackage[normalem]{ulem}
+\newcommand{\key}{\bgroup\markoverwith{\textcolor{fcblue}{\rule[-0.45ex]{2pt}{0.5pt}}}\ULon}
 
 % ---------- tables ----------
 % Write tables as below so they match the rest of the report: a black \hline under every row,
