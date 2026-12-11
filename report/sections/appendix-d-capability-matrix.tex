@@ -9,7 +9,7 @@ For each control, this list adds to \hyperref[s:T5.1]{Table 5.1} the topic of ea
 \begin{itemize}
 \item \emph{Questions it can move:} Detetar Q4 (anomalous behaviour), Q7 (malicious code); Responder Q11 (containment).
 \item \emph{Specific aspects:} Endpoint detection and monitoring; containment of malware.
-\item \emph{Mechanism:} Detects and blocks attacker behaviour after entry, which prevents generalised encryption in 60\% of D1 cases.
+\item \emph{Mechanism:} Detects and blocks attacker behaviour after entry, before files are encrypted.
 \end{itemize}
 \item \textbf{C2 Project authorisation and access reviews}
 \begin{itemize}
@@ -21,13 +21,13 @@ For each control, this list adds to \hyperref[s:T5.1]{Table 5.1} the topic of ea
 \begin{itemize}
 \item \emph{Questions it can move:} Proteger Q30 (resilience); no Recuperar question moves.
 \item \emph{Specific aspects:} Physical protection of the production site and the technical room.
-\item \emph{Mechanism:} Detects and suppresses fire early, so the destructive F1 scenario is 60\% less frequent.
+\item \emph{Mechanism:} Detects and suppresses fire early, before it destroys the site.
 \end{itemize}
 \item \textbf{C4 Intrusion detection and CCTV}
 \begin{itemize}
 \item \emph{Questions it can move:} Detetar Q5 (physical monitoring); Proteger Q2 (physical access).
 \item \emph{Specific aspects:} Monitoring of physical access; detection of intrusion.
-\item \emph{Mechanism:} Detects intrusion early, so one printer is stolen instead of five.
+\item \emph{Mechanism:} Detects intrusion early and limits what can be stolen.
 \end{itemize}
 \item \textbf{C5 Second supplier and safety stock}
 \begin{itemize}
@@ -39,19 +39,19 @@ For each control, this list adds to \hyperref[s:T5.1]{Table 5.1} the topic of ea
 \begin{itemize}
 \item \emph{Questions it can move:} Proteger Q30 (resilience), Q12 (availability, partly).
 \item \emph{Specific aspects:} Power resilience; continuity of essential systems.
-\item \emph{Mechanism:} Keeps 50\% of production for 24 h during a power cut (O2 loss falls to 1.5 days).
+\item \emph{Mechanism:} Keeps essential systems and part of production running during a power cut.
 \end{itemize}
 \item \textbf{C7 MFA (remote and privileged)}
 \begin{itemize}
 \item \emph{Questions it can move:} Proteger Q3 (remote access; option 3 names two-factor access).
 \item \emph{Specific aspects:} Strong authentication for remote and privileged accounts.
-\item \emph{Mechanism:} Blocks 80\% of the stolen-credential paths into D1 (D1 frequency × 0.60).
+\item \emph{Mechanism:} A stolen password alone no longer gives remote or privileged access.
 \end{itemize}
 \item \textbf{C8 Central patch management}
 \begin{itemize}
 \item \emph{Questions it can move:} Identificar Q12 (vulnerabilities), Q1–Q2 (inventories, partly); Proteger Q15 (baseline), Q23 (vulnerability plan); Detetar Q10 (scans).
 \item \emph{Specific aspects:} Patch process; deadlines by criticality; asset visibility for patching.
-\item \emph{Mechanism:} Blocks 80\% of the patchable-vulnerability paths into D1 (D1 frequency × 0.80).
+\item \emph{Mechanism:} Known vulnerabilities are patched within deadlines set by criticality.
 \end{itemize}
 \item \textbf{X1 Off-site immutable backup}
 \begin{itemize}
