@@ -15,6 +15,7 @@
 \usepackage{caption}
 \captionsetup{font={small,bf,color=fcblue},justification=raggedright,singlelinecheck=false,skip=4pt}
 \captionsetup[longtable]{position=above}
+\captionsetup[table]{position=above}
 \usepackage{titlesec}
 \titleformat{\section}{\sffamily\Large\bfseries\color{fcblue}}{}{0pt}{\phantomsection}[{\color{fcblue}\titlerule[0.6pt]}]
 \titleformat{\subsection}{\sffamily\large\bfseries\color{fcblue}}{}{0pt}{\phantomsection}
@@ -49,12 +50,13 @@
 
 % ---------- tables ----------
 % Write tables as below so they match the rest of the report: a black \hline under every row,
-% the header repeated after a page break, \small text (\footnotesize for 6 or more columns).
+% \small text (\footnotesize for 6 or more columns). A table is never split across pages: the
+% minipage keeps it whole and moves it to the next page if it does not fit.
 % X columns share the width; \hsize factors must add up to the number of columns.
 %
-% \begingroup\small\setlength{\tabcolsep}{4pt}
-% \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.6\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.4\hsize}X}
-% \hline \textbf{Header 1} & \textbf{Header 2} \\ \hline \endfirsthead
-% \hline \textbf{Header 1} & \textbf{Header 2} \\ \hline \endhead
+% \par\noindent\begin{minipage}{\linewidth}\small\setlength{\tabcolsep}{4pt}
+% \captionof*{table}{Table N.N. Caption (optional)}
+% \begin{tabularx}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.6\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.4\hsize}X}
+% \hline \textbf{Header 1} & \textbf{Header 2} \\ \hline
 % Cell & Cell \\ \hline
-% \end{xltabular}\endgroup
+% \end{tabularx}\end{minipage}\par

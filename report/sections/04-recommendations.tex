@@ -12,16 +12,15 @@ We use a few indicators from the brief's formula table (formulas and cells in \h
 \subsection{4.2 Recommendation A: D1 ransomware (highest initial ALE)}\label{s:4.2}
 D1 has the highest ALE of the supplied risks (€6,375/\allowbreak{}yr; SLE €31,875; ARO 0.20; score 3 × 4 = 12, High). \key{C1, C7, C8 and X2 reduce its likelihood; X1 reduces its impact}.
 
-\begingroup\footnotesize\setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=1.149\hsize}X>{\RaggedRight\arraybackslash\hsize=1.428\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.774\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.968\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.066\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.163\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.677\hsize}X>{\RaggedRight\arraybackslash\hsize=0.580\hsize}X>{\RaggedRight\arraybackslash\hsize=1.197\hsize}X}
-\hline \textbf{Control} & \textbf{Effect on D1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{IRR} & \textbf{Residual score} \\ \hline \endfirsthead
-\hline \textbf{Control} & \textbf{Effect on D1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{IRR} & \textbf{Residual score} \\ \hline \endhead
+\par\noindent\begin{minipage}{\linewidth}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=1.149\hsize}X>{\RaggedRight\arraybackslash\hsize=1.428\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.774\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.968\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.066\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.163\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.677\hsize}X>{\RaggedRight\arraybackslash\hsize=0.580\hsize}X>{\RaggedRight\arraybackslash\hsize=1.197\hsize}X}
+\hline \textbf{Control} & \textbf{Effect on D1} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{IRR} & \textbf{Residual score} \\ \hline
 C1 EDR & ARO × 0.40 → 0.08 & €10,000 & €2,550.00 & −€3,176.83 & −€12,684.14 & −45.4\% & n/\allowbreak{}a & 2 × 4 = 8 Moderate \\ \hline
 C7 MFA & ARO × 0.60 → 0.12 & €4,200 & €3,825.00 & €598.63 & €2,390.16 & 30.7\% & 34.9\% & 3 × 4 = 12 High \\ \hline
 C8 Patch management & ARO × 0.80 → 0.16 & €2,900 & €5,100.00 & −€125.91 & −€502.73 & −9.0\% & −2.1\% & 3 × 4 = 12 High \\ \hline
 \textbf{X1 Off-site immutable backup} & \textbf{Recovery 10 → 4 days, SLE €22,950} & \textbf{€2,600} & \textbf{€4,590.00} & \textbf{€309.32} & \textbf{€1,235.01} & \textbf{21.0\%} & \textbf{35.8\%} & \textbf{3 × 3 = 9 Moderate} \\ \hline
 X2 Supplier review & ARO × 0.90 → 0.18 & €1,000 & €5,737.50 & €12.27 & €49.00 & 2.0\% & 11.6\% & 3 × 4 = 12 High \\ \hline
-\end{xltabular}\endgroup
+\end{tabularx}\end{minipage}\par
 \textbf{Choice: X1.} \key{Only C1 and X1 take D1 out of High.} C1 loses €12,684 in NPV terms because its annual cost (€6,000) is larger than the loss it removes (€3,825/\allowbreak{}yr). \key{X1 has a positive NPV (€1,235)}, a ROSI of 21\% and an IRR of 35.8\%, well above the 8\% hurdle rate, and uses only 10\% of the budget. It treats the weakness that \hyperref[s:2]{Section 2} found makes D1 worse (online, same-site, untested backups), and \key{it works whatever the entry route}, because it acts after the attack.
 
 \textbf{Main alternative: C7.} \key{C7 has the best NPV (€2,390)} and ROSI (30.7\%), and its effect is supplied by the brief, so it is more certain than X1. But its residual ARO of 0.12 is just above the 0.10 limit of level 2, \key{so D1 stays High}. C7 is a defensible choice only if D1 is then escalated. \textbf{Tie:} C7, C8 and X2 all leave a score of 12; the NPV breaks the tie in favour of C7.
@@ -46,25 +45,23 @@ F1 has the highest SLE (€257,875, more than ten times the budget), but \key{a 
 
 \textbf{Applicability.} Instead of copying percentages, \key{we split D3 into three paths} (group assumptions J-08 to J-10): stolen partner credentials (30\%), writes outside the assigned project (40\%) and changes inside the assigned project after approval (30\%). C2 enforces project-level access, so its 80\% effect applies only to the second path (J-11). C7 adds MFA to remote access, including the partner VPN, so its 80\% applies only to the first path (J-12). \key{C1, C8 and X1 do not stop a wrong file from being printed}, and the effect of X2 on D3 cannot be estimated, so we do not quantify it.
 
-\begingroup\footnotesize\setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=1.631\hsize}X>{\RaggedRight\arraybackslash\hsize=1.217\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.589\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.843\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.928\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.928\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.589\hsize}X>{\RaggedRight\arraybackslash\hsize=1.274\hsize}X}
-\hline \textbf{Control} & \textbf{Effect on D3} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \hline \endfirsthead
-\hline \textbf{Control} & \textbf{Effect on D3} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \hline \endhead
+\par\noindent\begin{minipage}{\linewidth}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=1.631\hsize}X>{\RaggedRight\arraybackslash\hsize=1.217\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.589\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.843\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.928\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.928\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.589\hsize}X>{\RaggedRight\arraybackslash\hsize=1.274\hsize}X}
+\hline \textbf{Control} & \textbf{Effect on D3} & \textbf{Year-1 cost} & \textbf{ALE after} & \textbf{CBA/\allowbreak{}yr} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Residual score} \\ \hline
 \textbf{C2 Project authorisation and access reviews} & \textbf{ARO × 0.68 → 0.17} & \textbf{€5,200} & \textbf{€1,049.75} & \textbf{−€1,707.83} & \textbf{−€6,818.85} & \textbf{−77.6\%} & \textbf{3 × 2 = 6 Moderate} \\ \hline
 C7 MFA & ARO × 0.76 → 0.19 & €4,200 & €1,173.25 & −€1,580.87 & −€6,311.95 & −81.0\% & 3 × 2 = 6 Moderate \\ \hline
-\end{xltabular}\endgroup
+\end{tabularx}\end{minipage}\par
 \textbf{Choice: C2.} \key{Both controls have a negative NPV on D3 alone} (so no IRR) and both leave the score at 6. \textbf{Tie:} C2 removes more D3 risk (32\% against 24\% of the frequency) and \key{treats the root condition that D3 shares with D2}, untested project-level authorisation. The €507 NPV difference in favour of C7 is small compared with the uncertainty in the path shares. On D3 alone, C2 would pay off only if D3 happened 1.11 times a year, which is not plausible. Its value is the protection of business customers and a side effect on D2, which is High and has low tolerance: as a side effect only, \key{C2 lowers the D2 ALE from €5,250 to €1,050}, and its NPV becomes €9,950.53 (C7 with its D1 side effect: €3,869.46). Neither A nor B treats D2.
 
 \textbf{Residual risk and acceptance.} Frequency 0.17, loss €6,175, ALE €1,049.75/\allowbreak{}yr, \key{score 3 × 2 = 6, Moderate: justified acceptance} by the risk owners (IT lead and preparation/\allowbreak{}quality lead), with the general manager informed because of the non-financial flag. \textbf{Untreated concern:} \key{changes inside the assigned project after approval (30\%) stay open}; they need a lock or integrity check of the approved version, which no candidate provides. \textbf{Feasibility:} C2 needs changes to WEB01/\allowbreak{}APP01 and to the SMB permissions on FS01, separation tests, a review owner scheduled within the two-person IT team, and \key{the partner's acceptance of narrower access}.
 
 \subsection{4.5 Summary and ties}\label{s:4.5}
-\begingroup\footnotesize\setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.385\hsize}X>{\RaggedRight\arraybackslash\hsize=0.482\hsize}X>{\RaggedRight\arraybackslash\hsize=0.774\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.774\hsize}X>{\RaggedRight\arraybackslash\hsize=1.449\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.163\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.677\hsize}X>{\RaggedRight\arraybackslash\hsize=1.196\hsize}X>{\RaggedRight\arraybackslash\hsize=2.100\hsize}X}
-\hline \textbf{Rec} & \textbf{Risk} & \textbf{Control} & \textbf{Year-1 cost} & \textbf{ALE before → after} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Score before → after} & \textbf{Decision} \\ \hline \endfirsthead
-\hline \textbf{Rec} & \textbf{Risk} & \textbf{Control} & \textbf{Year-1 cost} & \textbf{ALE before → after} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Score before → after} & \textbf{Decision} \\ \hline \endhead
+\par\noindent\begin{minipage}{\linewidth}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.385\hsize}X>{\RaggedRight\arraybackslash\hsize=0.482\hsize}X>{\RaggedRight\arraybackslash\hsize=0.774\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.774\hsize}X>{\RaggedRight\arraybackslash\hsize=1.449\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.163\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.677\hsize}X>{\RaggedRight\arraybackslash\hsize=1.196\hsize}X>{\RaggedRight\arraybackslash\hsize=2.100\hsize}X}
+\hline \textbf{Rec} & \textbf{Risk} & \textbf{Control} & \textbf{Year-1 cost} & \textbf{ALE before → after} & \textbf{NPV 5 yr} & \textbf{ROSI} & \textbf{Score before → after} & \textbf{Decision} \\ \hline
 A & D1 & X1 & €2,600 & €6,375.00 → €4,590.00 & €1,235.01 & 21.0\% & 12 High → 9 Moderate & Justified acceptance \\ \hline
 B & F1 & C3 & €19,200 & €1,289.38 → €515.75 & −€19,702.39 & −86.4\% & 5 → 5 Moderate & Conditional; explicit management decision \\ \hline
 C & D3 & C2 & €5,200 & €1,543.75 → €1,049.75 & −€6,818.85 & −77.6\% & 6 → 6 Moderate & Justified acceptance; D2 side effect \\ \hline
-\end{xltabular}\endgroup
+\end{tabularx}\end{minipage}\par
 \key{A and B share no risk or control}; C7 appears in A and C, but on different risks, so the calculations differ. The three ties (sections \hyperref[s:4.2]{4.2} and \hyperref[s:4.4]{4.4}) are broken by NPV, by ALE and the non-financial flag, and by D3 risk reduction and the root cause shared with D2.
 

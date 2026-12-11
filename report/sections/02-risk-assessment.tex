@@ -19,10 +19,9 @@ Each new risk targets a different weakness from the case, \key{has a different l
 \subsection{2.3 Register summary}\label{s:2.3}
 Assets, events, vulnerabilities, consequences and SLE calculations of each risk: \hyperref[s:A]{Appendix A}.
 
-\begingroup\footnotesize\setlength{\tabcolsep}{4pt}
-\begin{xltabular}{\linewidth}{>{\RaggedLeft\arraybackslash\hsize=0.535\hsize}X>{\RaggedRight\arraybackslash\hsize=1.356\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.183\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.643\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.967\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.212\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.212\hsize}X>{\RaggedRight\arraybackslash\hsize=0.874\hsize}X>{\RaggedRight\arraybackslash\hsize=1.506\hsize}X>{\RaggedRight\arraybackslash\hsize=2.512\hsize}X}
-\hline \textbf{Rank} & \textbf{ID} & \textbf{SLE (€)} & \textbf{ARO} & \textbf{ALE (€/yr)} & \textbf{L} & \textbf{I} & \textbf{Score} & \textbf{Non-financial flag} & \textbf{Owner (decision)} \\ \hline \endfirsthead
-\hline \textbf{Rank} & \textbf{ID} & \textbf{SLE (€)} & \textbf{ARO} & \textbf{ALE (€/yr)} & \textbf{L} & \textbf{I} & \textbf{Score} & \textbf{Non-financial flag} & \textbf{Owner (decision)} \\ \hline \endhead
+\par\noindent\begin{minipage}{\linewidth}\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{>{\RaggedLeft\arraybackslash\hsize=0.535\hsize}X>{\RaggedRight\arraybackslash\hsize=1.356\hsize}X>{\RaggedLeft\arraybackslash\hsize=1.183\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.643\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.967\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.212\hsize}X>{\RaggedLeft\arraybackslash\hsize=0.212\hsize}X>{\RaggedRight\arraybackslash\hsize=0.874\hsize}X>{\RaggedRight\arraybackslash\hsize=1.506\hsize}X>{\RaggedRight\arraybackslash\hsize=2.512\hsize}X}
+\hline \textbf{Rank} & \textbf{ID} & \textbf{SLE (€)} & \textbf{ARO} & \textbf{ALE (€/yr)} & \textbf{L} & \textbf{I} & \textbf{Score} & \textbf{Non-financial flag} & \textbf{Owner (decision)} \\ \hline
 1 & D1 Ransomware & 31,875.00 & 0.20 & 6,375.00 & 3 & 4 & 12 High & Yes & General manager \\ \hline
 2 & D2 Disclosure via authorisation flaw & 35,000.00 & 0.15 & 5,250.00 & 3 & 4 & 12 High & \textbf{Yes, low tolerance} & General manager \\ \hline
 3 & O1 Supplier unavailable & 58,525.00 & 0.10 & 5,852.50 & 2 & 4 & 8 Moderate & Limited & General manager \\ \hline
@@ -32,7 +31,7 @@ Assets, events, vulnerabilities, consequences and SLE calculations of each risk:
 7 & F3 Internet link loss & 2,831.25 & 0.20 & 566.25 & 3 & 2 & 6 Moderate & No & IT lead \\ \hline
 8 & O3 Carrier disruption & 2,987.50 & 0.15 & 448.13 & 3 & 2 & 6 Moderate & Limited & Commercial/\allowbreak{}administrative lead \\ \hline
 9 & F1 Destructive fire & 257,875.00 & 0.005 & 1,289.38 & 1 & 5 & 5 Moderate & Yes (safety) & General manager \\ \hline
-\end{xltabular}\endgroup
+\end{tabularx}\end{minipage}\par
 Ranking rule: \key{score first, then ALE as a tiebreaker}. D1 and D2 tie at 12; D1 ranks first because its ALE is higher.
 
 \subsection{2.4 Findings}\label{s:2.4}
