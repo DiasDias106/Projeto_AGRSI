@@ -3,7 +3,7 @@
 
 \section{5. Capability analysis}\label{s:5}
 \subsection{5.1 Purpose and method}\label{s:5.1}
-\key{A control can lower a risk without giving the company a capability}, which needs people, a process and evidence that it works. We completed the CNCS CiberCheckUp once, for the initial company context (questionnaire ``Capacidades Mínimas'', 79 questions in five objectives: Identificar, Proteger, Detetar, Responder and Recuperar, i.e. Identify, Protect, Detect, Respond and Recover), based on the QNRCS version 1.0. The QNRCS has no named maturity levels, so \key{we use the tool's three options per question (levels 1 to 3) as the level criteria}, and the QNRCS evidence lists to decide what a control can prove.
+We completed the CNCS CiberCheckUp (questionnaire ``Capacidades Mínimas'', 79 questions in five objectives: Identificar, Proteger, Detetar, Responder and Recuperar, i.e. Identify, Protect, Detect, Respond and Recover), based on the QNRCS version 1.0. The QNRCS has no named maturity levels, so \key{we use the tool's three options per question (levels 1 to 3) as the level criteria}, and the QNRCS evidence lists to decide what a control can prove.
 
 \key{We answered only from the brief's initial practices}: the option the brief states or, when the facts are partial, the lowest option they allow. We left 20 questions blank because the brief gives no evidence for them or even option 1 claims too much (\hyperref[s:C]{Appendix C}). The tool reads a blank as ``not applicable''; for us it means ``no evidence'', so \key{we credited no capability we could not show}.
 
@@ -31,7 +31,7 @@ X2 Annual supplier security review & Identificar Q18, Q19, Q6 (partly); Detetar 
 \textbf{Overlaps, dependencies and conflicts.} C7, C8 and X2 act on separate D1 entry routes (stolen credentials, patchable flaws, partner routes), and C1 and X1 act later (C1 stops encryption, X1 shortens recovery), \key{so none double counts}. C7 checks who the user is, C2 what the user may open, and X2 yearly that partner access still fits. C3, C4 and C6 protect the site and power but not the data; X1 fills this gap and gives two of the three QNRCS evidence items for PR.PI-4, but a backup policy document is still needed. C1, X1 and X2 depend on staff to triage alerts, run restore tests and follow up findings: \key{without them, each is a purchase, not a capability}. \key{We found no conflict between the ten controls}.
 
 \subsection{5.4 Joint projection and gaps}\label{s:5.4}
-The projection assumes that all ten controls are implemented \textbf{and operated with their prerequisites}. We projected per question, \key{crediting a question only when a control gives both the practice and the QNRCS evidence for it}. Most QNRCS evidence lists start with a written policy or procedure, which most controls do not provide. \hyperref[s:T5.2]{Table 5.2} gives the result: \key{every objective stays at level 1}.
+We projected per question, assuming each control runs with the prerequisites in \hyperref[s:T5.1]{Table 5.1}, and \key{credited a question only when a control gives both the practice and the QNRCS evidence for it}. Most QNRCS evidence lists start with a written policy or procedure, which most controls do not provide. \hyperref[s:T5.2]{Table 5.2} gives the result: \key{every objective stays at level 1}.
 
 \par\noindent\begin{minipage}{\linewidth}\phantomsection\label{s:T5.2}\small\setlength{\tabcolsep}{4pt}
 \captionof*{table}{Table 5.2. Joint projection with all ten controls and remaining gaps, per QNRCS objective}
@@ -46,5 +46,5 @@ The projection assumes that all ten controls are implemented \textbf{and operate
 
 \textbf{Why no objective rises.} Most of the ten controls are technical purchases that raise single questions; only C2, X1 and X2 bring a routine. \key{Level 2 in every objective also needs documented processes, plans, training and tests}. \key{Detetar comes closest}: four of its ten answered questions could move (Q4, Q5, Q7, Q10), but central collection (Q2) and detection tests are missing, and C1 only monitors if staff handle its alerts. Recuperar stays at 1 because X1 can move Q1, but Q2 and Q3 need a communication plan.
 
-\textbf{Limits.} Neither the tool nor the QNRCS says how answers become a level; \key{we assumed that a level needs most questions at that option}. The projection assumes the controls are operated well and is our reading, not a second run of the tool.
+\textbf{Limits.} Neither the tool nor the QNRCS says how answers become a level; \key{we assumed that a level needs most questions at that option}.
 
