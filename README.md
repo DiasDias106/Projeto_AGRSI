@@ -2,6 +2,20 @@
 
 AGRSI 2026–2027, Group 6 (profile G06).
 
+## Repository layout
+
+| Folder | Contents |
+|---|---|
+| `report/` | The LaTeX report: the main work (see below). |
+| `workbook/` | `Calculations.xlsx` (the workbook we submit) and the supporting workbooks `Additional_info.xlsx`, `Part1_Risk_Register.xlsx` and `Part3_Recommendations.xlsx`. |
+| `cibercheckup/` | The CiberCheckUp export (`CiberCheckUp_Resultados.pdf`, submitted as evidence), the full result image and the evidence for each answer. |
+| `course-material/` | The assignment brief and the QNRCS (English edition). |
+| `oral-discussion/` | Tips for the oral discussion on 17 Dec. |
+| `drafts/` | The Markdown and Word drafts of each part, written before the LaTeX report. Kept for reference; the report is now the source. |
+| `archive/` | Old notes, sources and scripts that are no longer used, waiting for the group to confirm they can be deleted (see `archive/README.md`). |
+
+`TODO.md` lists what is left to do before submission.
+
 ## Report
 
 The report source is in `report/`:
