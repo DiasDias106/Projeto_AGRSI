@@ -1,8 +1,8 @@
 % 3. Additional controls X1 and X2 (owner: André Crispim)
 % Included by Report.tex; the shared look is in style.tex.
 
-\section{3. Additional controls X1 and X2}
-\subsection{3.1 X1: Off-site backup (ISO/\allowbreak{}IEC 27002:2022, control 8.13)}
+\section{3. Additional controls X1 and X2}\label{s:3}
+\subsection{3.1 X1: Off-site backup (ISO/\allowbreak{}IEC 27002:2022, control 8.13)}\label{s:3.1}
 \textbf{Why.} Backups are online, on the same site, and were last restored 18 months ago, so ransomware (D1) can encrypt them too. ISO/\allowbreak{}IEC 27002:2022 control 8.13 (Information backup) is ``corrective'' (``Recover'', ``Continuity'') and recommends keeping copies in a protected location, physically separate from the main facilities, testing backups regularly and encrypting them in proportion to the risk. The control text, also in ISO/\allowbreak{}IEC 27001:2022 Annex A, requires that backup copies are ``maintained and regularly tested in accordance with the agreed topic-specific policy on backup'' (ISO/\allowbreak{}IEC 27001:2022, Annex A, control 8.13).
 
 \textbf{Mechanism, scope and responsibility.} A daily backup of the data on ID01 and FS01, kept off-site, encrypted, protected by credentials separate from the domain and subject to two restore tests a year in an isolated environment. We add immutability, a team decision beyond what the standard requires, so that the copy survives if the backup location is compromised. The head of IT runs it; management approves the policy and the retention period. Unlike C1, C7 and C8, X1 does not change the frequency of D1: it acts after the attack, to reduce the operational impact.
@@ -11,7 +11,7 @@
 
 \textbf{Basis of the estimates.} The costs and the 4-day recovery are group assumptions, checked against market prices below. The €250 IT day is above the market internal cost in Portugal (about €130–160; Payscale), so it is cautious: X1 keeps a positive NPV up to about €374 per day. The €600 of storage per year matches public cloud prices (Backblaze B2, about 7–8 TB).
 
-\subsection{3.2 X2: Annual supplier security review (ISO/\allowbreak{}IEC 27002:2022, control 5.22)}
+\subsection{3.2 X2: Annual supplier security review (ISO/\allowbreak{}IEC 27002:2022, control 5.22)}\label{s:3.2}
 \textbf{Why.} Suppliers have only confidentiality clauses and no periodic security assessment, while the modelling partner works through individual VPN accounts and edits SMB folders. ISO/\allowbreak{}IEC 27002:2022 control 5.22 (Monitoring, review and change management of supplier services) is preventive and belongs to the operational capability ``Supplier relationships security'': it recommends regularly monitoring, reviewing and evaluating suppliers' security practices and their changes (ISO/\allowbreak{}IEC 27002:2022).
 
 \textbf{Mechanism, scope and responsibility.} An annual checklist review of the modelling partner and the critical suppliers (consumables and payments), which also covers the partner's accounts and SMB permissions. It does not replace technical access controls such as C2 or C7. It needs a written checklist, a formal list of critical suppliers, the supplier's cooperation and access to the SMB accounts and permissions. IT management runs it; management decides on any non-conformities.

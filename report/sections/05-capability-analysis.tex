@@ -1,19 +1,19 @@
 % 5. Capability analysis (owner: Tiago Freitas)
 % Included by Report.tex; the shared look is in style.tex.
 
-\section{5. Capability analysis}
-\subsection{5.1 Purpose and method}
+\section{5. Capability analysis}\label{s:5}
+\subsection{5.1 Purpose and method}\label{s:5.1}
 A control can lower a risk without giving the company a capability, which needs people, a process and evidence that it works. We completed the CNCS CiberCheckUp once, for the initial company context (questionnaire ``Capacidades Mínimas'', 79 questions in five objectives: Identificar, Proteger, Detetar, Responder and Recuperar, i.e. Identify, Protect, Detect, Respond and Recover), based on the QNRCS version 1.0. The QNRCS has no named maturity levels, so we use the tool's three options per question (levels 1 to 3) as the level criteria, and the QNRCS evidence lists to decide what a control can prove.
 
-We answered only from the brief's initial practices: the option the brief states or, when the facts are partial, the lowest option they allow. We left 20 questions blank because the brief gives no evidence for them or even option 1 claims too much (Appendix C). The tool reads a blank as ``not applicable''; for us it means ``no evidence'', so we credited no capability we could not show.
+We answered only from the brief's initial practices: the option the brief states or, when the facts are partial, the lowest option they allow. We left 20 questions blank because the brief gives no evidence for them or even option 1 claims too much (\hyperref[s:C]{Appendix C}). The tool reads a blank as ``not applicable''; for us it means ``no evidence'', so we credited no capability we could not show.
 
-\subsection{5.2 Initial result and main weaknesses}
+\subsection{5.2 Initial result and main weaknesses}\label{s:5.2}
 The tool placed the company at \textbf{level 1 in all five objectives}. Only four of the 59 answered questions reached option 2 (supplier contracts, remote access, network zones and detection roles), and none reached option 3. The main weaknesses are: (1) \textbf{informal governance}: ad hoc risk management, a policy with no scheduled review, and inventories without owners, criticality and dependencies; (2) \textbf{weak access and patching}: no MFA, access reviews on manual request, and no update deadlines by criticality; (3) \textbf{basic detection}: alerts, but no central monitoring; (4) \textbf{untested response and recovery}: an untested procedure, online same-site backups last restored 18 months ago, and no continuity plan. The 20 blanks could hide gaps or strengths, but with 55 of the 59 answers at option 1, another choice is unlikely to change a level.
 
-\subsection{5.3 Control-to-capability matrix}
-Table 5.1 shows what each control can change (Q = question number in the tool). Appendix D adds the mechanism and the specific aspects of each control.
+\subsection{5.3 Control-to-capability matrix}\label{s:5.3}
+\hyperref[s:T5.1]{Table 5.1} shows what each control can change (Q = question number in the tool). \hyperref[s:D]{Appendix D} adds the mechanism and the specific aspects of each control.
 
-\begingroup\small\setlength{\tabcolsep}{4pt}
+\phantomsection\label{s:T5.1}\begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.814\hsize}X>{\RaggedRight\arraybackslash\hsize=0.899\hsize}X>{\RaggedRight\arraybackslash\hsize=1.144\hsize}X>{\RaggedRight\arraybackslash\hsize=0.920\hsize}X>{\RaggedRight\arraybackslash\hsize=1.223\hsize}X}
 \caption*{Table 5.1. Control-to-capability matrix (short version)}\\
 \hline \textbf{Control} & \textbf{Objective and questions it can move} & \textbf{Prerequisites} & \textbf{Evidence} & \textbf{Main limitation} \\ \hline \endfirsthead
@@ -31,10 +31,10 @@ X2 Annual supplier security review & Identificar Q18, Q19, Q6 (partly); Detetar 
 \end{xltabular}\endgroup
 \textbf{Overlaps, dependencies and conflicts.} C7, C8 and X2 act on separate D1 entry routes (stolen credentials, patchable flaws, partner routes), and C1 and X1 act later (C1 stops encryption, X1 shortens recovery), so none double counts. C7 checks who the user is, C2 what the user may open, and X2 yearly that partner access still fits. C3, C4 and C6 protect the site and power but not the data; X1 fills this gap and gives two of the three QNRCS evidence items for PR.PI-4, but a backup policy document is still needed. C1, X1 and X2 depend on staff to triage alerts, run restore tests and follow up findings: without them, each is a purchase, not a capability. We found no conflict between the ten controls.
 
-\subsection{5.4 Joint projection and gaps}
-The projection assumes that all ten controls are implemented \textbf{and operated with their prerequisites}. We projected per question, crediting a question only when a control gives both the practice and the QNRCS evidence for it. Most QNRCS evidence lists start with a written policy or procedure, which most controls do not provide. Table 5.2 gives the result: every objective stays at level 1.
+\subsection{5.4 Joint projection and gaps}\label{s:5.4}
+The projection assumes that all ten controls are implemented \textbf{and operated with their prerequisites}. We projected per question, crediting a question only when a control gives both the practice and the QNRCS evidence for it. Most QNRCS evidence lists start with a written policy or procedure, which most controls do not provide. \hyperref[s:T5.2]{Table 5.2} gives the result: every objective stays at level 1.
 
-\begingroup\small\setlength{\tabcolsep}{4pt}
+\phantomsection\label{s:T5.2}\begingroup\small\setlength{\tabcolsep}{4pt}
 \begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.62\hsize}X>{\Centering\arraybackslash\hsize=0.42\hsize}X>{\Centering\arraybackslash\hsize=0.62\hsize}X>{\RaggedRight\arraybackslash\hsize=1.42\hsize}X>{\RaggedRight\arraybackslash\hsize=1.92\hsize}X}
 \caption*{Table 5.2. Joint projection with all ten controls and remaining gaps, per QNRCS objective}\\
 \hline \textbf{Objective} & \textbf{Initial} & \textbf{With all ten controls} & \textbf{What the controls add} & \textbf{Still missing for level 2} \\ \hline \endfirsthead
