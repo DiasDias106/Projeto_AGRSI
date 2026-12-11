@@ -2,67 +2,21 @@
 % Included by Report.tex; the shared look is in style.tex.
 
 \section{Appendix D. Control-to-capability matrix: specific aspects and mechanism}\label{s:D}
-For each control, this list adds to \hyperref[s:T5.1]{Table 5.1} the topic of each question it can move, \key{the specific aspects it can influence and its mechanism}.
+For each control, Table D.1 adds to \hyperref[s:T5.1]{Table 5.1} the topic of each question it can move, \key{the specific aspects it can influence and its mechanism}.
 
-\begin{itemize}
-\item \textbf{C1 EDR}
-\begin{itemize}
-\item \emph{Questions it can move:} Detetar Q4 (anomalous behaviour), Q7 (malicious code); Responder Q11 (containment).
-\item \emph{Specific aspects:} Endpoint detection and monitoring; containment of malware.
-\item \emph{Mechanism:} Detects and blocks attacker behaviour after entry, before files are encrypted.
-\end{itemize}
-\item \textbf{C2 Project authorisation and access reviews}
-\begin{itemize}
-\item \emph{Questions it can move:} Proteger Q1 (access lifecycle), Q4 (least privilege, periodic review).
-\item \emph{Specific aspects:} Access by project; separation of customers; access review.
-\item \emph{Mechanism:} Enforces access by project in the application and file service, and reviews permissions.
-\end{itemize}
-\item \textbf{C3 Fire detection and suppression}
-\begin{itemize}
-\item \emph{Questions it can move:} Proteger Q30 (resilience); no Recuperar question moves.
-\item \emph{Specific aspects:} Physical protection of the production site and the technical room.
-\item \emph{Mechanism:} Detects and suppresses fire early, before it destroys the site.
-\end{itemize}
-\item \textbf{C4 Intrusion detection and CCTV}
-\begin{itemize}
-\item \emph{Questions it can move:} Detetar Q5 (physical monitoring); Proteger Q2 (physical access).
-\item \emph{Specific aspects:} Monitoring of physical access; detection of intrusion.
-\item \emph{Mechanism:} Detects intrusion early and limits what can be stolen.
-\end{itemize}
-\item \textbf{C5 Second supplier and safety stock}
-\begin{itemize}
-\item \emph{Questions it can move:} Identificar Q18 (supply-chain risk managed, partly); Proteger Q30 (resilience).
-\item \emph{Specific aspects:} Supply-chain dependency; operational resilience.
-\item \emph{Mechanism:} 30 days of stock and a second supplier keep production running in O1.
-\end{itemize}
-\item \textbf{C6 Generator}
-\begin{itemize}
-\item \emph{Questions it can move:} Proteger Q30 (resilience), Q12 (availability, partly).
-\item \emph{Specific aspects:} Power resilience; continuity of essential systems.
-\item \emph{Mechanism:} Keeps essential systems and part of production running during a power cut.
-\end{itemize}
-\item \textbf{C7 MFA (remote and privileged)}
-\begin{itemize}
-\item \emph{Questions it can move:} Proteger Q3 (remote access; option 3 names two-factor access).
-\item \emph{Specific aspects:} Strong authentication for remote and privileged accounts.
-\item \emph{Mechanism:} A stolen password alone no longer gives remote or privileged access.
-\end{itemize}
-\item \textbf{C8 Central patch management}
-\begin{itemize}
-\item \emph{Questions it can move:} Identificar Q12 (vulnerabilities), Q1–Q2 (inventories, partly); Proteger Q15 (baseline), Q23 (vulnerability plan); Detetar Q10 (scans).
-\item \emph{Specific aspects:} Patch process; deadlines by criticality; asset visibility for patching.
-\item \emph{Mechanism:} Known vulnerabilities are patched within deadlines set by criticality.
-\end{itemize}
-\item \textbf{X1 Off-site immutable backup}
-\begin{itemize}
-\item \emph{Questions it can move:} Proteger Q18 (backups), Q21 (plans tested; restore tests only), Q30 (resilience); Recuperar Q1 (recovery plan).
-\item \emph{Specific aspects:} Separate backup copy; tested restore; recovery of data after D1 or F1.
-\item \emph{Mechanism:} Daily copy of ID01 and FS01, off-domain and off-site, that ransomware cannot encrypt; recovery in 4 days, not 10 (impact only).
-\end{itemize}
-\item \textbf{X2 Annual supplier security review}
-\begin{itemize}
-\item \emph{Questions it can move:} Identificar Q18 (supply-chain risk), Q19 (supplier contracts), Q6 (supply chain, partly); Detetar Q9 (provider activity, partly); Proteger Q1, Q4 (partner accounts only).
-\item \emph{Specific aspects:} Supplier security assessment; review of the partner's VPN and SMB access.
-\item \emph{Mechanism:} A yearly checklist review finds and closes partner weaknesses: 40\% of the remaining D1 paths (D1 frequency × 0.90).
-\end{itemize}
-\end{itemize}
+\phantomsection\label{s:TD.1}\begingroup\small\setlength{\tabcolsep}{4pt}
+\begin{xltabular}{\linewidth}{>{\RaggedRight\arraybackslash\hsize=0.62\hsize}X>{\RaggedRight\arraybackslash\hsize=1.32\hsize}X>{\RaggedRight\arraybackslash\hsize=0.92\hsize}X>{\RaggedRight\arraybackslash\hsize=1.14\hsize}X}
+\caption*{Table D.1. Control-to-capability matrix: questions, specific aspects and mechanism}\\
+\hline \textbf{Control} & \textbf{Questions it can move (objective: question, topic)} & \textbf{Specific aspects} & \textbf{Mechanism} \\ \hline \endfirsthead
+\hline \textbf{Control} & \textbf{Questions it can move (objective: question, topic)} & \textbf{Specific aspects} & \textbf{Mechanism} \\ \hline \endhead
+\textbf{C1} EDR & Detetar: Q4 anomalous behaviour, Q7 malicious code.\newline Responder: Q11 containment. & Endpoint detection and monitoring; containment of malware. & Detects and blocks attacker behaviour after entry, before files are encrypted. \\ \hline
+\textbf{C2} Project authorisation and access reviews & Proteger: Q1 access lifecycle, Q4 least privilege and periodic review. & Access by project; separation of customers; access review. & Enforces access by project in the application and file service, and reviews permissions. \\ \hline
+\textbf{C3} Fire detection and suppression & Proteger: Q30 resilience.\newline No Recuperar question moves. & Physical protection of the production site and the technical room. & Detects and suppresses fire early, before it destroys the site. \\ \hline
+\textbf{C4} Intrusion detection and CCTV & Detetar: Q5 physical monitoring.\newline Proteger: Q2 physical access. & Monitoring of physical access; detection of intrusion. & Detects intrusion early and limits what can be stolen. \\ \hline
+\textbf{C5} Second supplier and safety stock & Identificar: Q18 supply-chain risk managed (partly).\newline Proteger: Q30 resilience. & Supply-chain dependency; operational resilience. & 30 days of stock and a second supplier keep production running in O1. \\ \hline
+\textbf{C6} Generator & Proteger: Q30 resilience, Q12 availability (partly). & Power resilience; continuity of essential systems. & Keeps essential systems and part of production running during a power cut. \\ \hline
+\textbf{C7} MFA (remote and privileged) & Proteger: Q3 remote access (option 3 names two-factor access). & Strong authentication for remote and privileged accounts. & A stolen password alone no longer gives remote or privileged access. \\ \hline
+\textbf{C8} Central patch management & Identificar: Q12 vulnerabilities, Q1--Q2 inventories (partly).\newline Proteger: Q15 baseline, Q23 vulnerability plan.\newline Detetar: Q10 scans. & Patch process; deadlines by criticality; asset visibility for patching. & Known vulnerabilities are patched within deadlines set by criticality. \\ \hline
+\textbf{X1} Off-site immutable backup & Proteger: Q18 backups, Q21 plans tested (restore tests only), Q30 resilience.\newline Recuperar: Q1 recovery plan. & Separate backup copy; tested restore; recovery of data after D1 or F1. & Daily copy of ID01 and FS01, off-domain and off-site, that ransomware cannot encrypt; recovery in 4 days, not 10 (impact only). \\ \hline
+\textbf{X2} Annual supplier security review & Identificar: Q18 supply-chain risk, Q19 supplier contracts, Q6 supply chain (partly).\newline Detetar: Q9 provider activity (partly).\newline Proteger: Q1, Q4 (partner accounts only). & Supplier security assessment; review of the partner's VPN and SMB access. & A yearly checklist review finds and closes partner weaknesses: 40\% of the remaining D1 paths (D1 frequency × 0.90). \\ \hline
+\end{xltabular}\endgroup
