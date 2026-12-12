@@ -16,3 +16,7 @@ Known examples to start with:
 - Section 3.1: "X1 keeps a positive NPV up to about €374 per day".
 - Section 4.2: the CVSS note.
 - Section 6: "The X1 and X2 effects and costs, the new-risk frequencies and the D3 path shares are assumptions".
+
+## Smaller font in Table D.1 (Appendix D)
+
+Idea: set Table D.1 to `\footnotesize` so its six columns wrap less. It now fits on one page at `\small` only with tight column widths and `\arraystretch` 1.0.
